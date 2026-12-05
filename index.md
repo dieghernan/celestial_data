@@ -2,7 +2,7 @@
 layout: default
 dataset_collection: true
 title: Celestial Data
-header_type: hero
+header_type: base
 subtitle: Celestial datasets in GeoJSON and GeoPackage formats
 excerpt: This project provides several datasets in GeoJSON
   and GeoPackage format of celestial objects for the J2000 epoch.
