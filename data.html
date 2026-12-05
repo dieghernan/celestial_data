@@ -1,139 +1,88 @@
 <!doctype html>
-<html lang="en-US">
-<head>
-    <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.1.dev -->
+<html lang="en-US" data-bs-theme="dark" prefix="og: https://ogp.me/ns# article: https://ogp.me/ns/article#">
+  <head>
+    <!-- chulapa2 Jekyll Theme - v0.1.0-beta.1 -->
     <!-- MIT License -->
-    <!-- Docs: https://dieghernan.github.io/chulapa -->
-    <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-04 -->
+    <!-- Docs: https://dieghernan.github.io/chulapa2 -->
+    <!-- Repo: https://github.com/dieghernan/chulapa2 -->
+    <!-- Page build 2026-12-05 -->
     <!-- Jekyll Version 4.4.1 -->
-    <!-- Google structured data -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data description · Celestial Data</title>
+    <link rel="canonical" href="https://dieghernan.github.io/celestial_data/data">
+    <meta property="og:url" content="https://dieghernan.github.io/celestial_data/data">
+    <meta name="description" content="Description of the data provided">
+    <meta property="og:description" content="Description of the data provided">
+    <meta property="og:title" content="Data description · Celestial Data">
+    <meta property="og:site_name" content="Celestial Data">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg">
+    <meta property="og:image:alt" content="Celestial Data. The sky in GeoJSON and GeoPackage, with a star map and blue constellation lines on a dark background.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dhernangomez">
+    <meta name="twitter:creator" content="@dhernangomez">
+    <link rel="alternate" type="application/atom+xml" href="https://dieghernan.github.io/celestial_data/atom.xml" title="Atom feed">
+    <link rel="alternate" type="application/rss+xml" href="https://dieghernan.github.io/celestial_data/rss.xml" title="RSS feed">
+    <link rel="alternate" type="application/feed+json" href="https://dieghernan.github.io/celestial_data/feed.json" title="JSON Feed">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": "https://dieghernan.github.io/celestial_data/data",
-        "isPartOf": {"@id": "https://dieghernan.github.io/celestial_data/#website"},
-        "breadcrumb": {"@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb"},
-        "name": "Data description",
-        "description": "Description of the data provided",
-        "inLanguage": "en-US",
-        "headline": "Data description",
-        "image": "https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg",
-        "author": {"@id": "https://dieghernan.github.io/celestial_data/#author"},
-        "publisher": {
-          "@type": "Person",
-          "@id": "https://dieghernan.github.io/celestial_data/#publisher",
-          "name": "dieghernan",
-          "url": "https://dieghernan.github.io/",
-          "image": "https://dieghernan.github.io/assets/img/site/avatar.png"
-        }
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb",
-        "itemListElement": [{
-            "@type": "ListItem",
-            "@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb-1",
-            "position": 1,
-            "name": "Celestial Data",
-            "item": "https://dieghernan.github.io/celestial_data/"
-          },{
-            "@type": "ListItem",
-            "@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb-2",
-            "position": 2,
-            "item": "https://dieghernan.github.io/celestial_data/data",
-            "name": "Data description"
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://dieghernan.github.io/celestial_data/data#webpage",
+            "url": "https://dieghernan.github.io/celestial_data/data",
+            "isPartOf": { "@id": "https://dieghernan.github.io/celestial_data/#website" },
+            "inLanguage": "en-US",
+            "name": "Data description",
+            "description": "Description of the data provided",
+            "breadcrumb": { "@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://dieghernan.github.io/celestial_data/data#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Celestial Data",
+                "item": "https://dieghernan.github.io/celestial_data/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Data description"
+              }
+            ]
           }
         ]
       }
     </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://dieghernan.github.io/celestial_data/#author",
-  "name": "dieghernan",
-  "url": "https://dieghernan.github.io/",
-  "image": "https://dieghernan.github.io/assets/img/site/avatar.png",
-  "homeLocation": {
-    "@type": "Place",
-    "name": "Madrid, Spain"
-  },
-  "sameAs": [
-    "https://x.com/dhernangomez",
-    "https://fosstodon.org/@dhernangomez",
-    "https://bsky.app/profile/dieghernan.bsky.social",
-    "https://github.com/dieghernan/",
-    "https://stackoverflow.com/users/7877917/dieghernan",
-    "https://orcid.org/0000-0001-8457-4658"
-  ]
-}
-</script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://dieghernan.github.io/celestial_data/#website",
-        "url": "https://dieghernan.github.io/celestial_data/",
-        "name": "Celestial Data",
-        "publisher": {"@id": "https://dieghernan.github.io/celestial_data/#publisher"}
-      }
-    </script>
-    <title>Data description | Celestial Data</title>
-    <link rel="canonical" href="https://dieghernan.github.io/celestial_data/data">
-    <!-- Atom feed -->
-    <link href="https://dieghernan.github.io/celestial_data/atom.xml" type="application/atom+xml" rel="alternate" title="Atom feed Celestial Data" >
-    <!-- RSS 2.0 feed -->
-    <link href="https://dieghernan.github.io/celestial_data/rss.xml" type="application/rss+xml" rel="alternate" title="RSS 2.0 feed Celestial Data" >
-    <link href="https://dieghernan.github.io/celestial_data/feed.json" type="application/feed+json" rel="alternate" title="JSON Feed Celestial Data">
-    <!-- Meta tags -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="author" content="dieghernan" >
-    <meta name="copyright" content="dieghernan" >
-    <meta name="description" content="Description of the data provided">
-    <meta name="thumbnail" content="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" >
-    <meta name="robots" content="index, follow">
-    <!-- OpenGraph -->
-    <meta property="og:title" content="Data description | Celestial Data" >
-    <meta property="og:site_name" content="Celestial Data" >
-    <meta property="og:url" content="https://dieghernan.github.io/celestial_data/data" >
-    <meta property="og:type" content="website" >
-    <meta property="og:description" content="Description of the data provided" >
-    <meta property="og:locale" content="en_US">
-    <meta property="og:image" content="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" >
-    <meta property="og:image:alt" content="Celestial Data. The sky in GeoJSON and GeoPackage, with a star map and blue constellation lines on a dark background." >
-    <meta property="og:image:width" content="1200" >
-    <meta property="og:image:height" content="630" >
-    <meta property="og:image:type" content="image/jpeg" >
-    <!-- Twitter/X Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:description" content="Description of the data provided">
-    <meta name="twitter:site" content="@dhernangomez" >
-    <meta name="twitter:creator" content="@dhernangomez" >
-<!-- start custom head snippets -->
+    <!-- start custom head snippets -->
+
 <!-- this script is inserted before the css stylesheet -->
+
 <!-- end custom head snippets -->
-    <!-- CSS -->
-    <!-- Preconnect with Google Fonts -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+          integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"
+          integrity="sha384-qrALq7+6jBOZIQsNnT6xGkMDru64qD6uTlDra39xrt2SoXl4pO3FX6Roz/RpR/BS" crossorigin="anonymous">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
-    <link rel="preload" href="/celestial_data/assets/js/chulapa_script.min.js" as="script" >
-    <link rel="preload" href="/celestial_data/assets/fonts/Chulapa/Chulapa-Bold_vmod.otf" as="font" type="font/otf" crossorigin>
-    <!-- Theme css (Bootstrap included) -->
-    <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/celestial_data/assets/css/main.css" >
-    <!-- Highlighter -->
-    <link id="csshigh" rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/highlighter.css" >
-    <!-- Custom css -->
-    <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/custom.css" >
-    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.min.js"></script>
-<link rel="describedby" type="text/plain" href="/celestial_data/llms.txt">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100..700&amp;family=Inter:wght@100..900&amp;family=Inter+Tight:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/main.css">
+    <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/custom.css">
+    <script defer id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"
+            integrity="sha384-OrHfGTnIbkl0do3N76qW/uWr38o91N05sbSPuYBPLH+hG8X/dNSrjZf3AGjzrCwC" crossorigin="anonymous"></script>
+    <link rel="describedby" type="text/plain" href="/celestial_data/llms.txt">
+
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c23b83bb-5f33-4256-a5b5-fbc59c1c7ae8" data-domains="dieghernan.github.io"></script>
 <!-- Author identity and incoming Webmention discovery -->
 <link rel="author" href="https://dieghernan.github.io/">
@@ -142,7 +91,9 @@
 <meta name="fediverse:creator" content="@dhernangomez@fosstodon.org">
 <link rel="webmention" href="https://webmention.io/dieghernan.github.io/webmention">
 <link rel="pingback" href="https://webmention.io/dieghernan.github.io/xmlrpc">
+
 <!-- start custom head snippets -->
+
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 <link rel="apple-touch-icon" sizes="180x180" href="https://dieghernan.github.io/celestial_data/assets/icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://dieghernan.github.io/celestial_data/assets/icons/favicon-32x32.png">
@@ -153,83 +104,139 @@
 <meta name="msapplication-TileColor" content="#24292f">
 <meta name="msapplication-config" content="https://dieghernan.github.io/celestial_data/assets/icons/browserconfig.xml">
 <meta name="theme-color" content="#24292f">
+
+
+
 <!-- end custom head snippets -->
-</head>
-<body class="d-flex flex-column" id="body">
-	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
-	<nav class="navbar navbar-expand-lg sticky-top navbar-chulapa" aria-label="primary-navigation">
-	<div class="container-fluid mx-md-2">
-			<a class="navbar-brand font-weight-bold" href="https://dieghernan.github.io/celestial_data/"><img src="https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-192x192.png" width="30" height="30" class="d-inline-block align-top rounded-lg mr-1" alt="NavbarLogo">Celestial Data</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="navbar-toggler-icon"></span>
-			</button>
-			<div class="collapse navbar-collapse" id="navbarToggler">
-				<ul class="navbar-nav ml-auto"><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/celestial_data/downloads/">Downloads</a>
-					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/celestial_data/preview">Preview</a>
-					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/celestial_data/data">Data description</a>
-					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/celestial_data/sources">Data sources</a>
-					</li><li class="nav-item">
-						<a class="nav-link " href="https://github.com/dieghernan/celestial_data"><i class="fab fa-github mr-1" aria-hidden="true"></i><span class="d-lg-none">GitHub</span><span class="sr-only">GitHub repo of this project</span></a>
-					</li>
-			</ul>
-			</div></div>
-</nav>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
-    <a class="u-url d-none" href="https://dieghernan.github.io/celestial_data/data">Invisible link to canonical for Microformats</a>
-    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="Celestial Data. The sky in GeoJSON and GeoPackage, with a star map and blue constellation lines on a dark background.">
-	<main class="d-flex flex-column flex-fill">
-	<header class="text-center header-chulapa"><div class="container-lg mt-2">
-       <div class="row">
-           <div class="col-lg-8 offset-lg-2">
-           <h1 class="p-name">Data description</h1>
-   <div class="btn-group btn-group-sm my-1 text-center" role="group">
-      <a href="https://github.com/dieghernan/celestial_data/tree/main/data" class="btn btn-primary py-1"><i class="fab fa-github fa-lg mr-2"></i>View on GitHub</a>
-   </div>
-           <hr class="mb-0">
-			</div>
-		</div>
-	</div>
-</header>
-	<div class="container-lg pb-3 flex-fill">
-		<div class="row pt-2">
-			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://dieghernan.github.io/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/assets/img/site/avatar.png" alt=""></span></div>
-			<article id="maincontent" class="col-lg-8 mt-3">
-	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar" hidden>
-		<i class="fa-solid fa-plus"></i><span class="sr-only">Open Sidebar</span>
-	</button>
-	<div class="bs-canvas bs-canvas-anim bs-canvas-left position-fixed navbar-chulapa h-100" id='sideBar' aria-hidden="true" inert>
-		<p class="pt-2 pb-1 px-3">
-			<button type="button" class="navbar-text close chulapa-btn-nofocus chulapa-fa-static" aria-label="Close" onclick="closeSideBar()">
-				<i class="fa-solid fa-times"></i><span class="sr-only">Close Sidebar</span>
-			</button>
-		</p>
-		<nav class="navbar-nav px-3 my-auto" aria-label="Sidebar table of contents">
-		 <p class="mb-2"><a class="nav-link font-weight-bold lead" href="#">Data description</a></p>
-			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#data-formats" class="nav-link">Data formats</a></li><li class="nav-item nav d-block"><a href="#distribution" class="nav-link">Distribution</a></li><li class="nav-item nav d-block"><a href="#downloads" class="nav-link">Downloads</a></li><li class="nav-item nav d-block"><a href="#description" class="nav-link">Description</a><ul><li class="nav-item nav d-block"><a href="#asterisms" class="nav-link">Asterisms</a></li><li class="nav-item nav d-block"><a href="#constellations" class="nav-link">Constellations</a></li><li class="nav-item nav d-block"><a href="#constellation-boundaries" class="nav-link">Constellation boundaries</a></li><li class="nav-item nav d-block"><a href="#constellation-lines" class="nav-link">Constellation lines</a></li><li class="nav-item nav d-block"><a href="#dsos" class="nav-link">DSOs</a></li><li class="nav-item nav d-block"><a href="#stars" class="nav-link">Stars</a></li><li class="nav-item nav d-block"><a href="#milky-way" class="nav-link">Milky Way</a></li></ul></li></ul>
-		</nav>   
-	</div>
-			<div class="e-content"><h2 id="data-formats">Data formats<a href="#data-formats" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Data formats</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <a class="visually-hidden-focusable" href="#chulapa-content">Skip to content</a>
+    <header class="sticky-top" id="site-header">
+      <nav class="chulapa-navbar navbar lg:navbar-expand bg-1 border-bottom" aria-label="Primary">
+        <div class="container">
+          <a class="navbar-brand fs-lg fw-bold d-inline-flex align-items-center gap-2" href="https://dieghernan.github.io/celestial_data/">
+            <img src="https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-192x192.png" width="30" height="30" alt="">
+            <span>Celestial Data</span>
+          </a>
+          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto lg:order-last" href="https://dieghernan.github.io/celestial_data/search.html"
+             aria-label="Search" title="Search"
+             data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
+            <i class="bi bi-search" aria-hidden="true"></i>
+          </a>
+          <button class="btn-icon navbar-toggler chulapa-navbar-action" type="button" data-bs-toggle="drawer" data-bs-target="#primary-menu" aria-controls="primary-menu" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+          <dialog class="drawer drawer-end" id="primary-menu" aria-labelledby="primary-menu-title">
+            <div class="drawer-header">
+              <h2 class="drawer-title" id="primary-menu-title"><span>Celestial Data</span></h2>
+              <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close menu"></button>
+            </div>
+            <div class="drawer-body">
+              <ul class="navbar-nav text-start lg:ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/celestial_data/downloads/"><span>Downloads</span></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/celestial_data/preview"><span>Preview</span></a>
+                </li>
+                <li class="nav-item position-relative">
+                  <button class="nav-link active fw-bold" type="button" data-bs-toggle="menu"
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-3"
+                          aria-controls="primary-submenu-3-items">
+                    <span>Metadata</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
+                  </button>
+                  <div class="menu" id="primary-submenu-3-items" aria-labelledby="primary-submenu-3">
+                    <a class="menu-item active" href="https://dieghernan.github.io/celestial_data/data" aria-current="page"><span>Data description</span></a>
+                    <a class="menu-item" href="https://dieghernan.github.io/celestial_data/sources"><span>Data sources</span></a>
+                  </div>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://github.com/dieghernan/celestial_data"><span><i class="fab fa-github me-1" aria-hidden="true"></i><span class="lg:d-none">GitHub</span><span class="visually-hidden">GitHub repo of this project</span></span></a>
+                </li>
+              </ul>
+            </div>
+          </dialog>
+        </div>
+      </nav>
+      <dialog class="dialog dialog-lg sm-down:dialog-fullscreen chulapa-search-dialog" id="chulapa-search" aria-labelledby="chulapa-search-title">
+        <div class="dialog-header">
+          <h2 class="dialog-title fs-md" id="chulapa-search-title">Search</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
+        </div>
+        <div class="dialog-body">
+          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+               data-index="/celestial_data/assets/search.json"
+               data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
+            <form role="search" action="/celestial_data/search.html" method="get">
+              <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
+              <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
+                     autocomplete="off" spellcheck="false" autofocus>
+            </form>
+            <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
+            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search.html">See all results</a></p>
+            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+          </div>
+        </div>
+      </dialog>
+    </header>
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/data" hidden></a>
+      <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
+      <span class="p-author h-card" hidden>
+  <span class="p-name">dieghernan</span>
+  <a class="u-url" href="https://dieghernan.github.io/">dieghernan</a>
+  <img class="u-photo" src="https://dieghernan.github.io/assets/img/site/avatar.png" alt="">
+  <span class="p-region">Madrid, Spain</span>
+</span>
+      <header class="chulapa-header text-center">
+        <div class="container pt-7">
+          <div class="row justify-content-center">
+            <div class="col-12 lg:col-8">
+              <h1 class="p-name fs-4xl">Data description</h1>
+              <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-3 my-3">
+                <li>
+                  <a class="btn btn-solid theme-primary btn-sm" href="https://github.com/dieghernan/celestial_data/tree/main/data">
+                    <i class="fab fa-github me-1" aria-hidden="true"></i>
+                    View on GitHub
+                  </a>
+                </li>
+              </ul>
+              <hr class="mb-0">
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="container">
+        <div class="row justify-content-center">
+          <article class="col-12 lg:col-8 lg:offset-2 py-5">
+            <div class="e-content">
+              <h2 id="data-formats" aria-label="Data formats">Data formats<a href="#data-formats" class="chulapa-heading-anchor" title="Permalink to Data formats"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Data formats</span></a></h2>
+
 <p>Geographic datasets are available as GeoJSON (<code class="language-plaintext highlighter-rouge">*.geojson</code>) and GeoPackage
 (<code class="language-plaintext highlighter-rouge">*.gpkg</code>). Minified GeoJSON (<code class="language-plaintext highlighter-rouge">*.min.geojson</code>) removes whitespace without
 simplifying geometries. CSV files contain names and attributes without geometry.</p>
+
 <p>The coordinates use the J2000 celestial reference. Right ascension is converted
 from hours to degrees (15 degrees per hour), then wrapped into [-180, 180].
 Declination supplies the latitude-like angle in [-90, 90]. For example, 6h maps
 to 90 degrees and 18h maps to -90 degrees.</p>
+
 <p>EPSG:4326 is assigned for compatibility with GIS software. These angles describe
 celestial directions, not terrestrial WGS84 locations. Earth-based distances,
 areas and basemaps do not acquire astronomical meaning from this encoding.
 J2000 identifies the reference epoch. The files contain static positions for
 that epoch.</p>
+
 <p>Geometries were validated with <strong>GEOS</strong> 3.9.3. Geometric validity does not establish
 astronomical accuracy or catalog completeness. Some degenerate source lines
-were removed during conversion.</p><h2 id="distribution">Distribution<a href="#distribution" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Distribution</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+were removed during conversion.</p><h2 id="distribution" aria-label="Distribution">Distribution<a href="#distribution" class="chulapa-heading-anchor" title="Permalink to Distribution"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Distribution</span></a></h2>
+
 <p>The website, GitHub and jsDelivr provide alternative URLs for the same files.
 These URLs follow the main branch. The collection DOI lists the archived releases. <a href="https://doi.org/10.5281/zenodo.7561601">https://doi.org/10.5281/zenodo.7561601</a>.</p>
+
 <p>For example, download the minified Milky Way dataset from:</p>
+
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code>
 <span class="c">&lt;!-- From GitHub --&gt;</span>
 https://raw.githubusercontent.com/dieghernan/celestial_data/main/data/mw.min.geojson
@@ -239,296 +246,335 @@ https://dieghernan.github.io/celestial_data/data/mw.min.geojson
 
 <span class="c">&lt;!-- From jsDelivr --&gt;</span>
 https://cdn.jsdelivr.net/gh/dieghernan/celestial_data@main/data/mw.min.geojson
-</code></pre></div></div><h2 id="downloads">Downloads<a href="#downloads" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Downloads</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+</code></pre></div></div><h2 id="downloads" aria-label="Downloads">Downloads<a href="#downloads" class="chulapa-heading-anchor" title="Permalink to Downloads"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Downloads</span></a></h2>
+
 <p>Browse the <a href="/celestial_data/downloads/">download catalog</a> for all
-datasets, file sizes and links to individual dataset pages.</p><h2 id="description">Description<a href="#description" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Description</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><h3 id="asterisms">Asterisms<a href="#asterisms" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Asterisms</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+datasets, file sizes and links to individual dataset pages.</p><h2 id="description" aria-label="Description">Description<a href="#description" class="chulapa-heading-anchor" title="Permalink to Description"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Description</span></a></h2><h3 id="asterisms" aria-label="Asterisms">Asterisms<a href="#asterisms" class="chulapa-heading-anchor" title="Permalink to Asterisms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Asterisms</span></a></h3>
+
 <p><code class="language-plaintext highlighter-rouge">asterisms.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 65 features and the following attributes:</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: Name without spaces</p>
- </li>
- <li>
-   <p><strong>n</strong>: Proper name</p>
- </li>
- <li>
-   <p><strong>es</strong>: Proper name in Spanish</p>
- </li>
- <li>
-   <p><strong>p</strong>: Display priority (1–6), approximately related to brightness. A value of 6
+  <li>
+    <p><strong>id</strong>: Name without spaces</p>
+  </li>
+  <li>
+    <p><strong>n</strong>: Proper name</p>
+  </li>
+  <li>
+    <p><strong>es</strong>: Proper name in Spanish</p>
+  </li>
+  <li>
+    <p><strong>p</strong>: Display priority (1–6), approximately related to brightness. A value of 6
 denotes a guide line</p>
- </li>
- <li>
-   <p><strong>loc_lon</strong>, <strong>loc_lat</strong>: Label position in the same angular encoding as the
+  </li>
+  <li>
+    <p><strong>loc_lon</strong>, <strong>loc_lat</strong>: Label position in the same angular encoding as the
 geometry</p>
- </li>
-</ul><h3 id="constellations">Constellations<a href="#constellations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Constellations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+  </li>
+</ul><h3 id="constellations" aria-label="Constellations">Constellations<a href="#constellations" class="chulapa-heading-anchor" title="Permalink to Constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellations</span></a></h3>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POINT</code>) with 89 objects. Additionally a
 <code class="language-plaintext highlighter-rouge">constellations.csv</code> file with the attributes (no geometry) is also provided.
 The points are label positions, not constellation regions. The 89 records
 include separate entries for Serpens Caput and Serpens Cauda:</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: 3-letter designator</p>
- </li>
- <li>
-   <p><strong>name</strong>: Full IAU name</p>
- </li>
- <li>
-   <p><strong>desig</strong>: 3-letter designator again</p>
- </li>
- <li>
-   <p><strong>gen</strong>: Genitive form used for naming stars</p>
- </li>
- <li>
-   <p><strong>rank</strong>: 1-3 for differential name display by size/brightness</p>
- </li>
- <li>
-   <p><strong>en</strong>: English name. Other fields provide names in additional languages</p>
- </li>
- <li>
-   <p><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
+  <li>
+    <p><strong>id</strong>: 3-letter designator</p>
+  </li>
+  <li>
+    <p><strong>name</strong>: Full IAU name</p>
+  </li>
+  <li>
+    <p><strong>desig</strong>: 3-letter designator again</p>
+  </li>
+  <li>
+    <p><strong>gen</strong>: Genitive form used for naming stars</p>
+  </li>
+  <li>
+    <p><strong>rank</strong>: 1-3 for differential name display by size/brightness</p>
+  </li>
+  <li>
+    <p><strong>en</strong>: English name. Other fields provide names in additional languages</p>
+  </li>
+  <li>
+    <p><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
 for displaying a single constellation. These are display parameters</p>
- </li>
-</ul><h4 id="traditional-chinese-constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Traditional Chinese constellations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  </li>
+</ul><h4 id="traditional-chinese-constellations" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POINT</code>) with 312 objects. Additionally a
 <code class="language-plaintext highlighter-rouge">constellations.cn.csv</code> file with the attributes (no geometry) is also provided:</p>
+
 <ul>
- <li><strong>id</strong>: Numerical identifier</li>
- <li><strong>name</strong>: Chinese name</li>
- <li><strong>en</strong>: English translation</li>
- <li><strong>pinyin</strong>: Pinyin transcription</li>
- <li><strong>desig</strong>: Chinese name repeated for compatibility</li>
- <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
- <li><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
+  <li><strong>id</strong>: Numerical identifier</li>
+  <li><strong>name</strong>: Chinese name</li>
+  <li><strong>en</strong>: English translation</li>
+  <li><strong>pinyin</strong>: Pinyin transcription</li>
+  <li><strong>desig</strong>: Chinese name repeated for compatibility</li>
+  <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
+  <li><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
 for displaying a single constellation. These are display parameters</li>
-</ul><h3 id="constellation-boundaries">Constellation boundaries<a href="#constellation-boundaries" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Constellation boundaries</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+</ul><h3 id="constellation-boundaries" aria-label="Constellation boundaries">Constellation boundaries<a href="#constellation-boundaries" class="chulapa-heading-anchor" title="Permalink to Constellation boundaries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation boundaries</span></a></h3>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.borders.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 257 objects.</p>
+
 <ul>
- <li><strong>ids</strong>: String with format “3-letter designator A, 3-letter designator B”
+  <li><strong>ids</strong>: String with format “3-letter designator A, 3-letter designator B”
 identifying the constellations surrounding the border.</li>
 </ul>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.bounds.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTIPOLYGON</code>) with 89 objects. See
-<strong>Constellation lines</strong> for field descriptions.</p><h4 id="traditional-chinese-constellations-1">Traditional Chinese constellations<a href="#traditional-chinese-constellations-1" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Traditional Chinese constellations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+<strong>Constellation lines</strong> for field descriptions.</p><h4 id="traditional-chinese-constellations-1" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-1" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.borders.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">LINESTRING</code>) with 84 objects.</p>
+
 <ul>
- <li><strong>ids</strong>: Border identifier</li>
+  <li><strong>ids</strong>: Border identifier</li>
 </ul>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.bounds.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POLYGON</code>) with 28 objects. See
-<strong>Constellation lines</strong> for field descriptions.</p><h3 id="constellation-lines">Constellation lines<a href="#constellation-lines" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Constellation lines</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+<strong>Constellation lines</strong> for field descriptions.</p><h3 id="constellation-lines" aria-label="Constellation lines">Constellation lines<a href="#constellation-lines" class="chulapa-heading-anchor" title="Permalink to Constellation lines"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation lines</span></a></h3>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.lines.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 89 objects.</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: 3-letter designator</p>
- </li>
- <li>
-   <p><strong>rank</strong>: 1-3 for differential name display by size/brightness</p>
- </li>
- <li>
-   <p><strong>name</strong>: Full IAU name</p>
- </li>
-</ul><h4 id="traditional-chinese-constellations-2">Traditional Chinese constellations<a href="#traditional-chinese-constellations-2" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Traditional Chinese constellations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li>
+    <p><strong>id</strong>: 3-letter designator</p>
+  </li>
+  <li>
+    <p><strong>rank</strong>: 1-3 for differential name display by size/brightness</p>
+  </li>
+  <li>
+    <p><strong>name</strong>: Full IAU name</p>
+  </li>
+</ul><h4 id="traditional-chinese-constellations-2" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-2" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">constellations.lines.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 255
 features.</p>
+
 <p>Some records were removed from the
 <a href="https://github.com/ofrohn/d3-celestial/blob/master/data/constellations.lines.cn.json">original dataset</a>
 because their line geometry contained only one position. A GeoJSON
 LineString requires at least two positions. A MultiLineString contains
 arrays of such lines.</p>
+
 <ul>
- <li><strong>id</strong>: Numerical identifier</li>
- <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
- <li><strong>name</strong>: Chinese name</li>
- <li><strong>en</strong>: English translation</li>
-</ul><h3 id="dsos">DSOs<a href="#dsos" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to DSOs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
-<p>Deep-sky objects (DSOs) include galaxies, nebulae and star clusters.</p><h4 id="dso-names">DSO names<a href="#dso-names" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to DSO names</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li><strong>id</strong>: Numerical identifier</li>
+  <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
+  <li><strong>name</strong>: Chinese name</li>
+  <li><strong>en</strong>: English translation</li>
+</ul><h3 id="dsos" aria-label="DSOs">DSOs<a href="#dsos" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h3>
+
+<p>Deep-sky objects (DSOs) include galaxies, nebulae and star clusters.</p><h4 id="dso-names" aria-label="DSO names">DSO names<a href="#dso-names" class="chulapa-heading-anchor" title="Permalink to DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSO names</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">dsonames.csv</code> with 724 rows:</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: Short designator</p>
- </li>
- <li>
-   <p><strong>name</strong>: Proper name. Other fields provide translations</p>
- </li>
-</ul><h4 id="traditional-chinese-dso-names">Traditional Chinese DSO names<a href="#traditional-chinese-dso-names" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Traditional Chinese DSO names</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li>
+    <p><strong>id</strong>: Short designator</p>
+  </li>
+  <li>
+    <p><strong>name</strong>: Proper name. Other fields provide translations</p>
+  </li>
+</ul><h4 id="traditional-chinese-dso-names" aria-label="Traditional Chinese DSO names">Traditional Chinese DSO names<a href="#traditional-chinese-dso-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese DSO names</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">dsonames.cn.csv</code> with 6 rows:</p>
+
 <ul>
- <li><strong>id</strong>: Deep-sky catalog designation, such as NGC 224</li>
- <li><strong>name</strong>: Chinese name</li>
- <li><strong>desig</strong>: Catalog designation</li>
- <li><strong>en</strong>: English translation</li>
- <li><strong>pinyin</strong>: Pinyin transcription</li>
-</ul><h4 id="dsos-1">DSOs<a href="#dsos-1" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to DSOs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li><strong>id</strong>: Deep-sky catalog designation, such as NGC 224</li>
+  <li><strong>name</strong>: Chinese name</li>
+  <li><strong>desig</strong>: Catalog designation</li>
+  <li><strong>en</strong>: English translation</li>
+  <li><strong>pinyin</strong>: Pinyin transcription</li>
+</ul><h4 id="dsos-1" aria-label="DSOs">DSOs<a href="#dsos-1" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h4>
+
 <p>Several files:</p>
+
 <ul>
- <li>
-   <p><code class="language-plaintext highlighter-rouge">dsos.6.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">dsos.14.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">dsos.20.&lt;data format&gt;</code>:
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">dsos.6.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">dsos.14.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">dsos.20.&lt;data format&gt;</code>:
 the number indicates the nominal limiting magnitude.</p>
- </li>
- <li>
-   <p><code class="language-plaintext highlighter-rouge">dsos.bright.&lt;data format&gt;</code>: hand selected DSOs.</p>
- </li>
- <li>
-   <p><code class="language-plaintext highlighter-rouge">lg.&lt;data format&gt;</code>: Local group.</p>
- </li>
- <li>
-   <p><code class="language-plaintext highlighter-rouge">messier.&lt;data format&gt;</code> Messier objects.</p>
- </li>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">dsos.bright.&lt;data format&gt;</code>: hand selected DSOs.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">lg.&lt;data format&gt;</code>: Local group.</p>
+  </li>
+  <li>
+    <p><code class="language-plaintext highlighter-rouge">messier.&lt;data format&gt;</code> Messier objects.</p>
+  </li>
 </ul>
+
 <p>These catalogs contain <code class="language-plaintext highlighter-rouge">POINT</code> geometries. Attributes vary between catalogs;
 for example, Messier includes <code class="language-plaintext highlighter-rouge">alt</code> and <code class="language-plaintext highlighter-rouge">cl</code> but does not include <code class="language-plaintext highlighter-rouge">bv</code> or
 <code class="language-plaintext highlighter-rouge">morph</code>. Unknown magnitudes (<code class="language-plaintext highlighter-rouge">999</code>) must be excluded from numeric magnitude
 filters and brightness calculations.</p>
+
 <p>Common attributes include:</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: Short designator</p>
- </li>
- <li>
-   <p><strong>desig</strong>: Designator</p>
- </li>
- <li>
-   <p><strong>type</strong>: Object type: gg <em>(galaxy cluster)</em>, g: <em>(galaxy)</em>, s: <em>(spiral
+  <li>
+    <p><strong>id</strong>: Short designator</p>
+  </li>
+  <li>
+    <p><strong>desig</strong>: Designator</p>
+  </li>
+  <li>
+    <p><strong>type</strong>: Object type: gg <em>(galaxy cluster)</em>, g: <em>(galaxy)</em>, s: <em>(spiral
 galaxy)</em>, s0: <em>(lenticular gal.)</em>, sd: <em>(dwarf spheroidal gal.)</em>, i:
 <em>(irregular gal.)</em>, e: <em>(elliptical gal.)</em>, oc: <em>(open cluster)</em>, gc:
 <em>(globular cluster)</em>, dn: <em>(dark nebula)</em>, bn: <em>(bright nebula)</em>, sfr:
 <em>(star forming region)</em>, rn: <em>(reflection nebula)</em>, en: <em>(emission nebula)</em>,
 pn: <em>(planetary nebula)</em>, snr: <em>(supernova remnant)</em>.</p>
- </li>
- <li>
-   <p><strong>morph</strong>: Morphology classification depending on type</p>
- </li>
- <li>
-   <p><strong>mag</strong>: Apparent magnitude. The value 999 indicates an unavailable value</p>
- </li>
- <li>
-   <p><strong>dim</strong>: Angular dimensions in arcminutes</p>
- </li>
- <li>
-   <p><strong>bv</strong>: Blue-minus-visual color index (B−V)</p>
- </li>
- <li>
-   <p><strong>br</strong>: Relative brightness compared with magnitude 0, computed as \(100^{-1 * mag / 5}\)</p>
- </li>
- <li>
-   <p><strong>name</strong>: Proper name</p>
- </li>
+  </li>
+  <li>
+    <p><strong>morph</strong>: Morphology classification depending on type</p>
+  </li>
+  <li>
+    <p><strong>mag</strong>: Apparent magnitude. The value 999 indicates an unavailable value</p>
+  </li>
+  <li>
+    <p><strong>dim</strong>: Angular dimensions in arcminutes</p>
+  </li>
+  <li>
+    <p><strong>bv</strong>: Blue-minus-visual color index (B−V)</p>
+  </li>
+  <li>
+    <p><strong>br</strong>: Relative brightness compared with magnitude 0, computed as \(100^{-1 * mag / 5}\)</p>
+  </li>
+  <li>
+    <p><strong>name</strong>: Proper name</p>
+  </li>
 </ul>
+
 <p>Additional fields on <code class="language-plaintext highlighter-rouge">lg.&lt;data format&gt;</code>:</p>
+
 <ul>
- <li>
-   <p><strong>sub</strong>: Sub group membership: <code class="language-plaintext highlighter-rouge">MW|M31|N3109|LG</code> (Milky Way, Andromeda, NGC
+  <li>
+    <p><strong>sub</strong>: Sub group membership: <code class="language-plaintext highlighter-rouge">MW|M31|N3109|LG</code> (Milky Way, Andromeda, NGC
 3109, gen. LG)</p>
- </li>
- <li>
-   <p><strong>pop</strong>: MW populations <code class="language-plaintext highlighter-rouge">OH|YH|BD</code> (Old halo, young halo, bulge &amp; disk), M31
+  </li>
+  <li>
+    <p><strong>pop</strong>: MW populations <code class="language-plaintext highlighter-rouge">OH|YH|BD</code> (Old halo, young halo, bulge &amp; disk), M31
 populations <code class="language-plaintext highlighter-rouge">M31|GP</code> (gen. M31, great plane)</p>
- </li>
- <li>
-   <p><strong>str</strong>: Tidal streams <code class="language-plaintext highlighter-rouge">Mag|Sgr|CMa|FLS</code> (Magellanic Stream, Sagittarius
+  </li>
+  <li>
+    <p><strong>str</strong>: Tidal streams <code class="language-plaintext highlighter-rouge">Mag|Sgr|CMa|FLS</code> (Magellanic Stream, Sagittarius
 Stream, Canis Major/Monoceros Stream, Fornax-Leo-Sculptor Great Circle)</p>
- </li>
-</ul><h3 id="stars">Stars<a href="#stars" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Stars</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3><h4 id="star-names">Star names<a href="#star-names" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Star names</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  </li>
+</ul><h3 id="stars" aria-label="Stars">Stars<a href="#stars" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h3><h4 id="star-names" aria-label="Star names">Star names<a href="#star-names" class="chulapa-heading-anchor" title="Permalink to Star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Star names</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">starnames.csv</code> has 4869 rows of names and designations, independent of the
 star catalog magnitude subsets. Some name fields are empty or unavailable.</p>
+
 <ul>
- <li><strong>id</strong>: Hipparcos number</li>
- <li><strong>name</strong>: Proper name. Other fields provide translations</li>
- <li><strong>desig</strong>: Preferred display designation from the available catalog names</li>
- <li><strong>bayer</strong>: Bayer designation</li>
- <li><strong>flam</strong>: Flamsteed designation</li>
- <li><strong>var</strong>: Variable star designation</li>
- <li><strong>gl</strong>, <strong>gliese</strong>: Gliese designation fields</li>
- <li><strong>hd</strong>: Henry Draper catalog designation</li>
- <li><strong>hip</strong>: Hipparcos number again</li>
-</ul><h4 id="traditional-chinese-star-names">Traditional Chinese star names<a href="#traditional-chinese-star-names" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Traditional Chinese star names</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li><strong>id</strong>: Hipparcos number</li>
+  <li><strong>name</strong>: Proper name. Other fields provide translations</li>
+  <li><strong>desig</strong>: Preferred display designation from the available catalog names</li>
+  <li><strong>bayer</strong>: Bayer designation</li>
+  <li><strong>flam</strong>: Flamsteed designation</li>
+  <li><strong>var</strong>: Variable star designation</li>
+  <li><strong>gl</strong>, <strong>gliese</strong>: Gliese designation fields</li>
+  <li><strong>hd</strong>: Henry Draper catalog designation</li>
+  <li><strong>hip</strong>: Hipparcos number again</li>
+</ul><h4 id="traditional-chinese-star-names" aria-label="Traditional Chinese star names">Traditional Chinese star names<a href="#traditional-chinese-star-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese star names</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">starnames.cn.csv</code> with 3056 rows:</p>
+
 <ul>
- <li><strong>id</strong>: Hipparcos number</li>
- <li><strong>name</strong>: Chinese name</li>
- <li><strong>desig</strong>: Catalog designation</li>
- <li><strong>en</strong>: English translation</li>
- <li><strong>pinyin</strong>: Pinyin transcription</li>
-</ul><h4 id="stars-1">Stars<a href="#stars-1" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Stars</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
+  <li><strong>id</strong>: Hipparcos number</li>
+  <li><strong>name</strong>: Chinese name</li>
+  <li><strong>desig</strong>: Catalog designation</li>
+  <li><strong>en</strong>: English translation</li>
+  <li><strong>pinyin</strong>: Pinyin transcription</li>
+</ul><h4 id="stars-1" aria-label="Stars">Stars<a href="#stars-1" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h4>
+
 <p><code class="language-plaintext highlighter-rouge">stars.6.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">stars.8.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">stars.14.&lt;data format&gt;</code>: the
 number indicates the nominal limiting magnitude. Smaller magnitudes indicate
 brighter objects. The local <code class="language-plaintext highlighter-rouge">stars.8</code> file reaches magnitude 8.0, although the
 upstream project describes its current counterpart as reaching 8.5. These
 subsets do not guarantee a complete survey of all objects to that magnitude:</p>
+
 <ul>
- <li>
-   <p><strong>id</strong>: Star identifier (Hipparcos number)</p>
- </li>
- <li>
-   <p><strong>mag</strong>: Apparent magnitude. The value 999 indicates an unavailable value</p>
- </li>
- <li>
-   <p><strong>bv</strong>: Blue-minus-visual color index (B−V)</p>
- </li>
- <li>
-   <p><strong>br</strong>: Relative brightness compared with magnitude 0, computed as \(100^{-1 * mag / 5}\)</p>
- </li>
- <li>
-   <p><strong>name</strong>: Proper name</p>
- </li>
-</ul><h3 id="milky-way">Milky Way<a href="#milky-way" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Milky Way</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+  <li>
+    <p><strong>id</strong>: Star identifier (Hipparcos number)</p>
+  </li>
+  <li>
+    <p><strong>mag</strong>: Apparent magnitude. The value 999 indicates an unavailable value</p>
+  </li>
+  <li>
+    <p><strong>bv</strong>: Blue-minus-visual color index (B−V)</p>
+  </li>
+  <li>
+    <p><strong>br</strong>: Relative brightness compared with magnitude 0, computed as \(100^{-1 * mag / 5}\)</p>
+  </li>
+  <li>
+    <p><strong>name</strong>: Proper name</p>
+  </li>
+</ul><h3 id="milky-way" aria-label="Milky Way">Milky Way<a href="#milky-way" class="chulapa-heading-anchor" title="Permalink to Milky Way"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Milky Way</span></a></h3>
+
 <p><code class="language-plaintext highlighter-rouge">mw.&lt;data format&gt;</code> with 5 rows:</p>
+
 <ul>
- <li><strong>id</strong>: Milky Way outlines in 5 brightness steps (ol1-ol5).</li>
+  <li><strong>id</strong>: Milky Way outlines in 5 brightness steps (ol1-ol5).</li>
 </ul>
-</div></article>
-		</div>
-	</div>
-	</main></div>
-  <!-- Footer -->
-  <footer class="footer-chulapa text-center mt-0 pt-3">
-    <div class="container">
-      <div class="row">
-        <div class="col-xl-10 offset-xl-1">
-          <nav aria-label="Footer links" class="d-flex flex-wrap justify-content-center">
-            <a href="https://dieghernan.github.io/" title="footerBlog" class="chulapa-footer-sociallink lead">
-              <span class="fa-stack fa-lg" aria-hidden="true">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fas fa-blog fa-stack-1x fa-inverse"></i>
-              </span>
-              <span class="sr-only">Blog</span>
-            </a>
-            <a href="https://stackoverflow.com/users/7877917/dieghernan" title="footerStack Overflow" class="chulapa-footer-sociallink lead">
-              <span class="fa-stack fa-lg" aria-hidden="true">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-stack-overflow fa-stack-1x fa-inverse"></i>
-              </span>
-              <span class="sr-only">Stack Overflow</span>
-            </a>
-            <a href="https://commons.wikimedia.org/wiki/Special:ListFiles?limit=50&user=dieghernan84" title="footerWikiCommons" class="chulapa-footer-sociallink lead">
-              <span class="fa-stack fa-lg" aria-hidden="true">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-wikipedia-w fa-stack-1x fa-inverse"></i>
-              </span>
-              <span class="sr-only">WikiCommons</span>
-            </a>
-            <a href="https://github.com/dieghernan/" title="footerGitHub" class="chulapa-footer-sociallink lead">
-              <span class="fa-stack fa-lg" aria-hidden="true">
-                <i class="fa fa-circle fa-stack-2x"></i>
-                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-              </span>
-              <span class="sr-only">GitHub</span>
-            </a>
-          </nav>
-          <p class="mt-2 mb-3">&copy; 2026 dieghernan</p>
-          <!-- Do not remove this in order to give attributions -->
-          <p class="chulapa-footer-brand">Powered by <a href="https://dieghernan.github.io/chulapa"> <span class="chulapa">Chulapa</span> Jekyll Theme</a></p>
-          <!-- End attributions -->
+
+            </div>
+          </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>On this page
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">On this page</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close the table of contents"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Side table of contents">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#data-formats" class="nav-link">Data formats</a></li><li class="nav-item d-block"><a href="#distribution" class="nav-link">Distribution</a></li><li class="nav-item d-block"><a href="#downloads" class="nav-link">Downloads</a></li><li class="nav-item d-block"><a href="#description" class="nav-link">Description</a><ul class="nav flex-column"><li class="nav-item d-block"><a href="#asterisms" class="nav-link">Asterisms</a></li><li class="nav-item d-block"><a href="#constellations" class="nav-link">Constellations</a></li><li class="nav-item d-block"><a href="#constellation-boundaries" class="nav-link">Constellation boundaries</a></li><li class="nav-item d-block"><a href="#constellation-lines" class="nav-link">Constellation lines</a></li><li class="nav-item d-block"><a href="#dsos" class="nav-link">DSOs</a></li><li class="nav-item d-block"><a href="#stars" class="nav-link">Stars</a></li><li class="nav-item d-block"><a href="#milky-way" class="nav-link">Milky Way</a></li></ul></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
-    </div>
-  </footer>
-  <!-- Footer -->
-<!-- JS, Popper.js, and jQuery -->
-	  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
-  <script src="/celestial_data/assets/js/chulapa_script.min.js"></script>
-	<!-- start custom scripts to be placed at the bottom of the page -->
+    </main>
+
+    <footer class="chulapa-footer mt-auto py-3">
+      <div class="container text-center">
+        <nav aria-label="Footer links">
+          <ul class="list-unstyled d-flex flex-wrap align-items-center justify-content-center gap-3 mb-2">
+            <li><a class="d-flex" href="https://dieghernan.github.io/" title="Blog" aria-label="Blog"><i class="fas fa-blog fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://stackoverflow.com/users/7877917/dieghernan" title="Stack Overflow" aria-label="Stack Overflow"><i class="fab fa-stack-overflow fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://commons.wikimedia.org/wiki/Special:ListFiles?limit=50&amp;user=dieghernan84" title="WikiCommons" aria-label="WikiCommons"><i class="fab fa-wikipedia-w fs-xl" aria-hidden="true"></i></a></li>
+            <li><a class="d-flex" href="https://github.com/dieghernan/" title="GitHub" aria-label="GitHub"><i class="fab fa-github fs-xl" aria-hidden="true"></i></a></li>
+          </ul>
+        </nav>
+        <p class="mt-2 mb-3">
+          &copy; 2026 dieghernan
+        </p>
+        <!-- Theme attribution -->
+        <p class="chulapa-footer-brand mb-0">
+          Powered by <a href="https://dieghernan.github.io/chulapa2/"><span class="chulapa">chulapa2</span> Jekyll Theme</a>
+        </p>
+      </div>
+    </footer>
+    <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/sidetoc.js"></script>
+    <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/chulapa_search.js"></script>
+    <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/clipboard/chulapa_clipboard.js"></script>
+    <!-- start custom scripts to be placed at the bottom of the page -->
+
+
+
 <!-- end custom bottom scripts -->
-	</body>
+  </body>
 </html>

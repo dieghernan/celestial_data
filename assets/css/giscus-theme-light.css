@@ -1,0 +1,99 @@
+@import url("https://giscus.app/themes/light.css");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100..700&family=Inter:wght@100..900&family=Inter+Tight:wght@100..900&display=swap");
+
+/*!
+  * Bootstrap  v6.0.0-alpha.2 (https://getbootstrap.com/)
+  * Copyright 2011-2026 The Bootstrap Authors
+  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+  */
+/* Generated from https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.css by scripts/update-giscus-bootstrap-tokens.mjs. */
+main {
+  --bs-primary-base: var(--bs-blue-500);
+  --bs-white: #fff;
+  --bs-gray-025: color-mix(in oklch, var(--bs-white) 94%, oklch(60% 0.02 245deg));
+  --bs-gray-050: color-mix(in oklch, var(--bs-white) 90%, oklch(60% 0.02 245deg));
+  --bs-gray-100: color-mix(in oklch, var(--bs-white) 80%, oklch(60% 0.02 245deg));
+  --bs-gray-200: color-mix(in oklch, var(--bs-white) 60%, oklch(60% 0.02 245deg));
+  --bs-gray-700: color-mix(in oklch, var(--bs-black) 32%, oklch(60% 0.02 245deg));
+  --bs-gray-800: color-mix(in oklch, var(--bs-black) 48%, oklch(60% 0.02 245deg));
+  --bs-gray-900: color-mix(in oklch, var(--bs-black) 64%, oklch(60% 0.02 245deg));
+  --bs-gray-950: color-mix(in oklch, var(--bs-black) 70%, oklch(60% 0.02 245deg));
+  --bs-gray-975: color-mix(in oklch, var(--bs-black) 76%, oklch(60% 0.02 245deg));
+  --bs-cyan-500: oklch(69% 0.22 220deg);
+  --bs-green-500: oklch(64% 0.22 160deg);
+  --bs-red-500: oklch(60% 0.22 20deg);
+  --bs-yellow-500: oklch(88% 0.24 88deg);
+  --bs-blue-500: oklch(60% 0.24 240deg);
+  --bs-black: #000;
+}
+
+
+/* Giscus renders in a separate document, so map its roles to the skin tokens. */
+main {
+  font-family: var(--bs-body-font-family, system-ui), sans-serif;
+  --bs-bg-body: Canvas;
+  --bs-fg-body: CanvasText;
+  --bs-bg-1: color-mix(in srgb, var(--bs-bg-body) 94%, var(--bs-fg-body));
+  --bs-bg-2: color-mix(in srgb, var(--bs-bg-body) 88%, var(--bs-fg-body));
+  --bs-border-color: color-mix(in srgb, var(--bs-bg-body) 75%, var(--bs-fg-body));
+  --bs-primary-bg: Highlight;
+  --bs-primary-contrast: HighlightText;
+  --bs-link-color: LinkText;
+}
+
+html,
+html main {
+  color-scheme: light;
+}
+
+html main {
+  --color-fg-default: var(--bs-fg-body);
+  --color-fg-muted: var(--bs-fg-2, color-mix(in srgb, var(--bs-fg-body) 75%, var(--bs-bg-body)));
+  --color-fg-subtle: var(--color-fg-muted);
+  --color-canvas-default: var(--bs-bg-body);
+  --color-canvas-overlay: var(--bs-bg-body);
+  --color-canvas-inset: var(--bs-bg-1);
+  --color-canvas-subtle: var(--bs-bg-1);
+  --color-border-default: var(--bs-border-color);
+  --color-border-muted: var(--bs-border-subtle, var(--bs-border-color));
+  --color-accent-fg: var(--bs-link-color);
+  --color-accent-emphasis: var(--bs-link-hover-color, var(--bs-link-color));
+  --color-accent-muted: var(--bs-primary-border, var(--bs-border-color));
+  --color-accent-subtle: var(--bs-primary-bg-subtle, var(--bs-bg-2));
+  --color-btn-text: var(--color-fg-default);
+  --color-btn-bg: var(--bs-bg-1);
+  --color-btn-border: var(--color-border-default);
+  --color-btn-hover-bg: var(--bs-bg-2);
+  --color-btn-hover-border: var(--color-border-default);
+  --color-btn-primary-text: var(--bs-primary-contrast);
+  --color-btn-primary-bg: var(--bs-primary-bg);
+  --color-btn-primary-border: var(--color-border-default);
+  --color-btn-primary-hover-bg: color-mix(in oklab, var(--bs-primary-bg) 85%, var(--bs-bg-body));
+  --color-btn-primary-hover-border: var(--color-btn-primary-border);
+  --color-social-reaction-bg-hover: var(--bs-bg-2);
+  --color-social-reaction-bg-reacted-hover: var(--color-accent-subtle);
+}
+
+
+
+/* Apply the new palette immediately when the host switches color mode. */
+main .btn-primary {
+  transition: none;
+}
+
+main :is(button, input, select, textarea) {
+  font-family: inherit;
+}
+
+main :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--bs-heading-font-family, inherit);
+}
+
+main :is(code, pre) {
+  font-family: var(--bs-font-mono, monospace);
+}
+
+/* Bootstrap's root defaults are unlayered. Keep these rules at :root specificity. */
+    
+    
+
