@@ -1,0 +1,36 @@
+---
+layout: minimal
+title: "404"
+subtitle: Page not found
+header_type: none
+excerpt: Page not found
+permalink: /404.html
+robots: noindex
+sitemap: false
+---
+{%- comment -%}
+  chulapa's 404 page, as sites build it from theme files: better404.js links
+  the closest address in the sitemap and, with search.provider set, a search
+  box lists the first results and links to the search page.
+{%- endcomment -%}
+<main class="container flex-fill d-flex flex-column justify-content-center py-7 text-center">
+      <h1 class="fs-6xl fw-bold">4<i class="bi bi-x-circle mx-1" aria-hidden="true"></i><span class="visually-hidden">0</span>4</h1>
+      <h2 class="fs-2xl">{{ page.subtitle }}</h2>
+      <div class="row justify-content-center mt-5">
+        <div class="col-12 md:col-8">
+          {%- comment -%} Body text: Bootstrap 6's warning text is below 4.5:1 on its surface (#24). {%- endcomment %}
+          <div class="alert theme-warning fg-body" role="status">
+            <p class="fw-bold mb-0">Perhaps you're looking for <span id="four-oh-four-suggestion"></span>?</p>
+          </div>
+        </div>
+      </div>
+      {%- if site.search.provider %}
+      <div class="row justify-content-center mt-5 text-start">
+        <div class="col-12 md:col-8">
+          <h2 class="fs-lg"><i class="bi bi-search me-2" aria-hidden="true"></i>{{ site.search.label | default: 'Search' }}</h2>
+{% include search/local.html mode='inline' indent='          ' %}
+        </div>
+      </div>
+      {%- endif %}
+    </main>
+    <script src="{{ '/assets/js/better404/better404.js' | absolute_url }}"></script>

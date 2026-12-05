@@ -1,32 +1,40 @@
 # Site configuration
-remote_theme: dieghernan/chulapa
+remote_theme: dieghernan/chulapa2@main
+fa_version: 7
 
 # Site identity and SEO
-locale: en-US
+lang: en-US
 title: Celestial Data
 subtitle: Celestial datasets in GeoJSON and GeoPackage formats
-description: Celestial datasets for the J2000 epoch, derived from d3-celestial and
-  processed with R and sf.
-url: https://dieghernan.github.io
+description: Celestial datasets for the J2000 epoch, derived from d3-celestial
+  and processed with R and sf.
+url: "https://dieghernan.github.io"
 baseurl: "/celestial_data"
 repository: dieghernan/celestial_data
 timezone: Europe/Madrid
 
 # Sharing images
-og_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
-og_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star map
-  and blue constellation lines on a dark background.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
-twitter_site: dhernangomez
+social_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
+social_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star
+  map and blue constellation lines on a dark background.
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
+x_handle: dhernangomez
 
+# Search
+search:
+  provider              : minisearch
+  landing_page          : /search.html
+  maxwords              : 1000
+  
 # Author and publisher
 author:
   name: dieghernan
   url: https://dieghernan.github.io/
   avatar: https://dieghernan.github.io/assets/img/site/avatar.png
   location: Madrid, Spain
+  x_handle: dhernangomez
   links:
   - url: https://x.com/dhernangomez
     icon: fab fa-square-x-twitter
@@ -60,14 +68,18 @@ navbar:
     img: "./assets/icons/android-chrome-192x192.png"
   nav:
   - title: Downloads
-    url: https://dieghernan.github.io/celestial_data/downloads/
+    url: /downloads/
   - title: Preview
-    url: https://dieghernan.github.io/celestial_data/preview
-  - title: Data description
-    url: https://dieghernan.github.io/celestial_data/data
-  - title: Data sources
-    url: https://dieghernan.github.io/celestial_data/sources
-  - title: <i class="fab fa-github mr-1" aria-hidden="true"></i><span class="d-lg-none">GitHub</span><span class="sr-only">GitHub repo of this project</span>
+    url: /preview
+  - title: Metadata
+    child:
+    - title: Data description
+      url: /data
+    - title: Data sources
+      url: /sources
+  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
+      class="lg:d-none">GitHub</span><span class="visually-hidden">GitHub repo
+      of this project</span>
     url: https://github.com/dieghernan/celestial_data
 footer:
   links:
@@ -92,15 +104,34 @@ chulapa-skin:
     border-radius-lg: 0
 
 # Content and build settings
-permalink: "/:year:month:day_:title/"
+
+collections:
+  datasets:
+    output: true
+    permalink: /datasets/:name
+collections_dir: collections
+
+permalink: "/:title"
 defaults:
 - scope:
     path: ''
   values:
     layout: default
     header_type: base
-    mathjax: true
     include_on_search: false
+    mathjax: true
+- scope:
+    path: ''
+    type: datasets
+  values:
+    include_on_search: true
+    show_breadcrumb: true
+    show_related: true
+    header_image: https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp
+    breadcrumb_list:
+    - label: Downloads
+      url: /downloads/
+
 include:
 - _pages
 - data
@@ -135,19 +166,14 @@ exclude:
 - AGENTS.md
 - Gemfile.lock
 - ".bundle"
+- ".Rproj.user"
+- "celestial_data.Rproj"
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
 - jekyll-include-cache
 - jekyll-sitemap
+
 sass:
   sass_dir: _sass
   style: compressed
-  quiet_deps: true
-  silence_deprecations:
-  - import
-  - global-builtin
-  - color-functions
-  - abs-percent
-  - function-units
-  - if-function

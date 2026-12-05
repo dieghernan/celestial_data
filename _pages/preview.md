@@ -16,9 +16,9 @@ as seen from your location. The Mercator view does not show the poles.
 ## Leaflet preview
 
 <div class="celestial-preview-controls">
-  <div class="form-group">
-    <label for="geojson_file">Select a file</label>
-    <select id="geojson_file" class="custom-select" aria-describedby="preview-help">
+  <div class="form-field mb-5">
+    <label class="form-label" for="geojson_file">Select a file</label>
+    <select id="geojson_file" class="form-control" aria-describedby="preview-help">
       <optgroup label="Polygons">
         <option value="mw" selected>Milky Way</option>
         <option value="constellations.bounds">Constellations (Bounds)</option>
@@ -40,11 +40,11 @@ as seen from your location. The Mercator view does not show the poles.
         <option value="stars.6">Stars (magnitude 6 or less)</option>
       </optgroup>
     </select>
-  </div>
-  <div class="d-flex flex-wrap mb-3">
-    <button id="preview-reset" class="btn btn-secondary mr-2 mb-2" type="button">Reset view</button>
-    <a id="preview-download" class="btn btn-outline-primary mb-2"
+    <div class="d-flex flex-wrap mb-3">
+      <button id="preview-reset" class="btn-solid theme-secondary me-3 mb-3" type="button">Reset view</button>
+      <a id="preview-download" class="btn-outline theme-primary mb-3"
        href="{{ '/data/mw.min.geojson' | relative_url }}">Download selected GeoJSON</a>
+    </div>    
   </div>
 </div>
 <p id="preview-help" class="small">Choose a dataset to load it. Use the map's zoom
@@ -53,7 +53,7 @@ The previous dataset remains visible until its replacement has loaded.</p>
 <p id="preview-status" role="status" aria-live="polite" aria-atomic="true">The interactive preview requires JavaScript.</p>
 <div id="preview-error" role="alert" hidden>
   <p id="preview-error-text"></p>
-  <button id="preview-retry" class="btn btn-secondary mb-3" type="button">Retry loading</button>
+  <button id="preview-retry" class="btn-solid theme-secondary mb-5" type="button">Retry loading</button>
 </div>
 <div id="mapid" class="celestial-preview-map" role="region"
      aria-label="Interactive preview of celestial geometry" aria-describedby="preview-help"

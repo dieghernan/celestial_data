@@ -6,7 +6,7 @@
     <p class="small">{{ include.dataset.count }} {% if include.dataset.geometry %}features · {{ include.dataset.geometry }}{% else %}rows · name table{% endif %}</p>
     <div class="mt-auto">
       {% for file in include.dataset.distributions %}
-      <a class="btn btn-outline-info btn-sm mb-2" href="{{ '/data/' | append: file.filename | relative_url }}" download aria-label="Download {{ include.dataset.name | escape }} as {{ file.label }} ({{ file.size }})">{{ file.label }} · {{ file.size }}</a>
+      <a class="btn-outline theme-info btn-sm mb-3" href="{{ '/data/' | append: file.filename | relative_url }}" download aria-label="Download {{ include.dataset.name | escape }} as {{ file.label }} ({{ file.size }})">{{ file.label }} · {{ file.size }}</a>
       {% endfor %}
     </div>
   </div>

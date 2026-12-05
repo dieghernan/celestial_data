@@ -6,13 +6,13 @@ header_type: hero
 subtitle: Celestial datasets in GeoJSON and GeoPackage formats
 excerpt: This project provides several datasets in GeoJSON
   and GeoPackage format of celestial objects for the J2000 epoch.
-header_img: https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp
-og_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
-og_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star map
+header_image: https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp
+social_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
+social_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star map
   and blue constellation lines on a dark background.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
 project_links:
     - url: https://github.com/dieghernan/celestial_data/tree/main/data
       icon: fab fa-github
@@ -64,8 +64,13 @@ https://cdn.jsdelivr.net/gh/dieghernan/celestial_data@main/data/mw.min.geojson
 Browse **19 geographic datasets** and **six complementary CSV tables**.
 Each dataset page provides direct downloads, file sizes and metadata.
 
-<a class="btn btn-primary mb-3" href="{{ '/downloads/' | relative_url }}">Browse datasets and downloads</a>
-<a class="btn btn-outline-primary mb-3" href="{{ '/preview' | relative_url }}">Preview selected datasets</a>
+
+<div class="d-flex flex-column">
+  <div class="btn-group align-self-center" role="group">
+    <a class="btn-solid theme-primary mb-5" href="{{ '/downloads/' | relative_url }}">Browse datasets and downloads</a>
+    <a class="btn-outline theme-primary mb-5" href="{{ '/preview' | relative_url }}">Preview selected datasets</a>
+  </div>
+</div>
 
 GeoJSON and GeoPackage contain spatial features. Minified GeoJSON removes
 whitespace without simplifying geometries. The CSV files contain attributes

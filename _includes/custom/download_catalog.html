@@ -3,7 +3,7 @@
 <h2 id="{{ group.name | slugify }}">{{ group.name | escape }}</h2>
 <div class="row">
   {% for dataset in group.items %}
-  <div class="col-12 col-lg-6 mb-3">{% include custom/download_card.html dataset=dataset heading='h3' %}</div>
+  <div class="col-12 lg:col-6 mb-5">{% include custom/download_card.html dataset=dataset heading='p' %}</div>
   {% endfor %}
 </div>
 {% endfor %}
