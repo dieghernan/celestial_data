@@ -517,6 +517,57 @@ SOFTWARE.
 }
 
 /* ==========================================================================
+   Theme images
+   ========================================================================== */
+
+/* Bootstrap's utilities and components sit in cascade layers, so a site's
+   unlayered rule for every img element, such as max-width: 95% or
+   height: auto, beats them. Theme images set their boxes in these rules
+   instead, so keep them unlayered (#134). */
+:is(
+  .chulapa-header-banner,
+  .chulapa-hero-img,
+  .chulapa-cloud-img,
+  .chulapa-indexcard-img,
+  .chulapa-simplelist-img,
+  .chulapa-masonry-img,
+  .chulapa-related-img,
+  :where(.chulapa-author) .avatar-img
+) {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: none;
+  margin: 0;
+}
+
+:is(.chulapa-hero-img, .chulapa-cloud-img, .chulapa-indexcard-img) {
+  position: absolute;
+  inset: 0;
+}
+
+:is(
+  .chulapa-hero-img,
+  .chulapa-cloud-img,
+  .chulapa-indexcard-img,
+  .chulapa-simplelist-img,
+  :where(.chulapa-author) .avatar-img
+) {
+  block-size: 100%;
+}
+
+:is(
+  .chulapa-header-banner,
+  .chulapa-hero-img,
+  .chulapa-cloud-img,
+  .chulapa-indexcard-img,
+  .chulapa-simplelist-img,
+  .chulapa-related-img,
+  :where(.chulapa-author) .avatar-img
+) {
+  object-fit: cover;
+}
+
+/* ==========================================================================
    Headers
    ========================================================================== */
 
@@ -525,7 +576,12 @@ SOFTWARE.
 }
 
 .chulapa-header-banner {
-  height: 20vh;
+  block-size: 20vh;
+}
+
+/* The photo sits behind the header's content and its overlay. */
+.chulapa-hero-img {
+  z-index: -1;
 }
 
 .chulapa-header-image {
@@ -728,14 +784,6 @@ body {
   background-color: color-mix(in oklch, var(--bs-primary-base) 30%, transparent);
 }
 
-.chulapa-indexcard-img {
-  position: absolute;
-  inset: 0;
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-}
-
 @media (min-width: 576px) {
   .chulapa-indexcard {
     flex-direction: row;
@@ -806,9 +854,6 @@ body {
 }
 
 .chulapa-simplelist-img {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
   border-radius: var(--bs-radius-3);
 }
 
@@ -816,6 +861,10 @@ body {
    grew with the screen (8vmax): from 4rem on phones to 6rem on wide screens. */
 .chulapa-author .avatar {
   --bs-avatar-size: clamp(4rem, 8vmax, 6rem);
+}
+
+.chulapa-author .avatar-img {
+  border-radius: var(--bs-avatar-border-radius, 50%);
 }
 
 /* Chulapa's author card and share links keep links in the text color until hovered. */
@@ -1039,8 +1088,14 @@ body {
 }
 
 .chulapa-search-img {
+  flex-shrink: 0;
   inline-size: clamp(4rem, 20%, 7.5rem);
+  max-inline-size: none;
+  margin-block: 0;
+  margin-inline: auto 0;
   aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0.5rem;
 }
 
 /* Chulapa's heading permalinks appear on hover and keyboard focus, and stay visible on touch screens. */
@@ -1138,6 +1193,11 @@ body {
 
 .chulapa-related .card-img-top {
   aspect-ratio: 3 / 2;
+}
+
+.chulapa-related-img {
+  border-start-start-radius: var(--bs-card-inner-border-radius);
+  border-start-end-radius: var(--bs-card-inner-border-radius);
 }
 
 /* Chulapa's related and random cards set their titles in the heading face, in the text color until hovered. */
@@ -1357,6 +1417,11 @@ details:not(.accordion-item)[open] > summary::before {
   text-decoration: none;
 }
 
+/* The fixed corners of Bootstrap's .rounded-3, which these images used. */
+.chulapa-cloud-img {
+  border-radius: 0.25rem;
+}
+
 /* Spotify's player is a light document with transparent corners. Declare
    the frame light, as chulapa did, so dark skins do not paint an opaque
    backdrop behind those corners. */
@@ -1381,6 +1446,11 @@ details:not(.accordion-item)[open] > summary::before {
   break-inside: avoid;
 }
 
+/* Gallery images keep the fixed corners of Bootstrap's .rounded-5. */
+.chulapa-masonry-img {
+  border-radius: 0.5rem;
+}
+
 /* Carousel images share a height and keep their proportions, as in chulapa.
    Bootstrap's auto-width items let the neighbours peek at the sides instead
    of leaving empty bands around narrow images. */
@@ -1395,9 +1465,13 @@ details:not(.accordion-item)[open] > summary::before {
   padding-inline: var(--chulapa-carousel-start, 0) var(--chulapa-carousel-end, 0);
 }
 
-.chulapa-carousel img {
+.chulapa-carousel-img {
+  display: block;
   block-size: min(60vh, 28rem);
   max-inline-size: 85cqi;
+  margin: 0;
+  object-fit: cover;
+  border-radius: 0.5rem;
 }
 
 /* Chulapa's Kramdown callouts, such as {: .callout-note}. Each type takes
