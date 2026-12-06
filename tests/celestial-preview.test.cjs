@@ -8,9 +8,11 @@ const source = fs.readFileSync(path.join(__dirname, "../assets/js/celestial-prev
 const collection = (id) => ({ type: "FeatureCollection", features: [{ id }] });
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
-function setup({ leaflet = true } = {}) {
+function setup({ leaflet = true, single = false } = {}) {
   const nodes = {};
-  for (const id of ["mapid", "geojson_file", "preview-status", "preview-error", "preview-error-text", "preview-download", "preview-reset", "preview-retry"]) {
+  const ids = ["mapid", "preview-status", "preview-error", "preview-error-text", "preview-reset", "preview-retry"];
+  if (!single) ids.push("geojson_file", "preview-download");
+  for (const id of ids) {
     nodes[id] = {
       handlers: {},
       dataset: { url: "/celestial_data/data/" },
@@ -19,27 +21,39 @@ function setup({ leaflet = true } = {}) {
     };
   }
   const selected = nodes.geojson_file;
-  selected.value = "mw";
-  selected.selectedOptions = [{ textContent: "Milky Way" }];
+  if (single) {
+    Object.assign(nodes.mapid.dataset, { dataset: "lg", label: "Local Group" });
+  } else {
+    selected.value = "mw";
+    selected.selectedOptions = [{ textContent: "Milky Way" }];
+  }
+  const observers = [];
+  class IntersectionObserver {
+    constructor(callback) { this.callback = callback; observers.push(this); }
+    observe(target) { this.target = target; }
+    disconnect() { this.disconnected = true; }
+  }
   const pending = [];
   const layers = [];
+  let maps = 0;
   const map = {
     fitBounds() {},
     removeLayer(layer) { layers.splice(layers.indexOf(layer), 1); },
   };
   const L = {
-    map: () => map,
+    map: () => { maps += 1; return map; },
     tileLayer: {},
     geoJSON: (data) => ({ data, addTo() { layers.push(this); } }),
   };
   const fetch = (url, options) => new Promise((resolve, reject) => pending.push({ url, options, resolve, reject }));
   vm.runInNewContext(source, {
-    window: leaflet ? { L } : {}, L,
+    window: leaflet ? { L, IntersectionObserver } : {}, L,
     document: { getElementById: (id) => nodes[id] },
     fetch, AbortController,
   });
   return {
-    nodes, pending, layers,
+    nodes, pending, layers, observers,
+    get maps() { return maps; },
     select(value) {
       selected.value = value;
       selected.selectedOptions = [{ textContent: value }];
@@ -115,4 +129,39 @@ test("a stale failure cannot overwrite a successful newer selection", async () =
   assert.equal(ui.nodes["preview-error"].hidden, true);
   assert.match(ui.nodes["preview-status"].textContent, /^messier loaded/);
   assert.equal(ui.nodes.mapid["aria-busy"], "false");
+});
+
+test("a dataset page waits until the map is visible, then loads its dataset", async () => {
+  const ui = setup({ single: true });
+  assert.equal(ui.maps, 0);
+  assert.equal(ui.pending.length, 0);
+  ui.observers[0].callback([{ isIntersecting: false }]);
+  assert.equal(ui.pending.length, 0);
+  ui.observers[0].callback([{ isIntersecting: true }]);
+  assert.equal(ui.observers[0].disconnected, true);
+  assert.equal(ui.maps, 1);
+  assert.equal(ui.pending[0].url, "/celestial_data/data/lg.min.geojson");
+  await ui.respond(0);
+  assert.equal(ui.layers.length, 1);
+  assert.match(ui.nodes["preview-status"].textContent, /^Local Group loaded: 1 feature\./);
+});
+
+test("a dataset page reports failures without a download link and can retry", async () => {
+  const ui = setup({ single: true });
+  ui.observers[0].callback([{ isIntersecting: true }]);
+  ui.pending[0].resolve({ ok: false, status: 404 });
+  await tick();
+  assert.equal(ui.nodes["preview-error"].hidden, false);
+  assert.match(ui.nodes["preview-error-text"].textContent, /Retry or download the GeoJSON\./);
+  ui.nodes["preview-retry"].handlers.click();
+  await ui.respond(1);
+  assert.equal(ui.layers.length, 1);
+  assert.equal(ui.nodes["preview-error"].hidden, true);
+});
+
+test("a dataset page disables the map controls if Leaflet fails to load", () => {
+  const ui = setup({ single: true, leaflet: false });
+  assert.equal(ui.pending.length, 0);
+  assert.equal(ui.nodes["preview-reset"].disabled, true);
+  assert.match(ui.nodes["preview-status"].textContent, /Download the GeoJSON instead\./);
 });

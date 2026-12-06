@@ -4,53 +4,67 @@
   const container = document.getElementById("mapid");
   if (!container) return;
 
+  // The preview page offers a dataset selector and a download link.
+  // Dataset pages show a single dataset named by data-dataset.
   const select = document.getElementById("geojson_file");
   const status = document.getElementById("preview-status");
   const error = document.getElementById("preview-error");
   const errorText = document.getElementById("preview-error-text");
   const download = document.getElementById("preview-download");
+  const reset = document.getElementById("preview-reset");
+
+  const selectedId = () => (select ? select.value : container.dataset.dataset);
+  const selectedLabel = () => (select ? select.selectedOptions[0].textContent : container.dataset.label);
+  const selectedUrl = () => `${container.dataset.url}${selectedId()}.min.geojson`;
 
   if (!window.L) {
-    document.getElementById("preview-reset").disabled = true;
-    status.textContent = "The interactive map could not be initialized. Download the selected GeoJSON instead.";
-    select.addEventListener("change", () => {
-      download.href = `${container.dataset.url}${select.value}.min.geojson`;
-    });
+    reset.disabled = true;
+    status.textContent = select
+      ? "The interactive map could not be initialized. Download the selected GeoJSON instead."
+      : "The interactive map could not be initialized. Download the GeoJSON instead.";
+    if (select) {
+      select.addEventListener("change", () => {
+        download.href = selectedUrl();
+      });
+    }
     return;
   }
 
-  const map = L.map(container, {
-    minZoom: 0,
-    maxZoom: 18,
-    preferCanvas: true,
-    maxBounds: [[-90, -180], [90, 180]],
-  });
-  const resetView = () => map.fitBounds([[-85, -180], [85, 180]], { animate: false });
-  resetView();
-  document.getElementById("preview-reset").addEventListener("click", resetView);
-
-  if (L.tileLayer.provider) {
-    const background = L.tileLayer.provider("CartoDB.DarkMatterNoLabels", {
-      apikey: "cb1_5619_1_b2e6946e6183e8692f337d2e",
-      noWrap: true,
-    }).addTo(map);
-    L.control.layers({}, { "Geographic background": background }).addTo(map);
-  }
-
+  let map;
   let activeLayer;
   let controller;
   let requestNumber = 0;
+  const resetView = () => map.fitBounds([[-85, -180], [85, 180]], { animate: false });
+
+  function initMap() {
+    map = L.map(container, {
+      minZoom: 0,
+      maxZoom: 18,
+      preferCanvas: true,
+      maxBounds: [[-90, -180], [90, 180]],
+    });
+    resetView();
+    reset.addEventListener("click", resetView);
+
+    if (L.tileLayer.provider) {
+      const background = L.tileLayer.provider("CartoDB.DarkMatterNoLabels", {
+        apikey: "cb1_5619_1_b2e6946e6183e8692f337d2e",
+        noWrap: true,
+      }).addTo(map);
+      L.control.layers({}, { "Geographic background": background }).addTo(map);
+    }
+  }
 
   async function loadSelected() {
     const request = ++requestNumber;
     if (controller) controller.abort();
     controller = new AbortController();
-    const selectedLabel = select.selectedOptions[0].textContent;
-    const url = `${container.dataset.url}${select.value}.min.geojson`;
-    download.href = url;
+    const label = selectedLabel();
+    const url = selectedUrl();
+    if (download) download.href = url;
     error.hidden = true;
     container.setAttribute("aria-busy", "true");
-    status.textContent = `Loading ${selectedLabel}…`;
+    status.textContent = `Loading ${label}…`;
 
     try {
       const response = await fetch(url, { signal: controller.signal });
@@ -73,18 +87,36 @@
       if (activeLayer) map.removeLayer(activeLayer);
       activeLayer = layer;
       const count = data.features.length;
-      status.textContent = `${selectedLabel} loaded: ${count.toLocaleString()} ${count === 1 ? "feature" : "features"}.`;
+      status.textContent = `${label} loaded: ${count.toLocaleString()} ${count === 1 ? "feature" : "features"}.`;
     } catch (failure) {
       if (request !== requestNumber || failure.name === "AbortError") return;
       status.textContent = "Dataset loading failed.";
-      errorText.textContent = `Could not load ${selectedLabel}. ${activeLayer ? "The previous dataset remains visible. " : ""}Retry or download the selected GeoJSON.`;
+      const fallback = select ? "Retry or download the selected GeoJSON." : "Retry or download the GeoJSON.";
+      errorText.textContent = `Could not load ${label}. ${activeLayer ? "The previous dataset remains visible. " : ""}${fallback}`;
       error.hidden = false;
     } finally {
       if (request === requestNumber) container.setAttribute("aria-busy", "false");
     }
   }
 
-  select.addEventListener("change", loadSelected);
-  document.getElementById("preview-retry").addEventListener("click", loadSelected);
-  loadSelected();
+  function start() {
+    initMap();
+    if (select) select.addEventListener("change", loadSelected);
+    document.getElementById("preview-retry").addEventListener("click", loadSelected);
+    loadSelected();
+  }
+
+  // On dataset pages, wait until the map is near the viewport so readers who
+  // only want the downloads do not fetch tiles and GeoJSON.
+  if (!select && window.IntersectionObserver) {
+    status.textContent = "The preview loads when the map scrolls into view.";
+    const observer = new window.IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      start();
+    }, { rootMargin: "200px" });
+    observer.observe(container);
+  } else {
+    start();
+  }
 })();

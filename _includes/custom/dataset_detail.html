@@ -2,6 +2,36 @@
 {% include custom/download_card.html dataset=dataset heading='p' %}
 
 <p class="mt-3">{% if dataset.geometry %}These are J2000 celestial coordinates encoded as geographic geometries for use in GIS software. They do not describe locations on Earth or the current sky above an observer. Minified GeoJSON removes whitespace; it does not simplify geometry.{% else %}This CSV contains names and identifiers without geometry. Use the identifiers to relate names to the relevant catalogs, checking their catalog conventions first.{% endif %}</p>
+{% capture preview_id %}{% include custom/preview_id.html %}{% endcapture %}
+{% if preview_id != '' %}
+<h2 class="h5 mt-4" id="dataset-preview">Preview</h2>
+<p id="preview-help" class="small">The map loads when it scrolls into view. The geographic background is a visual reference, not the night sky above your location. Use the map's zoom buttons or focus the map to pan with the arrow keys and zoom with + and −.</p>
+<button id="preview-reset" class="btn-solid theme-secondary mb-3" type="button">Reset view</button>
+<p id="preview-status" role="status" aria-live="polite" aria-atomic="true">The interactive preview requires JavaScript.</p>
+<div id="preview-error" role="alert" hidden>
+  <p id="preview-error-text"></p>
+  <button id="preview-retry" class="btn-solid theme-secondary mb-3" type="button">Retry loading</button>
+</div>
+<div id="mapid" class="celestial-preview-map mb-4" role="region"
+     aria-labelledby="dataset-preview" aria-describedby="preview-help"
+     data-url="{{ '/data/' | relative_url }}" data-dataset="{{ preview_id }}"
+     data-label="{{ dataset.name | escape }}"></div>
+{% endif %}
+{% assign sample = site.data.csv_samples[dataset.id] %}
+{% if sample %}
+<h2 class="h5 mt-4" id="dataset-sample">Sample</h2>
+<p class="small">{% if sample.rows.size < dataset.count %}The first {{ sample.rows.size }} of {{ dataset.count }} rows.{% else %}All {{ dataset.count }} rows.{% endif %} <code>NA</code> marks a missing value in the source.</p>
+<table class="table table-sm table-striped text-nowrap" aria-labelledby="dataset-sample">
+  <thead>
+    <tr>{% for header in sample.headers %}<th scope="col">{{ header | escape }}</th>{% endfor %}</tr>
+  </thead>
+  <tbody>
+    {% for row in sample.rows %}
+    <tr>{% for cell in row %}<td>{{ cell | escape }}</td>{% endfor %}</tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
 <p>Derived from <a href="https://github.com/ofrohn/d3-celestial/">d3-celestial</a> by Olaf Frohn and processed with <strong>R</strong> and <strong>sf</strong> by Diego Hernangómez. Distributed under the <a href="https://opensource.org/licenses/BSD-3-Clause">BSD 3-Clause license</a>.</p>
 <p>The DOI <a href="https://doi.org/10.5281/zenodo.7561601">10.5281/zenodo.7561601</a> identifies the Celestial Data collection. Downloads here follow the repository's main branch and may differ from an archived release.</p>
 <p><a href="{{ '/data' | relative_url }}">Field descriptions</a> · <a href="{{ '/sources' | relative_url }}">Data sources</a> · <a href="{{ '/preview' | relative_url }}">Interactive preview of selected datasets</a></p>

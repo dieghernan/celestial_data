@@ -1,0 +1,8 @@
+{%- comment -%}
+  Outputs the current dataset id when its minified GeoJSON is small enough
+  for an inline Leaflet preview (1 MB or less), and nothing otherwise.
+{%- endcomment -%}
+{%- assign preview_dataset = site.data.datasets | where: 'id', page.dataset_id | first -%}
+{%- assign preview_filename = preview_dataset.id | append: '.min.geojson' -%}
+{%- assign preview_file = preview_dataset.distributions | where: 'filename', preview_filename | first -%}
+{%- if preview_file and preview_file.bytes <= 1000000 -%}{{ preview_dataset.id }}{%- endif -%}
