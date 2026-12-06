@@ -531,7 +531,6 @@ SOFTWARE.
   .chulapa-indexcard-img,
   .chulapa-simplelist-img,
   .chulapa-masonry-img,
-  .chulapa-related-img,
   :where(.chulapa-author) .avatar-img
 ) {
   display: block;
@@ -561,7 +560,6 @@ SOFTWARE.
   .chulapa-cloud-img,
   .chulapa-indexcard-img,
   .chulapa-simplelist-img,
-  .chulapa-related-img,
   :where(.chulapa-author) .avatar-img
 ) {
   object-fit: cover;
@@ -759,12 +757,7 @@ body {
 .chulapa-landing .chulapa-related {
   --bs-card-bg: transparent;
   --bs-card-border-color: var(--_landing-color);
-  --bs-card-cap-bg: transparent;
   color: var(--_landing-color);
-}
-
-.chulapa-landing .chulapa-related .card-footer {
-  border-top-color: var(--_landing-color);
 }
 
 /* ==========================================================================
@@ -1189,15 +1182,6 @@ body {
   .chulapa-recommendations .carousel-inner {
     --bs-carousel-items: 3;
   }
-}
-
-.chulapa-related .card-img-top {
-  aspect-ratio: 3 / 2;
-}
-
-.chulapa-related-img {
-  border-start-start-radius: var(--bs-card-inner-border-radius);
-  border-start-end-radius: var(--bs-card-inner-border-radius);
 }
 
 /* Chulapa's related and random cards set their titles in the heading face, in the text color until hovered. */
