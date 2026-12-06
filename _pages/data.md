@@ -1,6 +1,7 @@
 ---
 title: Data description
 permalink: /data
+mathjax: true
 excerpt: Description of the data provided
 show_sidetoc: true
 project_links:

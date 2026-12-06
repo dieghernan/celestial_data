@@ -24,10 +24,9 @@ x_handle: dhernangomez
 
 # Search
 search:
-  provider              : minisearch
-  landing_page          : /search.html
-  maxwords              : 1000
-  
+  provider: minisearch
+  maxwords: 1000
+
 # Author and publisher
 author:
   name: dieghernan
@@ -65,7 +64,7 @@ navbar:
   expand: lg
   brand:
     title: Celestial Data
-    img: "./assets/icons/android-chrome-192x192.png"
+    img: /assets/icons/android-chrome-192x192.png
   nav:
   - title: Downloads
     url: /downloads/
@@ -110,10 +109,8 @@ chulapa-skin:
 collections:
   datasets:
     output: true
-    permalink: /datasets/:name
+    permalink: /datasets/:name/
 collections_dir: collections
-
-permalink: "/:title"
 defaults:
 - scope:
     path: ''
@@ -121,7 +118,6 @@ defaults:
     layout: default
     header_type: base
     include_on_search: false
-    mathjax: true
 - scope:
     path: ''
     type: datasets
@@ -137,12 +133,8 @@ defaults:
 include:
 - _pages
 - data
-compress_html:
-  clippings: all
-  blanklines: true
 markdown: kramdown
 highlighter: rouge
-lsi: false
 excerpt_separator: "\n\n"
 kramdown:
   input: GFM
@@ -154,7 +146,6 @@ kramdown:
   toc_levels: 2..6
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
-incremental: false
 exclude:
 - scripts
 - tests
@@ -177,5 +168,4 @@ plugins:
 - jekyll-sitemap
 
 sass:
-  sass_dir: _sass
   style: compressed
