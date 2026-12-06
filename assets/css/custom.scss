@@ -3,13 +3,9 @@
 @charset "utf-8";
 // Your custom css /scss here
 
-img {
-    max-width: 95%;
-    height: auto;
+// chulapa2 centers content images and limits them to 95% of the column.
+article img:not([class]) {
     border-radius: 0;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .celestial-preview-map.leaflet-container {

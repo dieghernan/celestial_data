@@ -71,6 +71,8 @@ navbar:
     url: /downloads/
   - title: Preview
     url: /preview
+  - title: Tags
+    url: /tags
   - title: Metadata
     child:
     - title: Data description
