@@ -66,14 +66,10 @@ navbar:
     title: Celestial Data
     img: /assets/icons/android-chrome-192x192.png
   nav:
-  - title: Datasets
-    url: /datasets
   - title: Downloads
     url: /downloads/
   - title: Preview
     url: /preview
-  - title: Tags
-    url: /tags
   - title: Metadata
     child:
     - title: Data description
