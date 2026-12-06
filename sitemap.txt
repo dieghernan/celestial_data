@@ -26,5 +26,6 @@ https://dieghernan.github.io/celestial_data/datasets
 https://dieghernan.github.io/celestial_data/downloads/
 https://dieghernan.github.io/celestial_data/
 https://dieghernan.github.io/celestial_data/preview
+https://dieghernan.github.io/celestial_data/search
 https://dieghernan.github.io/celestial_data/sources
 https://dieghernan.github.io/celestial_data/tags

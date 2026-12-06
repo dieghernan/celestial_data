@@ -1,6 +1,8 @@
 (() => {
   const root = document.documentElement;
   const storageKey = "chulapa2-color-mode";
+  // chulapa stored the visitor's choice under this key.
+  const legacyStorageKey = "chulapa-theme";
   const prefersDark = matchMedia("(prefers-color-scheme: dark)");
   let mode = root.dataset.bsTheme || "light";
 
@@ -15,7 +17,14 @@
   });
 
   try {
-    const stored = localStorage.getItem(storageKey);
+    let stored = localStorage.getItem(storageKey);
+    if (stored === null) {
+      stored = localStorage.getItem(legacyStorageKey);
+      if (stored !== null) {
+        localStorage.setItem(storageKey, stored);
+        localStorage.removeItem(legacyStorageKey);
+      }
+    }
     if (stored === "light" || stored === "dark") mode = stored;
     if (stored === "system" || stored === "auto") mode = "system";
   } catch {

@@ -5,13 +5,15 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-05 -->
+    <!-- Page build 2026-12-06 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Tags · Celestial Data</title>
     <link rel="canonical" href="https://dieghernan.github.io/celestial_data/tags">
     <meta property="og:url" content="https://dieghernan.github.io/celestial_data/tags">
+    <meta name="description" content="Celestial Data datasets grouped by geometry, object type and catalog.">
+    <meta property="og:description" content="Celestial Data datasets grouped by geometry, object type and catalog.">
     <meta property="og:title" content="Tags · Celestial Data">
     <meta property="og:site_name" content="Celestial Data">
     <meta property="og:type" content="website">
@@ -33,11 +35,12 @@
         "@graph": [
           {
             "@type": "CollectionPage",
-            "@id": "https://dieghernan.github.io/celestial_data/tags#webpage",
+            "@id": "https://dieghernan.github.io/celestial_data/tags",
             "url": "https://dieghernan.github.io/celestial_data/tags",
             "isPartOf": { "@id": "https://dieghernan.github.io/celestial_data/#website" },
             "inLanguage": "en-US",
             "name": "Tags",
+            "description": "Celestial Data datasets grouped by geometry, object type and catalog.",
             "breadcrumb": { "@id": "https://dieghernan.github.io/celestial_data/tags#breadcrumb" },
             "mainEntity": { "@id": "https://dieghernan.github.io/celestial_data/tags#itemlist" }
           },
@@ -192,12 +195,14 @@
             "itemListElement": [
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/celestial_data/tags#breadcrumb-1",
                 "position": 1,
                 "name": "Celestial Data",
                 "item": "https://dieghernan.github.io/celestial_data/"
               },
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/celestial_data/tags#breadcrumb-2",
                 "position": 2,
                 "name": "Tags"
               }
@@ -206,11 +211,6 @@
         ]
       }
     </script>
-    <!-- start custom head snippets -->
-
-<!-- this script is inserted before the css stylesheet -->
-
-<!-- end custom head snippets -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -222,15 +222,11 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100..700&amp;family=Inter:wght@100..900&amp;family=Inter+Tight:wght@100..900&amp;display=swap">
     <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/custom.css">
-    <script defer id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"
-            integrity="sha384-OrHfGTnIbkl0do3N76qW/uWr38o91N05sbSPuYBPLH+hG8X/dNSrjZf3AGjzrCwC" crossorigin="anonymous"></script>
     <link rel="describedby" type="text/plain" href="/celestial_data/llms.txt">
 
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c23b83bb-5f33-4256-a5b5-fbc59c1c7ae8" data-domains="dieghernan.github.io"></script>
 <!-- Author identity and incoming Webmention discovery -->
 <link rel="author" href="https://dieghernan.github.io/">
-<link rel="me" href="https://github.com/dieghernan">
-<link rel="me" href="https://fosstodon.org/@dhernangomez">
 <meta name="fediverse:creator" content="@dhernangomez@fosstodon.org">
 <link rel="webmention" href="https://webmention.io/dieghernan.github.io/webmention">
 <link rel="pingback" href="https://webmention.io/dieghernan.github.io/xmlrpc">
@@ -261,7 +257,7 @@
             <img src="https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-192x192.png" width="30" height="30" alt="">
             <span>Celestial Data</span>
           </a>
-          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto lg:order-last" href="https://dieghernan.github.io/celestial_data/search.html"
+          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto lg:order-last" href="https://dieghernan.github.io/celestial_data/search"
              aria-label="Search" title="Search"
              data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
             <i class="bi bi-search" aria-hidden="true"></i>
@@ -277,18 +273,24 @@
             <div class="drawer-body">
               <ul class="navbar-nav text-start lg:ms-auto">
                 <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/celestial_data/datasets"><span>Datasets</span></a>
+                </li>
+                <li class="nav-item">
                   <a class="nav-link" href="https://dieghernan.github.io/celestial_data/downloads/"><span>Downloads</span></a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" href="https://dieghernan.github.io/celestial_data/preview"><span>Preview</span></a>
                 </li>
+                <li class="nav-item">
+                  <a class="nav-link active fw-bold" href="https://dieghernan.github.io/celestial_data/tags" aria-current="page"><span>Tags</span></a>
+                </li>
                 <li class="nav-item position-relative">
                   <button class="nav-link" type="button" data-bs-toggle="menu"
-                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-3"
-                          aria-controls="primary-submenu-3-items">
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
                     <span>Metadata</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
-                  <div class="menu" id="primary-submenu-3-items" aria-labelledby="primary-submenu-3">
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
                     <a class="menu-item" href="https://dieghernan.github.io/celestial_data/data"><span>Data description</span></a>
                     <a class="menu-item" href="https://dieghernan.github.io/celestial_data/sources"><span>Data sources</span></a>
                   </div>
@@ -310,14 +312,14 @@
           <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
-            <form role="search" action="/celestial_data/search.html" method="get">
+            <form role="search" action="/celestial_data/search" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
               <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
             <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
-            <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search.html">See all results</a></p>
+            <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
             <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
@@ -402,9 +404,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/">Chinese constellation borders</a></h3>
@@ -413,9 +412,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h3>
@@ -424,9 +420,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h3>
@@ -435,9 +428,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h3>
@@ -446,9 +436,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></h3>
@@ -457,9 +444,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h3>
@@ -468,9 +452,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/">Constellation lines</a></h3>
@@ -479,9 +460,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h3>
@@ -490,9 +468,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/">Chinese deep-sky object names</a></h3>
@@ -501,9 +476,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/">Deep-sky object names</a></h3>
@@ -512,9 +484,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/">Deep-sky objects: magnitude 14</a></h3>
@@ -523,9 +492,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h3>
@@ -534,9 +500,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h3>
@@ -545,9 +508,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h3>
@@ -556,9 +516,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/lg/">Local Group and Milky Way halo</a></h3>
@@ -567,9 +524,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/lg/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/messier/">Messier catalog</a></h3>
@@ -578,9 +532,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/messier/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h3>
@@ -589,9 +540,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/mw/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h3>
@@ -600,9 +548,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h3>
@@ -611,9 +556,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h3>
@@ -622,9 +564,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h3>
@@ -633,9 +572,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h3>
@@ -644,9 +580,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -663,9 +596,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h3>
@@ -674,9 +604,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/">Deep-sky objects: magnitude 14</a></h3>
@@ -685,9 +612,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h3>
@@ -696,9 +620,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h3>
@@ -707,9 +628,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h3>
@@ -718,9 +636,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/lg/">Local Group and Milky Way halo</a></h3>
@@ -729,9 +644,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/lg/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/messier/">Messier catalog</a></h3>
@@ -740,9 +652,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/messier/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h3>
@@ -751,9 +660,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h3>
@@ -762,9 +668,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h3>
@@ -773,9 +676,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -792,9 +692,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h3>
@@ -803,9 +700,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h3>
@@ -814,9 +708,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h3>
@@ -825,9 +716,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h3>
@@ -836,9 +724,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h3>
@@ -847,9 +732,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h3>
@@ -858,9 +740,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h3>
@@ -869,9 +748,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h3>
@@ -880,9 +756,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -899,9 +772,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h3>
@@ -910,9 +780,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h3>
@@ -921,9 +788,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h3>
@@ -932,9 +796,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></h3>
@@ -943,9 +804,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h3>
@@ -954,9 +812,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/">Constellation lines</a></h3>
@@ -965,9 +820,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h3>
@@ -976,9 +828,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -995,9 +844,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h3>
@@ -1006,9 +852,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></h3>
@@ -1017,9 +860,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h3>
@@ -1028,9 +868,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h3>
@@ -1039,9 +876,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/">Chinese deep-sky object names</a></h3>
@@ -1050,9 +884,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h3>
@@ -1061,9 +892,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1080,9 +908,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h3>
@@ -1091,9 +916,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h3>
@@ -1102,9 +924,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h3>
@@ -1113,9 +932,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h3>
@@ -1124,9 +940,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h3>
@@ -1135,9 +948,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h3>
@@ -1146,9 +956,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1165,9 +972,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/">Deep-sky object names</a></h3>
@@ -1176,9 +980,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/">Deep-sky objects: magnitude 14</a></h3>
@@ -1187,9 +988,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h3>
@@ -1198,9 +996,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h3>
@@ -1209,9 +1004,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h3>
@@ -1220,9 +1012,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1239,9 +1028,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/">Chinese constellation borders</a></h3>
@@ -1250,9 +1036,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h3>
@@ -1261,9 +1044,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h3>
@@ -1272,9 +1052,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/">Constellation lines</a></h3>
@@ -1283,9 +1060,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1302,9 +1076,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h3>
@@ -1313,9 +1084,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h3>
@@ -1324,9 +1092,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h3>
@@ -1335,9 +1100,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1354,9 +1116,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/">Deep-sky object names</a></h3>
@@ -1365,9 +1124,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h3>
@@ -1376,9 +1132,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h3>
@@ -1387,9 +1140,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/starnames/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1406,9 +1156,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/lg/">Local Group and Milky Way halo</a></h3>
@@ -1417,9 +1164,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/lg/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h3>
@@ -1428,9 +1172,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/mw/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1447,9 +1188,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h3>
@@ -1458,9 +1196,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h3>
@@ -1469,9 +1204,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/mw/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1488,9 +1220,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <article class="chulapa-cloud-entry h-entry row g-3 mb-4">
     <div class="col"><h3 class="fs-md mb-1 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h3>
@@ -1499,9 +1228,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/mw/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1518,9 +1244,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/lg/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1537,9 +1260,6 @@
         <span class="badge border p-category">datasets</span>
       </p>
     </div>
-    <a class="col-2 position-relative" href="https://dieghernan.github.io/celestial_data/datasets/messier/" tabindex="-1" aria-hidden="true">
-      <img class="u-photo position-absolute top-0 start-0 w-100 h-100 object-fit-cover rounded-3" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
-    </a>
   </article>
   <div class="text-end">
     <a class="btn-icon" href="#tags" aria-label="Back to the tags"><i class="bi bi-chevron-up" aria-hidden="true"></i></a>
@@ -1574,10 +1294,5 @@
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/chulapa_search.js"></script>
-    <!-- start custom scripts to be placed at the bottom of the page -->
-
-
-
-<!-- end custom bottom scripts -->
   </body>
 </html>

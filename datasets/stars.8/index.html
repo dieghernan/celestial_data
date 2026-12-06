@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-05 -->
+    <!-- Page build 2026-12-06 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,7 +18,11 @@
     <meta property="og:site_name" content="Celestial Data">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
-    <meta property="og:image" content="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp">
+    <meta property="og:image" content="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg">
+    <meta property="og:image:alt" content="Celestial Data. The sky in GeoJSON and GeoPackage, with a star map and blue constellation lines on a dark background.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@dhernangomez">
     <meta name="twitter:creator" content="@dhernangomez">
@@ -31,16 +35,12 @@
         "@graph": [
           {
             "@type": "WebPage",
-            "@id": "https://dieghernan.github.io/celestial_data/datasets/stars.8/#webpage",
+            "@id": "https://dieghernan.github.io/celestial_data/datasets/stars.8/",
             "url": "https://dieghernan.github.io/celestial_data/datasets/stars.8/",
             "isPartOf": { "@id": "https://dieghernan.github.io/celestial_data/#website" },
             "inLanguage": "en-US",
             "name": "Stars: magnitude 8",
             "description": "Star positions and attributes with a nominal apparent magnitude limit of 8 in this repository, derived from d3-celestial. GeoJSON and GeoPackage contain J2000 point geometries, identifiers, magnitudes and color indices; they do not calculate the current sky.",
-            "primaryImageOfPage": {
-              "@type": "ImageObject",
-              "url": "https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp"
-            },
             "breadcrumb": { "@id": "https://dieghernan.github.io/celestial_data/datasets/stars.8/#breadcrumb" }
           },
           {
@@ -49,12 +49,14 @@
             "itemListElement": [
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/celestial_data/datasets/stars.8/#breadcrumb-1",
                 "position": 1,
-                "name": "Downloads",
-                "item": "https://dieghernan.github.io/celestial_data/downloads/"
+                "name": "Datasets",
+                "item": "https://dieghernan.github.io/celestial_data/datasets"
               },
               {
                 "@type": "ListItem",
+                "@id": "https://dieghernan.github.io/celestial_data/datasets/stars.8/#breadcrumb-2",
                 "position": 2,
                 "name": "Stars: magnitude 8"
               }
@@ -63,11 +65,6 @@
         ]
       }
     </script>
-    <!-- start custom head snippets -->
-
-<!-- this script is inserted before the css stylesheet -->
-
-<!-- end custom head snippets -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
           integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
@@ -79,8 +76,6 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100..700&amp;family=Inter:wght@100..900&amp;family=Inter+Tight:wght@100..900&amp;display=swap">
     <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/main.css">
     <link rel="stylesheet" href="https://dieghernan.github.io/celestial_data/assets/css/custom.css">
-    <script defer id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"
-            integrity="sha384-OrHfGTnIbkl0do3N76qW/uWr38o91N05sbSPuYBPLH+hG8X/dNSrjZf3AGjzrCwC" crossorigin="anonymous"></script>
     <link rel="describedby" type="text/plain" href="/celestial_data/llms.txt">
 
 <link rel="alternate" type="application/ld+json" title="Croissant metadata" href="https://dieghernan.github.io/celestial_data/croissant/stars.8.json">
@@ -96,8 +91,6 @@
 <script defer src="https://cloud.umami.is/script.js" data-website-id="c23b83bb-5f33-4256-a5b5-fbc59c1c7ae8" data-domains="dieghernan.github.io"></script>
 <!-- Author identity and incoming Webmention discovery -->
 <link rel="author" href="https://dieghernan.github.io/">
-<link rel="me" href="https://github.com/dieghernan">
-<link rel="me" href="https://fosstodon.org/@dhernangomez">
 <meta name="fediverse:creator" content="@dhernangomez@fosstodon.org">
 <link rel="webmention" href="https://webmention.io/dieghernan.github.io/webmention">
 <link rel="pingback" href="https://webmention.io/dieghernan.github.io/xmlrpc">
@@ -128,7 +121,7 @@
             <img src="https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-192x192.png" width="30" height="30" alt="">
             <span>Celestial Data</span>
           </a>
-          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto lg:order-last" href="https://dieghernan.github.io/celestial_data/search.html"
+          <a class="btn-icon chulapa-navbar-action chulapa-search-toggle ms-auto lg:order-last" href="https://dieghernan.github.io/celestial_data/search"
              aria-label="Search" title="Search"
              data-bs-toggle="dialog" data-bs-target="#chulapa-search" aria-controls="chulapa-search">
             <i class="bi bi-search" aria-hidden="true"></i>
@@ -144,18 +137,24 @@
             <div class="drawer-body">
               <ul class="navbar-nav text-start lg:ms-auto">
                 <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/celestial_data/datasets"><span>Datasets</span></a>
+                </li>
+                <li class="nav-item">
                   <a class="nav-link" href="https://dieghernan.github.io/celestial_data/downloads/"><span>Downloads</span></a>
                 </li>
                 <li class="nav-item">
                   <a class="nav-link" href="https://dieghernan.github.io/celestial_data/preview"><span>Preview</span></a>
                 </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="https://dieghernan.github.io/celestial_data/tags"><span>Tags</span></a>
+                </li>
                 <li class="nav-item position-relative">
                   <button class="nav-link" type="button" data-bs-toggle="menu"
-                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-3"
-                          aria-controls="primary-submenu-3-items">
+                          data-bs-placement="bottom-end" aria-expanded="false" id="primary-submenu-5"
+                          aria-controls="primary-submenu-5-items">
                     <span>Metadata</span> <span class="bi bi-chevron-expand" aria-hidden="true"></span>
                   </button>
-                  <div class="menu" id="primary-submenu-3-items" aria-labelledby="primary-submenu-3">
+                  <div class="menu" id="primary-submenu-5-items" aria-labelledby="primary-submenu-5">
                     <a class="menu-item" href="https://dieghernan.github.io/celestial_data/data"><span>Data description</span></a>
                     <a class="menu-item" href="https://dieghernan.github.io/celestial_data/sources"><span>Data sources</span></a>
                   </div>
@@ -177,14 +176,14 @@
           <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
-            <form role="search" action="/celestial_data/search.html" method="get">
+            <form role="search" action="/celestial_data/search" method="get">
               <label class="visually-hidden" for="chulapa-search-dialog-input">Search</label>
               <input class="form-control" type="search" name="q" id="chulapa-search-dialog-input" placeholder="Search…"
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
             <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
-            <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search.html">See all results</a></p>
+            <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
             <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
@@ -192,7 +191,7 @@
     </header>
     <main class="h-entry" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/" hidden></a>
-      <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" hidden>
+      <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
   <span class="p-name">dieghernan</span>
   <a class="u-url" href="https://dieghernan.github.io/">dieghernan</a>
@@ -200,8 +199,6 @@
   <span class="p-region">Madrid, Spain</span>
 </span>
       <header class="chulapa-header text-center">
-        <img class="chulapa-header-banner d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp"
-             alt="">
         <div class="container pt-7">
           <div class="row justify-content-center">
             <div class="col-12 lg:col-8">
@@ -216,7 +213,7 @@
           <div class="col lg:col-8 lg:offset-2">
             <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
               <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/celestial_data/downloads/">Downloads</a></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/celestial_data/datasets">Datasets</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
                 <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></li>
               </ol>
@@ -227,7 +224,8 @@
           <article class="col-12 lg:col-8 py-5">
             <div class="e-content">
               <section class="card h-100 dataset-download-card" aria-labelledby="dataset-stars.8">
-  <div class="card-body d-flex flex-column"><h2 class="h5" id="dataset-stars.8" aria-label="Stars: magnitude 8"><a href="/celestial_data/datasets/stars.8/">Stars: magnitude 8</a><a href="#dataset-stars.8" class="chulapa-heading-anchor" title="Permalink to Stars: magnitude 8"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars: magnitude 8</span></a></h2>
+  <div class="card-body d-flex flex-column">
+    <p class="h5" id="dataset-stars.8"><a href="/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></p>
     <p>Star positions and attributes with a nominal apparent magnitude limit of 8 in this repository, derived from d3-celestial. GeoJSON and GeoPackage contain J2000 point geometries, identifiers, magnitudes and color indices; they do not calculate the current sky.</p>
     <p class="small">41411 features · Point</p>
     <div class="mt-auto">
@@ -263,7 +261,7 @@
             <ul class="carousel-inner list-unstyled mb-0">
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></p>
                   </div>
@@ -271,7 +269,7 @@
               </li>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></p>
                   </div>
@@ -279,7 +277,7 @@
               </li>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></p>
                   </div>
@@ -287,7 +285,7 @@
               </li>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></p>
                   </div>
@@ -295,7 +293,7 @@
               </li>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></p>
                   </div>
@@ -303,7 +301,7 @@
               </li>
               <li class="carousel-item">
                 <div class="card chulapa-related h-100 overflow-hidden">
-                  <img class="card-img-top d-block w-100 object-fit-cover" src="https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp" alt="" loading="lazy">
+                  <div class="card-img-top d-flex align-items-center justify-content-center bg-subtle-primary fg-primary" aria-hidden="true"><i class="bi bi-journal-text fs-3xl"></i></div>
                   <div class="card-body">
                     <p class="card-title fw-bold mb-0"><a class="stretched-link" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></p>
                   </div>
@@ -341,10 +339,5 @@
     <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/navbar.js"></script>
     <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/carousel.js"></script>
     <script type="module" src="https://dieghernan.github.io/celestial_data/assets/js/chulapa_search.js"></script>
-    <!-- start custom scripts to be placed at the bottom of the page -->
-
-
-
-<!-- end custom bottom scripts -->
   </body>
 </html>
