@@ -1,7 +1,7 @@
 ---
 title: Data sources
 permalink: /sources
-excerpt: Description of data sources
+excerpt: Original catalogs and references behind the Celestial Data datasets, compiled for d3-celestial.
 ---
 
 The following original data sources are cited by [Frohn

@@ -1,7 +1,7 @@
 ---
 title: Preview
 permalink: /preview
-excerpt: Preview data
+excerpt: Load selected celestial datasets on an interactive Leaflet map before downloading them.
 leaflet: true
 ---
 

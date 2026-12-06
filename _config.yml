@@ -66,6 +66,8 @@ navbar:
     title: Celestial Data
     img: /assets/icons/android-chrome-192x192.png
   nav:
+  - title: Datasets
+    url: /datasets
   - title: Downloads
     url: /downloads/
   - title: Preview
@@ -125,27 +127,16 @@ defaults:
     include_on_search: true
     show_breadcrumb: true
     show_related: true
-    header_image: https://dieghernan.github.io/celestial_data/assets/img/ogimage.webp
     breadcrumb_list:
-    - label: Downloads
-      url: /downloads/
+    - label: Datasets
+      url: /datasets
 
 include:
 - _pages
-- data
-markdown: kramdown
-highlighter: rouge
-excerpt_separator: "\n\n"
 kramdown:
   input: GFM
   hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
   footnote_backlink: "&uarr;"
-  entity_output: as_char
-  toc_levels: 2..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
 exclude:
 - scripts
 - tests
@@ -163,8 +154,6 @@ exclude:
 - "celestial_data.Rproj"
 plugins:
 - jekyll-remote-theme
-- jekyll-github-metadata
-- jekyll-include-cache
 - jekyll-sitemap
 
 sass:

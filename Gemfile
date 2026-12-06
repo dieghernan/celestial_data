@@ -5,12 +5,9 @@ gem "kramdown-parser-gfm", "~> 1.1"
 gem "webrick", "~> 1.9"
 gem "ostruct"
 gem "fiddle"
-gem "faraday-retry"
 
 group :jekyll_plugins do
   gem "jekyll-remote-theme", "~> 0.4"
-  gem "jekyll-github-metadata", "~> 2.16"
-  gem "jekyll-include-cache", "~> 0.2"
   gem "jekyll-sitemap", "~> 1.4"
 end
 

@@ -2,12 +2,8 @@
 title: Data description
 permalink: /data
 mathjax: true
-excerpt: Description of the data provided
+excerpt: Formats, coordinate conventions and field definitions of the Celestial Data GeoJSON, GeoPackage and CSV files.
 show_sidetoc: true
-project_links:
-    - url: https://github.com/dieghernan/celestial_data/tree/main/data
-      icon: fab fa-github
-      label: View on GitHub
 h_max: 3
 ---
 
