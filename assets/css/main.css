@@ -1388,6 +1388,13 @@ details:not(.accordion-item)[open] > summary::before {
   --bs-carousel-items-gap: var(--bs-spacer-3);
 }
 
+/* carousel.js pads each end so the first and last images sit at the center.
+   Otherwise Bootstrap takes a narrow first image for the second one, so
+   "next" skips it and "previous" stops (#131). */
+.chulapa-carousel .carousel-inner {
+  padding-inline: var(--chulapa-carousel-start, 0) var(--chulapa-carousel-end, 0);
+}
+
 .chulapa-carousel img {
   block-size: min(60vh, 28rem);
   max-inline-size: 85cqi;

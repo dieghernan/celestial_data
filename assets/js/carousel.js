@@ -8,6 +8,22 @@ if (bundle && carousels.length > 0) {
   for (const carousel of carousels) Carousel.getOrCreateInstance(carousel);
 }
 
+// Gallery carousels center the active image. Pad each end so the first and
+// last images can reach the center too, as images load or the column
+// changes width.
+for (const carousel of document.querySelectorAll(".chulapa-carousel")) {
+  const inner = carousel.querySelector(".carousel-inner");
+  const items = carousel.querySelectorAll(".carousel-item");
+  if (!inner || items.length === 0) continue;
+  const [first, last] = [items[0], items[items.length - 1]];
+  const pad = (item) => `${Math.max((inner.clientWidth - item.offsetWidth) / 2, 0)}px`;
+  const ends = new ResizeObserver(() => {
+    carousel.style.setProperty("--chulapa-carousel-start", pad(first));
+    carousel.style.setProperty("--chulapa-carousel-end", pad(last));
+  });
+  for (const element of [inner, first, last]) ends.observe(element, { box: "border-box" });
+}
+
 // Related and random documents mark when some card does not fit, so the CSS
 // shows their buttons only then. It updates as the column changes width.
 const overflow = new ResizeObserver((records) => {
