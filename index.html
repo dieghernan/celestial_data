@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -718,7 +718,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -727,15 +727,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/" hidden>https://dieghernan.github.io/celestial_data/</a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
@@ -783,7 +783,9 @@ indicate when the files were downloaded or updated, and these static catalogs
 do not calculate the current sky for an observer.</p>
 
 <p>Geometry validation was performed with <strong>GEOS</strong> 3.9.3. It checks geometric validity,
-not the astronomical accuracy or completeness of the source catalogs.</p><h2 id="distribution" aria-label="Distribution">Distribution<a href="#distribution" class="chulapa-heading-anchor" title="Permalink to Distribution"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Distribution</span></a></h2>
+not the astronomical accuracy or completeness of the source catalogs.</p>
+
+<h2 id="distribution" aria-label="Distribution">Distribution<a href="#distribution" class="chulapa-heading-anchor" title="Permalink to Distribution"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Distribution</span></a></h2>
 
 <p>The same files are available through the website, GitHub and jsDelivr.
 These URLs follow the main branch and may differ from an archived release
@@ -800,7 +802,9 @@ https://dieghernan.github.io/celestial_data/data/mw.min.geojson
 
 <span class="c">&lt;!-- From jsDelivr --&gt;</span>
 https://cdn.jsdelivr.net/gh/dieghernan/celestial_data@main/data/mw.min.geojson
-</code></pre></div></div><h2 id="data" aria-label="Data">Data<a href="#data" class="chulapa-heading-anchor" title="Permalink to Data"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Data</span></a></h2>
+</code></pre></div></div>
+
+<h2 id="data" aria-label="Data">Data<a href="#data" class="chulapa-heading-anchor" title="Permalink to Data"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Data</span></a></h2>
 
 <p>Browse <strong>19 geographic datasets</strong> and <strong>six complementary CSV tables</strong>.
 Each dataset page provides direct downloads, file sizes and metadata.</p>
@@ -814,7 +818,9 @@ Each dataset page provides direct downloads, file sizes and metadata.</p>
 
 <p>GeoJSON and GeoPackage contain spatial features. Minified GeoJSON removes
 whitespace without simplifying geometries. The CSV files contain attributes
-and names without geometry.</p><h2 id="citation" aria-label="Citation">Citation<a href="#citation" class="chulapa-heading-anchor" title="Permalink to Citation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Citation</span></a></h2>
+and names without geometry.</p>
+
+<h2 id="citation" aria-label="Citation">Citation<a href="#citation" class="chulapa-heading-anchor" title="Permalink to Citation"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Citation</span></a></h2>
 
 <p>Please cite these datasets as:</p>
 
@@ -836,7 +842,9 @@ Downloads from the main branch may differ from that release.</p>
     <span class="na">url</span>          <span class="p">=</span> <span class="s">{https://dieghernan.github.io/celestial_data/}</span><span class="p">,</span>
 <span class="p">}</span>
 
-</code></pre></div></div><h2 id="references" aria-label="References">References<a href="#references" class="chulapa-heading-anchor" title="Permalink to References"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to References</span></a></h2>
+</code></pre></div></div>
+
+<h2 id="references" aria-label="References">References<a href="#references" class="chulapa-heading-anchor" title="Permalink to References"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to References</span></a></h2>
 
 <div id="ref-frohn2015" class="csl-entry">
 

@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -303,7 +303,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -312,15 +312,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-feed" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets" hidden>https://dieghernan.github.io/celestial_data/datasets</a>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
         <a class="u-url" href="https://dieghernan.github.io/">dieghernan</a>
@@ -342,9 +342,9 @@
           <div class="col lg:col-8 lg:offset-2">
             <nav class="chulapa-breadcrumb" aria-label="breadcrumb">
               <ol class="breadcrumb">
-                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/celestial_data/">Celestial Data</a></li>
+                <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/celestial_data/"><span>Celestial Data</span></a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/celestial_data/datasets">Datasets</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/celestial_data/datasets"><span>Datasets</span></a></li>
               </ol>
             </nav>
           </div>
@@ -362,7 +362,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/">Asterisms</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/asterisms/">Asterisms</a></h2>
         <p class="mb-0 p-summary">Line patterns for asterisms in the J2000 celestial reference, with names and label positions from d3-celestial. GeoJSON and GeoPackage geometries support sky-map illustration; the coordinates describe celestial directions, not places on Earth.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -382,7 +383,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/">Chinese constellation borders</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/">Chinese constellation borders</a></h2>
         <p class="mb-0 p-summary">Line geometries tracing borders in the traditional Chinese constellation data from d3-celestial, with identifiers for adjacent regions. The J2000 celestial angles are encoded as geographic coordinates in GeoJSON and GeoPackage for sky-map displays.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -402,7 +404,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders/">Constellation borders</a></h2>
         <p class="mb-0 p-summary">Line geometries tracing constellation borders in the J2000 celestial reference, with identifiers for adjacent regions. Derived from d3-celestial and distributed as GeoJSON and GeoPackage for sky maps; the coordinates are not locations on Earth.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -422,7 +425,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/">Chinese constellation regions</a></h2>
         <p class="mb-0 p-summary">Polygon regions in the traditional Chinese constellation data from d3-celestial, with identifiers, Chinese names, English labels and display ranks. GeoJSON and GeoPackage encode J2000 celestial angles for GIS-compatible sky-map displays.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -442,7 +446,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/">Constellation regions</a></h2>
         <p class="mb-0 p-summary">Polygon regions for constellations in the J2000 celestial reference, with identifiers, names and display ranks from d3-celestial. Available as GeoJSON and GeoPackage for sky-map displays; these regions are celestial, not terrestrial administrative areas.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -462,7 +467,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.cn/">Chinese constellation labels</a></h2>
         <p class="mb-0 p-summary">Label positions for traditional Chinese constellations in the J2000 celestial reference, with Chinese names, English translations, pinyin and display attributes. Available as point geometries in GeoJSON and GeoPackage, with complementary attributes in CSV.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -482,7 +488,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/">Chinese constellation lines</a></h2>
         <p class="mb-0 p-summary">Line patterns illustrating traditional Chinese constellation figures in the J2000 celestial reference, with identifiers, names and English labels. Available as GeoJSON and GeoPackage derived from d3-celestial; degenerate source lines were removed during processing.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -502,7 +509,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/">Constellation lines</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.lines/">Constellation lines</a></h2>
         <p class="mb-0 p-summary">Line patterns connecting stars to illustrate constellation figures, with constellation identifiers, names and display ranks. Derived from d3-celestial in the J2000 reference and available as GeoJSON and GeoPackage; the lines illustrate figures rather than region borders.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -522,7 +530,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations/">Constellation labels</a></h2>
         <p class="mb-0 p-summary">Constellation label positions in the J2000 celestial reference, with identifiers, multilingual names and display attributes from d3-celestial. GeoJSON and GeoPackage contain point geometries; the complementary CSV contains attributes without geometry.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -542,7 +551,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/">Chinese deep-sky object names</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/">Chinese deep-sky object names</a></h2>
         <p class="mb-0 p-summary">A CSV name table for Chinese deep-sky designations from d3-celestial, with identifiers, names, English translations and pinyin. It contains no geometry and complements the celestial object catalogs rather than providing another set of sky positions.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -562,7 +572,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/">Deep-sky object names</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsonames/">Deep-sky object names</a></h2>
         <p class="mb-0 p-summary">A CSV name table for deep-sky objects from d3-celestial, linking source object identifiers to names in several languages. The table contains no geometry and complements the deep-sky position catalogs; shared identifiers must be interpreted according to the source catalog conventions.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -582,7 +593,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/">Deep-sky objects: magnitude 14</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.14/">Deep-sky objects: magnitude 14</a></h2>
         <p class="mb-0 p-summary">Positions and attributes of deep-sky objects from d3-celestial with a nominal magnitude limit of 14, including entries with unknown magnitudes. J2000 point geometries are available in GeoJSON and GeoPackage, with object identifiers, classifications and dimensions where supplied.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -602,7 +614,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.20/">Deep-sky objects: magnitude 20</a></h2>
         <p class="mb-0 p-summary">Positions and attributes of deep-sky objects from d3-celestial with a nominal magnitude limit of 20, including entries with unknown magnitudes. J2000 point geometries are available in GeoJSON and GeoPackage, with object identifiers, classifications and dimensions where supplied.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -622,7 +635,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.6/">Deep-sky objects: magnitude 6</a></h2>
         <p class="mb-0 p-summary">Positions and attributes of deep-sky objects from d3-celestial with a nominal magnitude limit of 6, including entries with unknown magnitudes. J2000 point geometries are available in GeoJSON and GeoPackage, with object identifiers, classifications and dimensions where supplied.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -642,7 +656,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/dsos.bright/">Bright deep-sky objects</a></h2>
         <p class="mb-0 p-summary">A selection of bright deep-sky objects compiled by Olaf Frohn for d3-celestial, with identifiers, object types, magnitudes and dimensions where supplied. Available as J2000 point geometries in GeoJSON and GeoPackage; the selection is not a complete inventory of deep-sky objects.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -662,7 +677,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/lg/">Local Group and Milky Way halo</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/lg/">Local Group and Milky Way halo</a></h2>
         <p class="mb-0 p-summary">Positions and attributes of objects in the Local Group and Milky Way halo, compiled by Olaf Frohn for d3-celestial. GeoJSON and GeoPackage contain J2000 point geometries with identifiers, classifications, magnitudes and dimensions where supplied.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -682,7 +698,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/messier/">Messier catalog</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/messier/">Messier catalog</a></h2>
         <p class="mb-0 p-summary">J2000 positions and attributes of the 110 objects in the Messier catalog, derived from d3-celestial. GeoJSON and GeoPackage contain point geometries with names, catalog designations, object types, magnitudes and dimensions where supplied.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -702,7 +719,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/mw/">Milky Way</a></h2>
         <p class="mb-0 p-summary">Polygon outlines of the Milky Way in successive brightness bands, derived from d3-celestial for J2000 sky maps. Available as GeoJSON and GeoPackage with celestial angles encoded as geographic coordinates for GIS use, not as terrestrial locations.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -722,7 +740,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames.cn/">Chinese star names</a></h2>
         <p class="mb-0 p-summary">A CSV table of Chinese star names from d3-celestial, with source identifiers, designations, English translations and pinyin. It contains no geometry and complements the star position catalogs; identifiers should be matched using the source catalog conventions.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -742,7 +761,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/starnames/">Star names</a></h2>
         <p class="mb-0 p-summary">A CSV table linking star names and multilingual translations to source identifiers and catalog designations, including Bayer, Flamsteed, HD and Hipparcos fields where supplied. Derived from d3-celestial without geometry; it is independent of the magnitude-limited position subsets.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -762,7 +782,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.14/">Stars: magnitude 14</a></h2>
         <p class="mb-0 p-summary">The largest star catalog supplied by this repository, derived from d3-celestial with positions in the J2000 reference. GeoJSON and GeoPackage contain point geometries, source identifiers, magnitudes, color indices and names where supplied; the file name does not establish catalog completeness.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -782,7 +803,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.6/">Stars: magnitude 6</a></h2>
         <p class="mb-0 p-summary">Star positions and attributes from d3-celestial with a nominal apparent magnitude limit of 6. Available as J2000 point geometries in GeoJSON and GeoPackage, with source identifiers, magnitudes, color indices and names where supplied; not a calculation of the current sky.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">
@@ -802,7 +824,8 @@
       <span class="p-region">Madrid, Spain</span>
     </span>
     <div class="chulapa-indexcard-content">
-      <article class="card-body"><h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h2>
+      <article class="card-body gap-2">
+        <h2 class="fs-lg mb-0 p-name"><a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/stars.8/">Stars: magnitude 8</a></h2>
         <p class="mb-0 p-summary">Star positions and attributes with a nominal apparent magnitude limit of 8 in this repository, derived from d3-celestial. GeoJSON and GeoPackage contain J2000 point geometries, identifiers, magnitudes and color indices; they do not calculate the current sky.</p>
       </article>
       <div class="card-footer bg-transparent border-0 pt-0">

@@ -354,7 +354,7 @@ function render(box, query, results, total = results.length) {
     const heading = item.title_html
       ? localResultTitle(item, ranges.title)
       : resultText(item.title, ranges.title, formats.title);
-    const title = `<a class="chulapa-search-title" href="${escapeHtml(item.url)}">${heading}</a>`;
+    const title = `<a class="chulapa-search-title fw-bold" href="${escapeHtml(item.url)}">${heading}</a>`;
     if (box.dataset.mode !== "page") {
       entry.innerHTML = title + (text ? `<p class="small fg-2 mb-0 mt-1">${text}</p>` : "");
       return entry;

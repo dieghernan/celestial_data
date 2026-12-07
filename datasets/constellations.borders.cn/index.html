@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -174,7 +174,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -183,15 +183,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/" hidden>https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/</a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
@@ -216,7 +216,7 @@
               <ol class="breadcrumb">
                 <li class="breadcrumb-item"><a class="breadcrumb-link px-0" href="https://dieghernan.github.io/celestial_data/datasets">Datasets</a></li>
                 <li class="breadcrumb-divider mx-3" aria-hidden="true"></li>
-                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/">Chinese constellation borders</a></li>
+                <li class="breadcrumb-item" aria-current="page"><a class="breadcrumb-link active px-0" href="https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/"><span>Chinese constellation borders</span></a></li>
               </ol>
             </nav>
           </div>
@@ -241,7 +241,9 @@
   </div>
 </section>
 
-<p class="mt-3">These are J2000 celestial coordinates encoded as geographic geometries for use in GIS software. They do not describe locations on Earth or the current sky above an observer. Minified GeoJSON removes whitespace; it does not simplify geometry.</p><h2 class="h5 mt-4" id="dataset-preview" aria-label="Preview">Preview<a href="#dataset-preview" class="chulapa-heading-anchor" title="Permalink to Preview"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview</span></a></h2>
+<p class="mt-3">These are J2000 celestial coordinates encoded as geographic geometries for use in GIS software. They do not describe locations on Earth or the current sky above an observer. Minified GeoJSON removes whitespace; it does not simplify geometry.</p>
+
+<h2 class="h5 mt-4" id="dataset-preview" aria-label="Preview">Preview<a href="#dataset-preview" class="chulapa-heading-anchor" title="Permalink to Preview"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Preview</span></a></h2>
 <p id="preview-help" class="small">The map loads when it scrolls into view. The geographic background is a visual reference, not the night sky above your location. Use the map's zoom buttons or focus the map to pan with the arrow keys and zoom with + and −.</p>
 <p><button id="preview-reset" class="btn-solid theme-secondary mb-3" type="button">Reset view</button></p>
 <p id="preview-status" role="status" aria-live="polite" aria-atomic="true">The interactive preview requires JavaScript.</p>

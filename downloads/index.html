@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -157,7 +157,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -166,15 +166,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/downloads/" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/downloads/" hidden>https://dieghernan.github.io/celestial_data/downloads/</a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
@@ -201,7 +201,9 @@ buttons to download files directly. GeoJSON and GeoPackage contain J2000
 celestial geometries. CSV files contain names and attributes without geometry.</p>
 
 <p>For formats, coordinate conventions and field definitions, see the
-<a href="/celestial_data/data">data description</a>.</p><h2 id="asterisms-and-milky-way" aria-label="Asterisms and Milky Way">Asterisms and Milky Way<a href="#asterisms-and-milky-way" class="chulapa-heading-anchor" title="Permalink to Asterisms and Milky Way"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Asterisms and Milky Way</span></a></h2>
+<a href="/celestial_data/data">data description</a>.</p>
+
+<h2 id="asterisms-and-milky-way" aria-label="Asterisms and Milky Way">Asterisms and Milky Way<a href="#asterisms-and-milky-way" class="chulapa-heading-anchor" title="Permalink to Asterisms and Milky Way"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Asterisms and Milky Way</span></a></h2>
 <div class="row">
   
   <div class="col-12 lg:col-6 mb-5">
@@ -242,7 +244,9 @@ celestial geometries. CSV files contain names and attributes without geometry.</
 </section>
 </div>
   
-</div><h2 id="constellations" aria-label="Constellations">Constellations<a href="#constellations" class="chulapa-heading-anchor" title="Permalink to Constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellations</span></a></h2>
+</div>
+
+<h2 id="constellations" aria-label="Constellations">Constellations<a href="#constellations" class="chulapa-heading-anchor" title="Permalink to Constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellations</span></a></h2>
 <div class="row">
   
   <div class="col-12 lg:col-6 mb-5">
@@ -401,7 +405,9 @@ celestial geometries. CSV files contain names and attributes without geometry.</
 </section>
 </div>
   
-</div><h2 id="deep-sky-objects" aria-label="Deep-sky objects">Deep-sky objects<a href="#deep-sky-objects" class="chulapa-heading-anchor" title="Permalink to Deep-sky objects"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Deep-sky objects</span></a></h2>
+</div>
+
+<h2 id="deep-sky-objects" aria-label="Deep-sky objects">Deep-sky objects<a href="#deep-sky-objects" class="chulapa-heading-anchor" title="Permalink to Deep-sky objects"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Deep-sky objects</span></a></h2>
 <div class="row">
   
   <div class="col-12 lg:col-6 mb-5">
@@ -518,7 +524,9 @@ celestial geometries. CSV files contain names and attributes without geometry.</
 </section>
 </div>
   
-</div><h2 id="stars" aria-label="Stars">Stars<a href="#stars" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h2>
+</div>
+
+<h2 id="stars" aria-label="Stars">Stars<a href="#stars" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h2>
 <div class="row">
   
   <div class="col-12 lg:col-6 mb-5">
@@ -578,7 +586,9 @@ celestial geometries. CSV files contain names and attributes without geometry.</
 </section>
 </div>
   
-</div><h2 id="name-tables" aria-label="Name tables">Name tables<a href="#name-tables" class="chulapa-heading-anchor" title="Permalink to Name tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Name tables</span></a></h2>
+</div>
+
+<h2 id="name-tables" aria-label="Name tables">Name tables<a href="#name-tables" class="chulapa-heading-anchor" title="Permalink to Name tables"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Name tables</span></a></h2>
 <div class="row">
   
   <div class="col-12 lg:col-6 mb-5">

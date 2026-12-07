@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -164,7 +164,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -173,15 +173,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/preview" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/preview" hidden>https://dieghernan.github.io/celestial_data/preview</a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
@@ -209,7 +209,9 @@ file even if the interactive preview is unavailable.</p>
 
 <p>These are J2000 celestial coordinates represented as geographic geometries.
 The geographic background is a visual reference, not a map of the night sky
-as seen from your location. The Mercator view does not show the poles.</p><h2 id="leaflet-preview" aria-label="Leaflet preview">Leaflet preview<a href="#leaflet-preview" class="chulapa-heading-anchor" title="Permalink to Leaflet preview"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Leaflet preview</span></a></h2>
+as seen from your location. The Mercator view does not show the poles.</p>
+
+<h2 id="leaflet-preview" aria-label="Leaflet preview">Leaflet preview<a href="#leaflet-preview" class="chulapa-heading-anchor" title="Permalink to Leaflet preview"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Leaflet preview</span></a></h2>
 
 <div class="celestial-preview-controls">
   <div class="form-field mb-5">

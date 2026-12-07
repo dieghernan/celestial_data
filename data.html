@@ -5,7 +5,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa2 -->
     <!-- Repo: https://github.com/dieghernan/chulapa2 -->
-    <!-- Page build 2026-12-06 -->
+    <!-- Page build 2026-12-07 -->
     <!-- Jekyll Version 4.4.1 -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -159,7 +159,7 @@
           <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close search"></button>
         </div>
         <div class="dialog-body">
-          <div class="chulapa-search" data-chulapa-search="minisearch" data-mode="dialog"
+          <div class="chulapa-search d-flex flex-column gap-4" data-chulapa-search="minisearch" data-mode="dialog"
                data-index="/celestial_data/assets/search.json"
                data-engine="https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js" data-integrity="sha384-KuHy7eg9MqWBVrMXJC0WN6q4d3+KBquZ3Htgex79A4REptrDvGOXfAgZ0VOJ1Mdx">
             <form role="search" action="/celestial_data/search" method="get">
@@ -168,15 +168,15 @@
                      autocomplete="off" spellcheck="false" autofocus>
             </form>
             <p class="chulapa-search-status small fg-2 mb-0" role="status" id="chulapa-search-dialog-status"></p>
-            <ol class="chulapa-search-results list-unstyled mb-0" aria-label="Search results"></ol>
+            <ol class="chulapa-search-results d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Search results"></ol>
             <p class="chulapa-search-all mb-0" hidden><a href="/celestial_data/search">See all results</a></p>
-            <p class="chulapa-search-attribution small fg-2 mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
+            <p class="chulapa-search-attribution small fg-2 text-end mb-0">Powered by <a href="https://lucaong.github.io/minisearch/">MiniSearch</a></p>
           </div>
         </div>
       </dialog>
     </header>
     <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
-      <a class="u-url" href="https://dieghernan.github.io/celestial_data/data" hidden></a>
+      <a class="u-url" href="https://dieghernan.github.io/celestial_data/data" hidden>https://dieghernan.github.io/celestial_data/data</a>
       <img class="u-photo u-featured" src="https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg" alt="" hidden>
       <span class="p-author h-card" hidden>
         <span class="p-name">dieghernan</span>
@@ -217,7 +217,9 @@ that epoch.</p>
 
 <p>Geometries were validated with <strong>GEOS</strong> 3.9.3. Geometric validity does not establish
 astronomical accuracy or catalog completeness. Some degenerate source lines
-were removed during conversion.</p><h2 id="distribution" aria-label="Distribution">Distribution<a href="#distribution" class="chulapa-heading-anchor" title="Permalink to Distribution"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Distribution</span></a></h2>
+were removed during conversion.</p>
+
+<h2 id="distribution" aria-label="Distribution">Distribution<a href="#distribution" class="chulapa-heading-anchor" title="Permalink to Distribution"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Distribution</span></a></h2>
 
 <p>The website, GitHub and jsDelivr provide alternative URLs for the same files.
 These URLs follow the main branch. The collection DOI lists the archived releases. <a href="https://doi.org/10.5281/zenodo.7561601">https://doi.org/10.5281/zenodo.7561601</a>.</p>
@@ -233,10 +235,16 @@ https://dieghernan.github.io/celestial_data/data/mw.min.geojson
 
 <span class="c">&lt;!-- From jsDelivr --&gt;</span>
 https://cdn.jsdelivr.net/gh/dieghernan/celestial_data@main/data/mw.min.geojson
-</code></pre></div></div><h2 id="downloads" aria-label="Downloads">Downloads<a href="#downloads" class="chulapa-heading-anchor" title="Permalink to Downloads"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Downloads</span></a></h2>
+</code></pre></div></div>
+
+<h2 id="downloads" aria-label="Downloads">Downloads<a href="#downloads" class="chulapa-heading-anchor" title="Permalink to Downloads"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Downloads</span></a></h2>
 
 <p>Browse the <a href="/celestial_data/downloads/">download catalog</a> for all
-datasets, file sizes and links to individual dataset pages.</p><h2 id="description" aria-label="Description">Description<a href="#description" class="chulapa-heading-anchor" title="Permalink to Description"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Description</span></a></h2><h3 id="asterisms" aria-label="Asterisms">Asterisms<a href="#asterisms" class="chulapa-heading-anchor" title="Permalink to Asterisms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Asterisms</span></a></h3>
+datasets, file sizes and links to individual dataset pages.</p>
+
+<h2 id="description" aria-label="Description">Description<a href="#description" class="chulapa-heading-anchor" title="Permalink to Description"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Description</span></a></h2>
+
+<h3 id="asterisms" aria-label="Asterisms">Asterisms<a href="#asterisms" class="chulapa-heading-anchor" title="Permalink to Asterisms"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Asterisms</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">asterisms.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 65 features and the following attributes:</p>
 
@@ -258,7 +266,9 @@ denotes a guide line</p>
     <p><strong>loc_lon</strong>, <strong>loc_lat</strong>: Label position in the same angular encoding as the
 geometry</p>
   </li>
-</ul><h3 id="constellations" aria-label="Constellations">Constellations<a href="#constellations" class="chulapa-heading-anchor" title="Permalink to Constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellations</span></a></h3>
+</ul>
+
+<h3 id="constellations" aria-label="Constellations">Constellations<a href="#constellations" class="chulapa-heading-anchor" title="Permalink to Constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellations</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POINT</code>) with 89 objects. Additionally a
 <code class="language-plaintext highlighter-rouge">constellations.csv</code> file with the attributes (no geometry) is also provided.
@@ -288,7 +298,9 @@ include separate entries for Serpens Caput and Serpens Cauda:</p>
     <p><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
 for displaying a single constellation. These are display parameters</p>
   </li>
-</ul><h4 id="traditional-chinese-constellations" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+</ul>
+
+<h4 id="traditional-chinese-constellations" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POINT</code>) with 312 objects. Additionally a
 <code class="language-plaintext highlighter-rouge">constellations.cn.csv</code> file with the attributes (no geometry) is also provided:</p>
@@ -302,7 +314,9 @@ for displaying a single constellation. These are display parameters</p>
   <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
   <li><strong>display_ra</strong>, <strong>display_dec</strong>, <strong>display_scale</strong>: View center and scale
 for displaying a single constellation. These are display parameters</li>
-</ul><h3 id="constellation-boundaries" aria-label="Constellation boundaries">Constellation boundaries<a href="#constellation-boundaries" class="chulapa-heading-anchor" title="Permalink to Constellation boundaries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation boundaries</span></a></h3>
+</ul>
+
+<h3 id="constellation-boundaries" aria-label="Constellation boundaries">Constellation boundaries<a href="#constellation-boundaries" class="chulapa-heading-anchor" title="Permalink to Constellation boundaries"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation boundaries</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.borders.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 257 objects.</p>
 
@@ -312,7 +326,9 @@ identifying the constellations surrounding the border.</li>
 </ul>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.bounds.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTIPOLYGON</code>) with 89 objects. See
-<strong>Constellation lines</strong> for field descriptions.</p><h4 id="traditional-chinese-constellations-1" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-1" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+<strong>Constellation lines</strong> for field descriptions.</p>
+
+<h4 id="traditional-chinese-constellations-1" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-1" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.borders.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">LINESTRING</code>) with 84 objects.</p>
 
@@ -321,7 +337,9 @@ identifying the constellations surrounding the border.</li>
 </ul>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.bounds.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">POLYGON</code>) with 28 objects. See
-<strong>Constellation lines</strong> for field descriptions.</p><h3 id="constellation-lines" aria-label="Constellation lines">Constellation lines<a href="#constellation-lines" class="chulapa-heading-anchor" title="Permalink to Constellation lines"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation lines</span></a></h3>
+<strong>Constellation lines</strong> for field descriptions.</p>
+
+<h3 id="constellation-lines" aria-label="Constellation lines">Constellation lines<a href="#constellation-lines" class="chulapa-heading-anchor" title="Permalink to Constellation lines"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Constellation lines</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.lines.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 89 objects.</p>
 
@@ -335,7 +353,9 @@ identifying the constellations surrounding the border.</li>
   <li>
     <p><strong>name</strong>: Full IAU name</p>
   </li>
-</ul><h4 id="traditional-chinese-constellations-2" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-2" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
+</ul>
+
+<h4 id="traditional-chinese-constellations-2" aria-label="Traditional Chinese constellations">Traditional Chinese constellations<a href="#traditional-chinese-constellations-2" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese constellations"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese constellations</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">constellations.lines.cn.&lt;data format&gt;</code> (<code class="language-plaintext highlighter-rouge">MULTILINESTRING</code>) with 255
 features.</p>
@@ -351,9 +371,13 @@ arrays of such lines.</p>
   <li><strong>rank</strong>: Display priority. The value is currently 1 in this dataset</li>
   <li><strong>name</strong>: Chinese name</li>
   <li><strong>en</strong>: English translation</li>
-</ul><h3 id="dsos" aria-label="DSOs">DSOs<a href="#dsos" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h3>
+</ul>
 
-<p>Deep-sky objects (DSOs) include galaxies, nebulae and star clusters.</p><h4 id="dso-names" aria-label="DSO names">DSO names<a href="#dso-names" class="chulapa-heading-anchor" title="Permalink to DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSO names</span></a></h4>
+<h3 id="dsos" aria-label="DSOs">DSOs<a href="#dsos" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h3>
+
+<p>Deep-sky objects (DSOs) include galaxies, nebulae and star clusters.</p>
+
+<h4 id="dso-names" aria-label="DSO names">DSO names<a href="#dso-names" class="chulapa-heading-anchor" title="Permalink to DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSO names</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">dsonames.csv</code> with 724 rows:</p>
 
@@ -364,7 +388,9 @@ arrays of such lines.</p>
   <li>
     <p><strong>name</strong>: Proper name. Other fields provide translations</p>
   </li>
-</ul><h4 id="traditional-chinese-dso-names" aria-label="Traditional Chinese DSO names">Traditional Chinese DSO names<a href="#traditional-chinese-dso-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese DSO names</span></a></h4>
+</ul>
+
+<h4 id="traditional-chinese-dso-names" aria-label="Traditional Chinese DSO names">Traditional Chinese DSO names<a href="#traditional-chinese-dso-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese DSO names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese DSO names</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">dsonames.cn.csv</code> with 6 rows:</p>
 
@@ -374,7 +400,9 @@ arrays of such lines.</p>
   <li><strong>desig</strong>: Catalog designation</li>
   <li><strong>en</strong>: English translation</li>
   <li><strong>pinyin</strong>: Pinyin transcription</li>
-</ul><h4 id="dsos-1" aria-label="DSOs">DSOs<a href="#dsos-1" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h4>
+</ul>
+
+<h4 id="dsos-1" aria-label="DSOs">DSOs<a href="#dsos-1" class="chulapa-heading-anchor" title="Permalink to DSOs"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to DSOs</span></a></h4>
 
 <p>Several files:</p>
 
@@ -451,7 +479,11 @@ populations <code class="language-plaintext highlighter-rouge">M31|GP</code> (ge
     <p><strong>str</strong>: Tidal streams <code class="language-plaintext highlighter-rouge">Mag|Sgr|CMa|FLS</code> (Magellanic Stream, Sagittarius
 Stream, Canis Major/Monoceros Stream, Fornax-Leo-Sculptor Great Circle)</p>
   </li>
-</ul><h3 id="stars" aria-label="Stars">Stars<a href="#stars" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h3><h4 id="star-names" aria-label="Star names">Star names<a href="#star-names" class="chulapa-heading-anchor" title="Permalink to Star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Star names</span></a></h4>
+</ul>
+
+<h3 id="stars" aria-label="Stars">Stars<a href="#stars" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h3>
+
+<h4 id="star-names" aria-label="Star names">Star names<a href="#star-names" class="chulapa-heading-anchor" title="Permalink to Star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Star names</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">starnames.csv</code> has 4869 rows of names and designations, independent of the
 star catalog magnitude subsets. Some name fields are empty or unavailable.</p>
@@ -466,7 +498,9 @@ star catalog magnitude subsets. Some name fields are empty or unavailable.</p>
   <li><strong>gl</strong>, <strong>gliese</strong>: Gliese designation fields</li>
   <li><strong>hd</strong>: Henry Draper catalog designation</li>
   <li><strong>hip</strong>: Hipparcos number again</li>
-</ul><h4 id="traditional-chinese-star-names" aria-label="Traditional Chinese star names">Traditional Chinese star names<a href="#traditional-chinese-star-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese star names</span></a></h4>
+</ul>
+
+<h4 id="traditional-chinese-star-names" aria-label="Traditional Chinese star names">Traditional Chinese star names<a href="#traditional-chinese-star-names" class="chulapa-heading-anchor" title="Permalink to Traditional Chinese star names"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Traditional Chinese star names</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">starnames.cn.csv</code> with 3056 rows:</p>
 
@@ -476,7 +510,9 @@ star catalog magnitude subsets. Some name fields are empty or unavailable.</p>
   <li><strong>desig</strong>: Catalog designation</li>
   <li><strong>en</strong>: English translation</li>
   <li><strong>pinyin</strong>: Pinyin transcription</li>
-</ul><h4 id="stars-1" aria-label="Stars">Stars<a href="#stars-1" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h4>
+</ul>
+
+<h4 id="stars-1" aria-label="Stars">Stars<a href="#stars-1" class="chulapa-heading-anchor" title="Permalink to Stars"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Stars</span></a></h4>
 
 <p><code class="language-plaintext highlighter-rouge">stars.6.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">stars.8.&lt;data format&gt;</code>, <code class="language-plaintext highlighter-rouge">stars.14.&lt;data format&gt;</code>: the
 number indicates the nominal limiting magnitude. Smaller magnitudes indicate
@@ -500,7 +536,9 @@ subsets do not guarantee a complete survey of all objects to that magnitude:</p>
   <li>
     <p><strong>name</strong>: Proper name</p>
   </li>
-</ul><h3 id="milky-way" aria-label="Milky Way">Milky Way<a href="#milky-way" class="chulapa-heading-anchor" title="Permalink to Milky Way"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Milky Way</span></a></h3>
+</ul>
+
+<h3 id="milky-way" aria-label="Milky Way">Milky Way<a href="#milky-way" class="chulapa-heading-anchor" title="Permalink to Milky Way"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Permalink to Milky Way</span></a></h3>
 
 <p><code class="language-plaintext highlighter-rouge">mw.&lt;data format&gt;</code> with 5 rows:</p>
 
