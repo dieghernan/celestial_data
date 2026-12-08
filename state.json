@@ -1,9 +1,9 @@
 {
   "posts": {
     "https://dieghernan.github.io/celestial_data/": {
-      "https://doi.org/10.32614/RJ-2018-009": "fbf9e570cc1c69cf7f96d2430dd17d42331302123414deb4279bd5b75eae9a15",
-      "https://github.com/ofrohn/d3-celestial/": "fbf9e570cc1c69cf7f96d2430dd17d42331302123414deb4279bd5b75eae9a15",
-      "https://opensource.org/licenses/BSD-3-Clause": "fbf9e570cc1c69cf7f96d2430dd17d42331302123414deb4279bd5b75eae9a15"
+      "https://doi.org/10.32614/RJ-2018-009": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6",
+      "https://github.com/ofrohn/d3-celestial/": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6",
+      "https://opensource.org/licenses/BSD-3-Clause": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6"
     },
     "https://dieghernan.github.io/celestial_data/404.html": {},
     "https://dieghernan.github.io/celestial_data/data": {
