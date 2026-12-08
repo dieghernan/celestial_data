@@ -12,9 +12,11 @@ status.className = "visually-hidden";
 status.setAttribute("aria-live", "polite");
 document.body.append(status);
 
+// The script tag carries the messages in the page's language.
+const text = document.querySelector("script[data-chulapa-clipboard]")?.dataset ?? {};
 const messages = {
-  done: { tip: "Copied!", spoken: "Code copied to clipboard" },
-  failed: { tip: "Unable to copy", spoken: "Unable to copy code" },
+  done: { tip: text.copied || "Copied!", spoken: text.copiedSpoken || "Code copied to clipboard" },
+  failed: { tip: text.failed || "Unable to copy", spoken: text.failedSpoken || "Unable to copy code" },
 };
 
 for (const pre of document.querySelectorAll("main pre")) {
@@ -23,7 +25,7 @@ for (const pre of document.querySelectorAll("main pre")) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "chulapa-copy-code";
-  button.setAttribute("aria-label", "Copy code to clipboard");
+  button.setAttribute("aria-label", text.label || "Copy code to clipboard");
   const icon = document.createElement("i");
   icon.className = "bi bi-copy";
   icon.setAttribute("aria-hidden", "true");

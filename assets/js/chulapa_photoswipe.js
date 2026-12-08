@@ -80,7 +80,20 @@ function initializePhotoSwipe(root = document) {
     return bootstrap;
   };
 
+  // The gallery carries the viewer's labels in the page's language.
+  const viewerText = ({ dataset }) => ({
+    label: dataset.viewerLabel || "Image gallery",
+    options: {
+      closeTitle: dataset.viewerClose || "Close",
+      zoomTitle: dataset.viewerZoom || "Zoom",
+      arrowPrevTitle: dataset.viewerPrevious || "Previous",
+      arrowNextTitle: dataset.viewerNext || "Next",
+      errorMsg: dataset.viewerError || "The image cannot be loaded.",
+    },
+  });
+
   for (const gallery of root.querySelectorAll("[data-photoswipe-gallery]")) {
+    const text = viewerText(gallery);
     const links = Array.from(gallery.querySelectorAll("a.chulapa-photoswipe-item"));
     if (!links.length) continue;
 
@@ -136,12 +149,43 @@ function initializePhotoSwipe(root = document) {
         Object.assign(dataSource[index], dimensions, { pendingDimensions: false });
 
         const reduced = view.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+        const description = (item) => item?.alt?.trim() ?? "";
         const viewer = new PhotoSwipe({
+          ...text.options,
           dataSource,
           index,
+          // Keep room below an image with a description for its caption.
+          paddingFn: (viewportSize, item) => ({
+            top: 0,
+            bottom: description(item) ? Math.min(96, viewportSize.y * 0.2) : 0,
+            left: 0,
+            right: 0,
+          }),
           returnFocus: false,
           showHideAnimationType: reduced ? "none" : "zoom",
           zoomAnimationDuration: reduced ? 0 : 333,
+        });
+
+        // The caption repeats the image's alternative text for sighted
+        // visitors. Screen readers already read it from the image.
+        viewer.on("uiRegister", () => {
+          viewer.ui.registerElement({
+            name: "caption",
+            order: 9,
+            isButton: false,
+            appendTo: "root",
+            onInit: (element) => {
+              element.setAttribute("aria-hidden", "true");
+              element.dir = "auto";
+              const update = () => {
+                const caption = description(viewer.currSlide?.data);
+                element.textContent = caption;
+                element.hidden = !caption;
+              };
+              viewer.on("change", update);
+              update();
+            },
+          });
         });
 
         viewer.on("loadComplete", ({ content }) => {
@@ -179,7 +223,7 @@ function initializePhotoSwipe(root = document) {
 
         viewer.init();
         viewer.element.setAttribute("aria-modal", "true");
-        viewer.element.setAttribute("aria-label", "Image gallery");
+        viewer.element.setAttribute("aria-label", text.label);
       } catch (error) {
         release();
         console.warn("Unable to open PhotoSwipe; opening the original image", error);

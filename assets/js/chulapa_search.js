@@ -337,6 +337,24 @@ function loadEngine(box) {
   return loading;
 }
 
+// search/local.html writes the status messages in the page's language.
+const statusDefaults = {
+  statusSuggested: "Suggested results",
+  statusNone: "No results for “%query%”",
+  statusOne: "1 result",
+  statusOther: "%count% results",
+  statusUnavailable: "Search is not available right now.",
+};
+const message = (box, key) => box.dataset[key] || statusDefaults[key];
+// Numbers follow the page language; a lang the browser rejects uses its default.
+const formatCount = (count) => {
+  try {
+    return count.toLocaleString(document.documentElement.lang || undefined);
+  } catch {
+    return count.toLocaleString();
+  }
+};
+
 const resultLimit = (box) => box.dataset.mode === "page" ? 50 : 8;
 
 function render(box, query, results, total = results.length) {
@@ -361,15 +379,16 @@ function render(box, query, results, total = results.length) {
     }
     const excerpt = text ? `<p class="flex-grow-1 small border-start ps-3 mb-0">${text}</p>` : "";
     const image = item.img
-      ? `<img class="chulapa-search-img" src="${escapeHtml(item.img)}" alt="" loading="lazy">`
+      ? `<img class="chulapa-search-img" src="${escapeHtml(item.img)}" alt="" width="120" height="80" loading="lazy" decoding="async">`
       : "";
     const details = excerpt || image ? `<div class="d-flex gap-5 md:gap-6 align-items-start mt-5">${excerpt}${image}</div>` : "";
     entry.innerHTML = `<article><h2 class="fs-lg mb-2">${title}</h2>${details}</article>`;
     return entry;
   }));
-  if (!query) status.textContent = results.length ? "Suggested results" : "";
-  else if (results.length === 0) status.textContent = `No results for “${query}”`;
-  else status.textContent = total === 1 ? "1 result" : `${total} results`;
+  if (!query) status.textContent = results.length ? message(box, "statusSuggested") : "";
+  else if (results.length === 0) status.textContent = message(box, "statusNone").replace("%query%", () => query);
+  else if (total === 1) status.textContent = message(box, "statusOne");
+  else status.textContent = message(box, "statusOther").replace("%count%", formatCount(total));
   if (all) {
     const link = all.querySelector("a");
     const target = new URL(link.href);
@@ -417,7 +436,7 @@ for (const box of boxes) {
     } catch (error) {
       if (isCurrent()) {
         if (!query) render(box, "", []);
-        else status.textContent = "Search is not available right now.";
+        else status.textContent = message(box, "statusUnavailable");
       }
       console.error(error);
     }
