@@ -66,9 +66,9 @@ Each dataset page provides direct downloads, file sizes and metadata.
 
 
 <div class="d-flex justify-content-center">
-  <div class="btn-group-vertical" role="group">
-    <a class="btn-solid theme-primary mb-5" href="{{ '/downloads/' | relative_url }}">Browse datasets and downloads</a>
-    <a class="btn-outline theme-primary mb-5" href="{{ '/preview' | relative_url }}">Preview selected datasets</a>
+  <div class="btn-group-vertical my-5" role="group">
+    <a class="btn-outline btn-lg theme-primary" href="{{ '/downloads/' | relative_url }}"><i class="bi bi-download"></i> Browse datasets and downloads</a>
+    <a class="btn-outline btn-lg theme-primary" href="{{ '/preview' | relative_url }}"><i class="bi bi-map"></i> Preview selected datasets</a>
   </div>
 </div>
 
