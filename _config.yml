@@ -1,33 +1,19 @@
-# Site configuration
-remote_theme: dieghernan/chulapa2@main
-fa_version: 7
+# chulapa2 configuration
+#
+# 1. Site identity and appearance
+# 2. Navigation and search
+# 3. Site-specific build settings
 
-# Site identity and SEO
+# =============================================================================
+# 1. Site identity and appearance
+# =============================================================================
+
 lang: en-US
 title: Celestial Data
 subtitle: Celestial datasets in GeoJSON and GeoPackage formats
 description: Celestial datasets for the J2000 epoch, derived from d3-celestial
   and processed with R and sf.
-url: "https://dieghernan.github.io"
-baseurl: "/celestial_data"
-repository: dieghernan/celestial_data
-timezone: Europe/Madrid
 
-# Sharing images
-social_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
-social_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star
-  map and blue constellation lines on a dark background.
-social_image_width: 1200
-social_image_height: 630
-social_image_type: image/jpeg
-x_handle: dhernangomez
-
-# Search
-search:
-  provider: minisearch
-  maxwords: 1000
-
-# Author and publisher
 author:
   name: dieghernan
   url: https://dieghernan.github.io/
@@ -36,34 +22,38 @@ author:
   x_handle: dhernangomez
   links:
   - url: https://x.com/dhernangomez
-    icon: fab fa-square-x-twitter
+    icon: bi bi-twitter-x
     label: Twitter/X
   - url: https://fosstodon.org/@dhernangomez
-    icon: fa-brands fa-mastodon
+    icon: bi bi-mastodon
     label: Mastodon
   - url: https://bsky.app/profile/dieghernan.bsky.social
-    icon: fa-brands fa-square-bluesky
+    icon: bi bi-bluesky
     label: Bluesky
   - url: https://github.com/dieghernan/
-    icon: fab fa-github
+    icon: bi bi-github
     label: GitHub
   - url: https://stackoverflow.com/users/7877917/dieghernan
-    icon: fab fa-stack-overflow
+    icon: bi bi-stack-overflow
     label: Stack Overflow
   - url: https://orcid.org/0000-0001-8457-4658
     icon: fa-brands fa-orcid
     label: ORCID
-publisher:
-  type: Person
-  name: dieghernan
-  url: https://dieghernan.github.io/
-  image: https://dieghernan.github.io/assets/img/site/avatar.png
 
-# Navigation
+# Appearance
+chulapa-skin:
+  skin: gitdev-dark
+  highlight: skeletor
+  vars:
+    radius-4: 0
+
+# =============================================================================
+# 2. Navigation and search
+# =============================================================================
+
 navbar:
   expand: lg
   brand:
-    title: Celestial Data
     img: /assets/icons/android-chrome-192x192.png
   nav:
   - title: Downloads
@@ -76,34 +66,57 @@ navbar:
       url: /data
     - title: Data sources
       url: /sources
-  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
+  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span
       class="lg:d-none">GitHub</span><span class="visually-hidden">GitHub repo
       of this project</span>
     url: https://github.com/dieghernan/celestial_data
 footer:
   links:
   - url: https://dieghernan.github.io/
-    icon: fas fa-blog
+    icon: bi bi-journal-text
     label: Blog
   - label: Stack Overflow
-    icon: fab fa-stack-overflow
+    icon: bi bi-stack-overflow
     url: https://stackoverflow.com/users/7877917/dieghernan
   - label: WikiCommons
-    icon: fab fa-wikipedia-w
+    icon: bi bi-wikipedia
     url: https://commons.wikimedia.org/wiki/Special:ListFiles?limit=50&user=dieghernan84
   - label: GitHub
-    icon: fab fa-github
+    icon: bi bi-github
     url: https://github.com/dieghernan/
 
-# Appearance
-chulapa-skin:
-  skin: gitdev-dark
-  highlight: skeletor
-  vars:
-    border-radius-lg: 0
+# Search
+search:
+  provider: minisearch
+  maxwords: 1000
 
-# Content and build settings
+# =============================================================================
+# 3. Site-specific build settings
+# =============================================================================
 
+# Theme and public site address
+remote_theme: dieghernan/chulapa2
+url: "https://dieghernan.github.io"
+baseurl: "/celestial_data"
+timezone: Europe/Madrid
+
+# Sharing metadata and icons
+social_image: https://dieghernan.github.io/celestial_data/assets/img/social-preview.jpg
+social_image_alt: Celestial Data. The sky in GeoJSON and GeoPackage, with a star
+  map and blue constellation lines on a dark background.
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
+x_handle: dhernangomez
+fa_version: 7
+
+publisher:
+  type: Person
+  name: dieghernan
+  url: https://dieghernan.github.io/
+  image: https://dieghernan.github.io/assets/img/site/avatar.png
+
+# Collections and page defaults
 collections:
   datasets:
     output: true
@@ -111,13 +124,13 @@ collections:
 collections_dir: collections
 defaults:
 - scope:
-    path: ''
+    path: ""
   values:
     layout: default
     header_type: base
     include_on_search: false
 - scope:
-    path: ''
+    path: ""
     type: datasets
   values:
     include_on_search: true
@@ -131,8 +144,8 @@ include:
 - _pages
 kramdown:
   input: GFM
-  hard_wrap: false
-  footnote_backlink: "&uarr;"
+
+# Files that are source material, not published site content
 exclude:
 - scripts
 - tests
@@ -143,11 +156,12 @@ exclude:
 - vendor
 - ".github"
 - data/README.md
-- AGENTS.md
 - Gemfile.lock
 - ".bundle"
 - ".Rproj.user"
 - "celestial_data.Rproj"
+
+# Required build plugins and Sass output
 plugins:
 - jekyll-remote-theme
 - jekyll-sitemap
