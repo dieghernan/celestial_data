@@ -65,11 +65,9 @@ Browse **19 geographic datasets** and **six complementary CSV tables**.
 Each dataset page provides direct downloads, file sizes and metadata.
 
 
-<div class="d-flex justify-content-center">
-  <div class="btn-group-vertical my-5" role="group">
-    <a class="btn-outline btn-lg theme-primary" href="{{ '/downloads/' | relative_url }}"><i class="bi bi-download"></i> Browse datasets and downloads</a>
-    <a class="btn-outline btn-lg theme-primary" href="{{ '/preview' | relative_url }}"><i class="bi bi-map"></i> Preview selected datasets</a>
-  </div>
+<div class="d-flex flex-column md:flex-row justify-content-center my-8 column-gap-0 row-gap-4">
+    <a class="btn-outline btn-lg theme-primary mx-auto" href="{{ '/downloads/' | relative_url }}"><i class="bi bi-download" aria-hidden="true"></i> Browse datasets and downloads</a>
+    <a class="btn-outline btn-lg theme-primary mx-auto" href="{{ '/preview' | relative_url }}"><i class="bi bi-map" aria-hidden="true"></i> Preview selected datasets</a>
 </div>
 
 GeoJSON and GeoPackage contain spatial features. Minified GeoJSON removes
@@ -92,11 +90,11 @@ A BibTeX entry:
 ``` bibtex
 
 @misc{frohnhernangomez:2023,
-    title        = {Celestial Data},
-    author       = {Olaf Frohn and Diego Hernangómez},
-    year         = 2023,
-    doi          = {10.5281/zenodo.7561601},
-    url          = {https://dieghernan.github.io/celestial_data/},
+  title   = {Celestial Data},
+  author  = {Frohn, Olaf  and Hernangómez, Diego},
+  year    = 2023,
+  doi     = {10.5281/zenodo.7561601},
+  url     = {https://dieghernan.github.io/celestial_data/},
 }
 
 ```
