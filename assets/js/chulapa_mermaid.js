@@ -102,7 +102,7 @@ if (blocks.length) {
       return colors;
     }
 
-    let renderedMode;
+    let renderedPalette;
     let rendering = false;
     let nextId = 0;
     const currentMode = () => html.dataset.bsTheme === "dark" ? "dark" : "light";
@@ -110,46 +110,62 @@ if (blocks.length) {
     async function refresh() {
       if (rendering) return;
       rendering = true;
-      // Mermaid shares configuration. Finish one pass before changing its palette.
-      while (renderedMode !== currentMode()) {
-        renderedMode = currentMode();
-        mermaid.initialize({
-          startOnLoad: false,
-          securityLevel: "strict",
-          suppressErrorRendering: true,
-          theme: "base",
-          themeVariables: palette(renderedMode),
-          look: "classic",
-        });
 
-        for (const { diagram, fallback, source } of diagrams) {
-          try {
-            const { svg } = await mermaid.render(`chulapa-mermaid-${++nextId}`, source);
-            diagram.innerHTML = svg;
-            const graphic = diagram.querySelector("svg");
-            if (graphic.viewBox.baseVal.width > 0) {
-              graphic.style.maxWidth = "none";
-              graphic.setAttribute("width", graphic.viewBox.baseVal.width);
+      try {
+        // Mermaid shares configuration. Finish one pass before changing its palette.
+        while (true) {
+          const colors = palette(currentMode());
+          const signature = JSON.stringify(colors);
+
+          if (renderedPalette === signature) break;
+          renderedPalette = signature;
+
+          mermaid.initialize({
+            startOnLoad: false,
+            securityLevel: "strict",
+            suppressErrorRendering: true,
+            theme: "base",
+            themeVariables: colors,
+            look: "classic",
+          });
+
+          for (const { diagram, fallback, source } of diagrams) {
+            try {
+              const { svg } = await mermaid.render(`chulapa-mermaid-${++nextId}`, source);
+              diagram.innerHTML = svg;
+              const graphic = diagram.querySelector("svg");
+
+              if (graphic.viewBox.baseVal.width > 0) {
+                graphic.style.maxWidth = "none";
+                graphic.setAttribute("width", graphic.viewBox.baseVal.width);
+              }
+
+              if (fallback.isConnected) {
+                fallback.replaceWith(diagram);
+                resizeObserver.observe(diagram);
+              }
+
+              updateScrollFocus(diagram);
+            } catch (error) {
+              if (diagram.isConnected) {
+                resizeObserver.unobserve(diagram);
+                diagram.replaceWith(fallback);
+              }
+
+              console.warn("Unable to render Mermaid diagram", error);
             }
-            if (fallback.isConnected) {
-              fallback.replaceWith(diagram);
-              resizeObserver.observe(diagram);
-            }
-            updateScrollFocus(diagram);
-          } catch (error) {
-            if (diagram.isConnected) {
-              resizeObserver.unobserve(diagram);
-              diagram.replaceWith(fallback);
-            }
-            console.warn("Unable to render Mermaid diagram", error);
           }
         }
+      } finally {
+        rendering = false;
       }
-      rendering = false;
     }
 
     const observer = new MutationObserver(refresh);
     observer.observe(html, { attributeFilter: ["data-bs-theme"] });
+
+    document.addEventListener("chulapa:themechange", refresh);
+
     await refresh();
   } catch (error) {
     console.warn("Unable to load Mermaid", error);
