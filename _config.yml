@@ -72,18 +72,21 @@ navbar:
     url: https://github.com/dieghernan/celestial_data
 footer:
   links:
-  - url: https://dieghernan.github.io/
-    icon: bi bi-journal-text
-    label: Blog
-  - label: Stack Overflow
-    icon: bi bi-stack-overflow
-    url: https://stackoverflow.com/users/7877917/dieghernan
-  - label: WikiCommons
-    icon: bi bi-wikipedia
-    url: https://commons.wikimedia.org/wiki/Special:ListFiles?limit=50&user=dieghernan84
+  - label: Blog
+    url:   https://dieghernan.github.io/
+    icon:  bi bi-journal-text
   - label: GitHub
-    icon: bi bi-github
-    url: https://github.com/dieghernan/
+    icon:  bi bi-github
+    url:   https://github.com/dieghernan/
+  - url:   https://x.com/dhernangomez
+    icon:  bi bi-twitter-x
+    label: Twitter/X
+  - url:   https://fosstodon.org/@dhernangomez
+    icon:  bi bi-mastodon
+    label: Mastodon
+  - url:   https://bsky.app/profile/dieghernan.bsky.social
+    icon:  bi bi-bluesky
+    label: Bluesky
 
 # Search
 search:
