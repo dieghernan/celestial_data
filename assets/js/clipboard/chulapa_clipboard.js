@@ -1,7 +1,5 @@
-// chulapa's copy button on code blocks: a button at the top end of every
-// <pre> whose first child is <code>, inside the page's main content. After a
-// copy, a Bootstrap tooltip shows the result for two seconds and a live
-// region announces it.
+// Copy code blocks and explicit values. A Bootstrap tooltip and live region report
+// the result for two seconds.
 const bundle = document.querySelector("script[data-bootstrap-bundle]");
 // The page already loads Bootstrap's bundle, so importing it reuses that module.
 // Without it, copying still works and only the tooltip is missing.
@@ -18,6 +16,34 @@ const messages = {
   done: { tip: text.copied || "Copied!", spoken: text.copiedSpoken || "Code copied to clipboard" },
   failed: { tip: text.failed || "Unable to copy", spoken: text.failedSpoken || "Unable to copy code" },
 };
+
+function bindCopy(button, readText, placement) {
+  const tooltip = Tooltip ? new Tooltip(button, { trigger: "manual", placement, title: "" }) : null;
+  const isExplicit = button.hasAttribute("data-chulapa-copy");
+  const icon = isExplicit ? button.querySelector(".bi-copy") : null;
+  let hide;
+  button.addEventListener("click", async () => {
+    let result = "done";
+    try {
+      await navigator.clipboard.writeText(readText());
+    } catch {
+      result = "failed";
+    }
+    status.textContent = isExplicit ? messages[result].tip : messages[result].spoken;
+    if (result === "done") icon?.classList.replace("bi-copy", "bi-check-lg");
+    else icon?.classList.replace("bi-check-lg", "bi-copy");
+    clearTimeout(hide);
+    if (tooltip) {
+      tooltip.setContent({ ".tooltip-inner": messages[result].tip });
+      tooltip.show();
+    }
+    hide = setTimeout(() => {
+      tooltip?.hide();
+      icon?.classList.replace("bi-check-lg", "bi-copy");
+      status.textContent = "";
+    }, 2000);
+  });
+}
 
 for (const pre of document.querySelectorAll("main pre")) {
   const code = pre.querySelector(":scope > code");
@@ -39,26 +65,11 @@ for (const pre of document.querySelectorAll("main pre")) {
     else code.removeAttribute("tabindex");
   }).observe(code);
 
-  const tooltip = Tooltip ? new Tooltip(button, { trigger: "manual", placement: "left", title: "" }) : null;
-  let hide;
-  button.addEventListener("click", async () => {
-    // Rouge's line numbers sit in their own cells; copy only the code.
-    const source = code.querySelector(".rouge-code, td.code") ?? code;
-    let result = "done";
-    try {
-      await navigator.clipboard.writeText(source.textContent);
-    } catch {
-      result = "failed";
-    }
-    status.textContent = messages[result].spoken;
-    clearTimeout(hide);
-    if (tooltip) {
-      tooltip.setContent({ ".tooltip-inner": messages[result].tip });
-      tooltip.show();
-    }
-    hide = setTimeout(() => {
-      tooltip?.hide();
-      status.textContent = "";
-    }, 2000);
-  });
+  // Rouge's line numbers sit in their own cells. Copy only the code.
+  bindCopy(button, () => (code.querySelector(".rouge-code, td.code") ?? code).textContent, "left");
+}
+
+for (const button of document.querySelectorAll("main button[data-chulapa-copy]")) {
+  bindCopy(button, () => button.dataset.chulapaCopy, "top");
+  button.hidden = false;
 }
