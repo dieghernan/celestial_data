@@ -21,24 +21,24 @@ author:
   location: Madrid, Spain
   x_handle: dhernangomez
   links:
-  - url: https://x.com/dhernangomez
-    icon: bi bi-twitter-x
-    label: Twitter/X
-  - url: https://fosstodon.org/@dhernangomez
-    icon: bi bi-mastodon
-    label: Mastodon
-  - url: https://bsky.app/profile/dieghernan.bsky.social
-    icon: bi bi-bluesky
-    label: Bluesky
-  - url: https://github.com/dieghernan/
-    icon: bi bi-github
-    label: GitHub
-  - url: https://stackoverflow.com/users/7877917/dieghernan
-    icon: bi bi-stack-overflow
-    label: Stack Overflow
-  - url: https://orcid.org/0000-0001-8457-4658
-    icon: fa-brands fa-orcid
-    label: ORCID
+    - url: https://x.com/dhernangomez
+      icon: bi bi-twitter-x
+      label: Twitter/X
+    - url: https://fosstodon.org/@dhernangomez
+      icon: bi bi-mastodon
+      label: Mastodon
+    - url: https://bsky.app/profile/dieghernan.bsky.social
+      icon: bi bi-bluesky
+      label: Bluesky
+    - url: https://github.com/dieghernan/
+      icon: bi bi-github
+      label: GitHub
+    - url: https://stackoverflow.com/users/7877917/dieghernan
+      icon: bi bi-stack-overflow
+      label: Stack Overflow
+    - url: https://orcid.org/0000-0001-8457-4658
+      icon: fa-brands fa-orcid
+      label: ORCID
 
 # Appearance
 chulapa-skin:
@@ -66,27 +66,26 @@ navbar:
       url: /data
     - title: Data sources
       url: /sources
-  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span
-      class="lg:d-none">GitHub</span><span class="visually-hidden">GitHub repo
-      of this project</span>
+  - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span class="lg:d-none" aria-hidden="true">GitHub</span><span
+      class="visually-hidden">GitHub repository</span>
     url: https://github.com/dieghernan/celestial_data
 footer:
   links:
-  - label: Blog
-    url:   https://dieghernan.github.io/
-    icon:  bi bi-journal-text
-  - label: GitHub
-    icon:  bi bi-github
-    url:   https://github.com/dieghernan/
-  - url:   https://x.com/dhernangomez
-    icon:  bi bi-twitter-x
-    label: Twitter/X
-  - url:   https://fosstodon.org/@dhernangomez
-    icon:  bi bi-mastodon
-    label: Mastodon
-  - url:   https://bsky.app/profile/dieghernan.bsky.social
-    icon:  bi bi-bluesky
-    label: Bluesky
+    - label: Blog
+      icon: bi bi-journal-text
+      url: https://dieghernan.github.io/
+    - label: GitHub
+      icon: bi bi-github
+      url: https://github.com/dieghernan/
+    - label: Twitter/X
+      icon: bi bi-twitter-x
+      url: https://x.com/dhernangomez
+    - label: Mastodon
+      icon: bi bi-mastodon
+      url: https://fosstodon.org/@dhernangomez
+    - label: Bluesky
+      icon: bi bi-bluesky
+      url: https://bsky.app/profile/dieghernan.bsky.social
 
 # Search
 search:

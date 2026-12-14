@@ -15,7 +15,7 @@ social_image_height: 630
 social_image_type: image/jpeg
 project_links:
     - url: https://github.com/dieghernan/celestial_data/tree/main/data
-      icon: fab fa-github
+      icon: bi bi-github
       label: View on GitHub
 ---
 
