@@ -143,31 +143,39 @@ defaults:
     - label: Datasets
       url: /datasets
 
-include:
-- _pages
-kramdown:
-  input: GFM
+# Jekyll.
+# jekyll-sitemap writes the sitemap used by the 404 page.
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
 
 # Files that are source material, not published site content
 exclude:
-- scripts
-- tests
-- LICENSE
-- README.md
-- README.Rmd
-- Gemfile
-- vendor
-- ".github"
-- data/README.md
-- Gemfile.lock
-- ".bundle"
-- ".Rproj.user"
-- "celestial_data.Rproj"
+  - scripts
+  - tests
+  - LICENSE
+  - README.md
+  - README.Rmd
+  - Gemfile
+  - vendor
+  - ".github"
+  - data/README.md
+  - Gemfile.lock
+  - ".bundle"
+  - ".Rproj.user"
+  - "celestial_data.Rproj"
+  - references.bib
+  - CITATION.cff
 
-# Required build plugins and Sass output
-plugins:
-- jekyll-remote-theme
-- jekyll-sitemap
+include:
+  - _pages
+  
+# Markdown. Other Kramdown options keep Jekyll's defaults.
+kramdown:
+  footnote_backlink :     "&uarr;"
 
+# Dart Sass compiles the theme stylesheets, assets/css/main.css and the Giscus
+# themes. Compressed output drops the comments and halves the transfer size.
 sass:
-  style: compressed
+  style             :     compressed
+  sourcemap         :     never
