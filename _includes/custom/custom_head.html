@@ -25,7 +25,6 @@
 <link rel="shortcut icon" href="{{ '/assets/icons/favicon.ico' | absolute_url }}">
 <meta name="msapplication-TileColor" content="#24292f">
 <meta name="msapplication-config" content="{{ '/assets/icons/browserconfig.xml' | absolute_url }}">
-<meta name="theme-color" content="#24292f">
 
 {% capture preview_id %}{% if page.dataset_id %}{% include custom/preview_id.html %}{% endif %}{% endcapture -%}
 {% if page.leaflet or preview_id != '' %}
