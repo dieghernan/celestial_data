@@ -16,15 +16,12 @@
 
 <!-- start custom head snippets -->
 
-<!-- insert favicons. use https://realfavicongenerator.net/ -->
+<!-- Favicons and web app manifest -->
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/icons/apple-touch-icon.png' | absolute_url }}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/icons/favicon-32x32.png' | absolute_url }}">
 <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/icons/favicon-16x16.png' | absolute_url }}">
 <link rel="manifest" href="{{ '/assets/icons/site.webmanifest' | absolute_url }}">
-<link rel="mask-icon" href="{{ '/assets/icons/safari-pinned-tab.svg' | absolute_url }}" color="#24292f">
-<link rel="shortcut icon" href="{{ '/assets/icons/favicon.ico' | absolute_url }}">
-<meta name="msapplication-TileColor" content="#24292f">
-<meta name="msapplication-config" content="{{ '/assets/icons/browserconfig.xml' | absolute_url }}">
+<link rel="icon" href="{{ '/assets/icons/favicon.ico' | absolute_url }}" sizes="any">
 
 {% capture preview_id %}{% if page.dataset_id %}{% include custom/preview_id.html %}{% endif %}{% endcapture -%}
 {% if page.leaflet or preview_id != '' %}

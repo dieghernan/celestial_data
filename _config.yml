@@ -146,29 +146,26 @@ defaults:
 # Jekyll.
 # jekyll-sitemap writes the sitemap used by the 404 page.
 plugins:
+  - jekyll-remote-theme
   - jekyll-sitemap
 
-# Files that are source material, not published site content
+# Files that are source material, not published site content. Jekyll already
+# leaves out the Gemfile, its lockfile, vendor/bundle and dotfiles.
 exclude:
   - scripts
   - tests
   - LICENSE
   - README.md
   - README.Rmd
-  - Gemfile
   - vendor
-  - ".github"
   - data/README.md
-  - Gemfile.lock
-  - ".bundle"
-  - ".Rproj.user"
-  - "celestial_data.Rproj"
+  - "*.Rproj"
   - references.bib
   - CITATION.cff
 
 include:
   - _pages
-  
+
 # Markdown. Other Kramdown options keep Jekyll's defaults.
 kramdown:
   footnote_backlink :     "&uarr;"
