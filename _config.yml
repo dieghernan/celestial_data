@@ -146,7 +146,6 @@ defaults:
 # Jekyll.
 # jekyll-sitemap writes the sitemap used by the 404 page.
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
 
 # Files that are source material, not published site content
