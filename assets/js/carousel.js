@@ -1,3 +1,17 @@
+// Gallery carousels take their id from their images, and include_cached can
+// repeat the same HTML, so two on one page may share an id. Give each repeat
+// a free id and point its own controls at it before Bootstrap reads them.
+for (const carousel of document.querySelectorAll(".chulapa-carousel[id]")) {
+  if (document.getElementById(carousel.id) === carousel) continue;
+  const previous = `#${carousel.id}`;
+  let number = 2;
+  while (document.getElementById(`${carousel.id}-${number}`)) number += 1;
+  carousel.id = `${carousel.id}-${number}`;
+  for (const control of carousel.querySelectorAll("[data-bs-target]")) {
+    if (control.getAttribute("data-bs-target") === previous) control.setAttribute("data-bs-target", `#${carousel.id}`);
+  }
+}
+
 // Bootstrap creates a carousel on its first use, or on load when it plays
 // automatically. Create the ones that stop at their ends now, so their
 // previous and next buttons start disabled where there is nothing to show.
