@@ -5,38 +5,6 @@ if (header) {
   }).observe(header);
 }
 
-// Browsers that tint their toolbar from theme-color, such as Chrome on
-// Android, take the navbar background and follow the color mode. A
-// theme-color tag written by the site wins. navbar.style: fab has no bar to
-// take it from; dual takes it from its top navbar.
-const navbar = header?.querySelector(".chulapa-navbar:not(.chulapa-navbar-fab)");
-if (navbar && !document.querySelector('meta[name="theme-color" i]')) {
-  const themeColor = document.createElement("meta");
-  themeColor.name = "theme-color";
-  // Painting the computed color turns any CSS color, such as oklch(), into sRGB.
-  const canvas = document.createElement("canvas");
-  canvas.width = canvas.height = 1;
-  const pixel = canvas.getContext("2d", { willReadFrequently: true });
-  const syncThemeColor = () => {
-    pixel.clearRect(0, 0, 1, 1);
-    pixel.fillStyle = getComputedStyle(navbar).backgroundColor;
-    pixel.fillRect(0, 0, 1, 1);
-    const [red, green, blue, alpha] = pixel.getImageData(0, 0, 1, 1).data;
-    if (alpha < 255) {
-      themeColor.remove();
-      return;
-    }
-    themeColor.content = `#${[red, green, blue].map((value) => value.toString(16).padStart(2, "0")).join("")}`;
-    if (!themeColor.isConnected) document.head.append(themeColor);
-  };
-  syncThemeColor();
-  // The navbar's styles may still be loading when the module first runs.
-  window.addEventListener("load", syncThemeColor, { once: true });
-  new MutationObserver(syncThemeColor).observe(document.documentElement, { attributeFilter: ["data-bs-theme"] });
-  // A script that swaps the theme's stylesheets announces it with this event.
-  document.addEventListener("chulapa:themechange", syncThemeColor);
-}
-
 // Close a drawer before following a link to a section of the same page, such
 // as a menu item or a side table of contents entry.
 // Responsive drawers, such as lg:drawer, count too, and so does the floating

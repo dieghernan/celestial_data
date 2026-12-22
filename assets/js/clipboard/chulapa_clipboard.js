@@ -3,8 +3,9 @@
 // hover, a Bootstrap tooltip shows it.
 const bundle = document.querySelector("script[data-bootstrap-bundle]");
 // The page already loads Bootstrap's bundle, so importing it reuses that module.
-// Without it, copying still works and only the tooltip is missing.
-const { Tooltip } = bundle ? await import(bundle.src).catch(() => ({})) : {};
+// The buttons do not wait for it: until it loads, or without it, copying still
+// works and only the tooltip is missing.
+const tooltipReady = bundle ? import(bundle.src).then((module) => module.Tooltip, () => null) : Promise.resolve(null);
 
 // Touch screens show only the icon, as GitHub does: a tooltip there covers
 // the code, and no pointer moves away to dismiss it.
@@ -28,7 +29,10 @@ const messages = {
 };
 
 function bindCopy(button, readText, placement) {
-  const tooltip = Tooltip ? new Tooltip(button, { trigger: "manual", placement, title: "" }) : null;
+  let tooltip = null;
+  tooltipReady.then((Tooltip) => {
+    if (Tooltip) tooltip = new Tooltip(button, { trigger: "manual", placement, title: "" });
+  });
   const isExplicit = button.hasAttribute("data-chulapa-copy");
   const icon = button.querySelector(".bi-copy");
   let hide;
