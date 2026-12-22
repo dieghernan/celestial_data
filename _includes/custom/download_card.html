@@ -1,7 +1,7 @@
 {% assign heading = include.heading | default: 'h4' %}
 <section class="card h-100 dataset-download-card" aria-labelledby="dataset-{{ include.dataset.id }}">
   <div class="card-body d-flex flex-column">
-    <{{ heading }} class="h5" id="dataset-{{ include.dataset.id }}"><a href="{{ '/datasets/' | append: include.dataset.id | append: '/' | relative_url }}">{{ include.dataset.name | escape }}</a></{{ heading }}>
+    <{{ heading }} class="h5" id="dataset-{{ include.dataset.id }}">{% unless include.link == false %}<a href="{{ '/datasets/' | append: include.dataset.id | append: '/' | relative_url }}">{% endunless %}{{ include.dataset.name | escape }}{% unless include.link == false %}</a>{% endunless %}</{{ heading }}>
     <p>{{ include.dataset.description | escape }}</p>
     <p class="small">{{ include.dataset.count }} {% if include.dataset.geometry %}features · {{ include.dataset.geometry }}{% else %}rows · name table{% endif %}</p>
     <div class="mt-auto">

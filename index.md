@@ -17,9 +17,21 @@ project_links:
     - url: https://github.com/dieghernan/celestial_data/tree/main/data
       icon: bi bi-github
       label: View on GitHub
+citation: # Matches CITATION.cff.
+  id: frohnhernangomez:2023
+  type: dataset
+  title: Celestial Data
+  container-title: Zenodo
+  issued: 2023
+  doi: 10.5281/zenodo.7561601
+  author:
+    - given: Olaf
+      family: Frohn
+    - given: Diego
+      family: Hernangómez
 ---
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.7561601-blue)](https://doi.org/10.5281/zenodo.7561601)
+[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.7561601-blue){: .d-block .mx-auto .rounded-0}](https://doi.org/10.5281/zenodo.7561601)
 
 This project provides datasets of celestial objects for the J2000 epoch
 in GeoJSON and GeoPackage formats.
@@ -44,6 +56,10 @@ not the astronomical accuracy or completeness of the source catalogs.
 The same files are available through the website, GitHub and jsDelivr.
 These URLs follow the main branch and may differ from an archived release
 identified by the collection DOI.
+
+The citation at the end of this page uses the collection DOI, which covers all
+releases. To cite the archived `v1.0.1` release specifically, use
+<https://doi.org/10.5281/zenodo.7568546>.
 
 These URLs point to the minified Milky Way dataset.
 
@@ -73,31 +89,6 @@ Each dataset page provides direct downloads, file sizes and metadata.
 GeoJSON and GeoPackage contain spatial features. Minified GeoJSON removes
 whitespace without simplifying geometries. The CSV files contain attributes
 and names without geometry.
-
-## Citation
-
-Please cite these datasets as:
-
-Frohn, O., & Hernangómez, D. (2023). Celestial Data [Data set].
-<https://doi.org/10.5281/zenodo.7561601>
-
-The DOI above identifies the collection across releases. To cite the archived
-`v1.0.1` release specifically, use <https://doi.org/10.5281/zenodo.7568546>.
-Downloads from the main branch may differ from that release.
-
-A BibTeX entry:
-
-``` bibtex
-
-@misc{frohnhernangomez:2023,
-  title   = {Celestial Data},
-  author  = {Frohn, Olaf  and Hernangómez, Diego},
-  year    = 2023,
-  doi     = {10.5281/zenodo.7561601},
-  url     = {https://dieghernan.github.io/celestial_data/},
-}
-
-```
 
 ## References
 

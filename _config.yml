@@ -43,7 +43,6 @@ author:
 # Appearance
 chulapa-skin:
   skin: gitdev-dark
-  highlight: skeletor
   vars:
     radius-4: 0
 
@@ -160,6 +159,11 @@ exclude:
   - "*.Rproj"
   - references.bib
   - CITATION.cff
+  # Images no page uses. github-preview.jpg is uploaded by hand to the
+  # repository settings.
+  - assets/icons/favicon-16x16.png
+  - assets/img/github-preview.jpg
+  - assets/img/ogimage.png
 
 include:
   - _pages

@@ -187,7 +187,7 @@ The following original data sources are cited by Frohn
 
   - Davenhall, A. C., and S. K. Leggett. 1989. “Catalogue of
     Constellation Boundary Data.”
-    <https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=VI/49>.
+    <https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/49>.
 
 - Traditional Chinese constellations and stars: `constellations.cn.*`,
   `constellations.bounds.cn.*`, `constellations.lines.cn.*`,
@@ -271,7 +271,7 @@ Butler, H., M. Daly, A. Doyle, S. Gillies, S. Hagen, and T. Schaub.
 
 Davenhall, A. C., and S. K. Leggett. 1989. *Catalogue of Constellation
 Boundary Data*.
-<https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=VI/49>.
+<https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/49>.
 
 </div>
 
