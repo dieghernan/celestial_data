@@ -7,8 +7,9 @@ if (header) {
 
 // Browsers that tint their toolbar from theme-color, such as Chrome on
 // Android, take the navbar background and follow the color mode. A
-// theme-color tag written by the site wins.
-const navbar = header?.querySelector(".chulapa-navbar");
+// theme-color tag written by the site wins. navbar.style: fab has no bar to
+// take it from; dual takes it from its top navbar.
+const navbar = header?.querySelector(".chulapa-navbar:not(.chulapa-navbar-fab)");
 if (navbar && !document.querySelector('meta[name="theme-color" i]')) {
   const themeColor = document.createElement("meta");
   themeColor.name = "theme-color";
@@ -38,9 +39,11 @@ if (navbar && !document.querySelector('meta[name="theme-color" i]')) {
 
 // Close a drawer before following a link to a section of the same page, such
 // as a menu item or a side table of contents entry.
-// Responsive drawers, such as lg:drawer, count too.
-for (const drawer of document.querySelectorAll('dialog.drawer, dialog[class*=":drawer"]')) {
-  const closeButton = drawer.querySelector('[data-bs-dismiss="drawer"]');
+// Responsive drawers, such as lg:drawer, count too, and so does the floating
+// button's menu, a dialog.
+for (const drawer of document.querySelectorAll('dialog.drawer, dialog[class*=":drawer"], dialog.chulapa-fab-menu')) {
+  const kind = drawer.classList.contains("chulapa-fab-menu") ? "dialog" : "drawer";
+  const closeButton = drawer.querySelector(`[data-bs-dismiss="${kind}"]`);
   if (!closeButton) continue;
 
   drawer.addEventListener("click", (event) => {
@@ -56,7 +59,7 @@ for (const drawer of document.querySelectorAll('dialog.drawer, dialog[class*=":d
         destination.pathname !== current.pathname || destination.search !== current.search) return;
 
     event.preventDefault();
-    drawer.addEventListener("hidden.bs.drawer", () => {
+    drawer.addEventListener(`hidden.bs.${kind}`, () => {
       current.hash = destination.hash;
     }, { once: true });
     closeButton.click();
@@ -79,8 +82,6 @@ if (bundle && menu) {
   menu.before(wrapper);
   wrapper.append(menu);
 
-  const colorMode = document.getElementById("site-color-mode-control");
-  colorMode?.classList.add("nav-overflow-keep");
   menu.querySelector(".nav-link.active")?.closest(".nav-item")?.classList.add("nav-overflow-keep");
 
   // navbar-classic.html writes the label in the page's language.
@@ -98,8 +99,7 @@ if (bundle && menu) {
       '</svg></button>' +
       '<div class="menu nav-overflow-menu"></div>';
     toggleItem.querySelector(".nav-overflow-toggle").setAttribute("aria-label", moreLabel);
-    if (colorMode) colorMode.before(toggleItem);
-    else menu.append(toggleItem);
+    menu.append(toggleItem);
     wrapper.classList.remove("d-contents");
     NavOverflow.getOrCreateInstance(wrapper);
   };
@@ -120,9 +120,11 @@ if (bundle && menu) {
     else if (!inline && instance) disable();
     else instance?.update();
   }).observe(menu.closest("nav"));
-  // Measure again once late content changes the items' widths: web fonts and
-  // the color mode control, which appears after the first measurement.
+  // Measure again once late content changes the room for the items: web fonts
+  // and the color mode button next to the menu, which appears after the first
+  // measurement.
   const update = () => NavOverflow.getInstance(wrapper)?.update();
   document.fonts.ready.then(update);
+  const colorMode = document.getElementById("site-color-mode-control");
   if (colorMode) new ResizeObserver(update).observe(colorMode);
 }

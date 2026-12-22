@@ -1,9 +1,19 @@
-// Copy code blocks and explicit values. A Bootstrap tooltip and live region report
-// the result for two seconds.
+// Copy code blocks and explicit values. For two seconds the icon turns into a
+// check or a cross, a live region reports the result and, on devices that can
+// hover, a Bootstrap tooltip shows it.
 const bundle = document.querySelector("script[data-bootstrap-bundle]");
 // The page already loads Bootstrap's bundle, so importing it reuses that module.
 // Without it, copying still works and only the tooltip is missing.
 const { Tooltip } = bundle ? await import(bundle.src).catch(() => ({})) : {};
+
+// Touch screens show only the icon, as GitHub does: a tooltip there covers
+// the code, and no pointer moves away to dismiss it.
+const canHover = matchMedia("(hover: hover)");
+const icons = ["bi-copy", "bi-check-lg", "bi-x-lg"];
+const showIcon = (icon, name) => {
+  icon?.classList.remove(...icons);
+  icon?.classList.add(name);
+};
 
 const status = document.createElement("div");
 status.className = "visually-hidden";
@@ -20,7 +30,7 @@ const messages = {
 function bindCopy(button, readText, placement) {
   const tooltip = Tooltip ? new Tooltip(button, { trigger: "manual", placement, title: "" }) : null;
   const isExplicit = button.hasAttribute("data-chulapa-copy");
-  const icon = isExplicit ? button.querySelector(".bi-copy") : null;
+  const icon = button.querySelector(".bi-copy");
   let hide;
   button.addEventListener("click", async () => {
     let result = "done";
@@ -30,16 +40,15 @@ function bindCopy(button, readText, placement) {
       result = "failed";
     }
     status.textContent = isExplicit ? messages[result].tip : messages[result].spoken;
-    if (result === "done") icon?.classList.replace("bi-copy", "bi-check-lg");
-    else icon?.classList.replace("bi-check-lg", "bi-copy");
+    showIcon(icon, result === "done" ? "bi-check-lg" : "bi-x-lg");
     clearTimeout(hide);
-    if (tooltip) {
+    if (tooltip && canHover.matches) {
       tooltip.setContent({ ".tooltip-inner": messages[result].tip });
       tooltip.show();
     }
     hide = setTimeout(() => {
       tooltip?.hide();
-      icon?.classList.replace("bi-check-lg", "bi-copy");
+      showIcon(icon, "bi-copy");
       status.textContent = "";
     }, 2000);
   });

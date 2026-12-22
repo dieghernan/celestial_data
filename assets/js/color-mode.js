@@ -33,41 +33,47 @@
   applyMode();
 
   document.addEventListener("DOMContentLoaded", () => {
-    const control = document.getElementById("site-color-mode-control");
-    if (!control) return;
-    const trigger = document.getElementById("site-color-mode");
-    const icon = document.getElementById("site-color-mode-icon");
-    const choices = control.querySelectorAll("[data-color-mode]");
+    // navbar.style: dual repeats the control in the floating button's menu.
+    const controls = [...document.querySelectorAll("[data-color-mode-control]")].map((control) => ({
+      control,
+      trigger: control.querySelector('[data-bs-toggle="menu"]'),
+      icon: control.querySelector("[data-color-mode-icon]"),
+      choices: control.querySelectorAll("[data-color-mode]"),
+    }));
 
-    function updateMenu() {
-      for (const choice of choices) {
-        const selected = choice.dataset.colorMode === mode;
-        choice.classList.toggle("active", selected);
-        choice.setAttribute("aria-pressed", selected);
-        if (selected) {
-          icon.className = choice.querySelector(".bi").className;
-          // theme-selector.html writes the label in the page's language.
-          const state = trigger.dataset.stateLabel || "Color mode: %mode%";
-          trigger.setAttribute("aria-label", state.replace("%mode%", () => choice.textContent.trim()));
+    function updateMenus() {
+      for (const { trigger, icon, choices } of controls) {
+        for (const choice of choices) {
+          const selected = choice.dataset.colorMode === mode;
+          choice.classList.toggle("active", selected);
+          choice.setAttribute("aria-pressed", selected);
+          if (selected) {
+            icon.className = choice.querySelector(".bi").className;
+            // theme-selector.html writes the label in the page's language.
+            const state = trigger.dataset.stateLabel || "Color mode: %mode%";
+            trigger.setAttribute("aria-label", state.replace("%mode%", () => choice.textContent.trim()));
+          }
         }
       }
     }
 
-    for (const choice of choices) {
-      choice.addEventListener("click", () => {
-        mode = choice.dataset.colorMode;
-        applyMode();
-        updateMenu();
-        try {
-          localStorage.setItem(storageKey, mode);
-        } catch {
-          // The selected mode still applies to the current page.
-        }
-        trigger.focus();
-      });
+    for (const { control, trigger, choices } of controls) {
+      for (const choice of choices) {
+        choice.addEventListener("click", () => {
+          mode = choice.dataset.colorMode;
+          applyMode();
+          updateMenus();
+          try {
+            localStorage.setItem(storageKey, mode);
+          } catch {
+            // The selected mode still applies to the current page.
+          }
+          trigger.focus();
+        });
+      }
+      control.hidden = false;
     }
 
-    updateMenu();
-    control.hidden = false;
+    updateMenus();
   }, { once: true });
 })();
