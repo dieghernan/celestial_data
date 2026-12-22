@@ -23,6 +23,7 @@ citation: # Matches CITATION.cff.
   title: Celestial Data
   container-title: Zenodo
   issued: 2023
+  genre: Data set
   doi: 10.5281/zenodo.7561601
   author:
     - given: Olaf
