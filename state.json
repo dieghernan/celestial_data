@@ -1,127 +1,128 @@
 {
   "posts": {
     "https://dieghernan.github.io/celestial_data/": {
-      "https://doi.org/10.32614/RJ-2018-009": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6",
-      "https://github.com/ofrohn/d3-celestial/": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6",
-      "https://opensource.org/licenses/BSD-3-Clause": "d85c72030a9eb4807ef14b32f55cc1e405b3595e6ca0ea89616928a138c346d6"
+      "https://doi.org/10.32614/RJ-2018-009": "37b04a84d4819ea982b55c163272eba51f01e79682c67e6201228bbd87a12e8b",
+      "https://github.com/ofrohn/d3-celestial/": "37b04a84d4819ea982b55c163272eba51f01e79682c67e6201228bbd87a12e8b",
+      "https://opensource.org/licenses/BSD-3-Clause": "37b04a84d4819ea982b55c163272eba51f01e79682c67e6201228bbd87a12e8b"
     },
     "https://dieghernan.github.io/celestial_data/404.html": {},
     "https://dieghernan.github.io/celestial_data/data": {
       "https://github.com/ofrohn/d3-celestial/blob/master/data/constellations.lines.cn.json": "ebfdcb4886f4ff96cb3b4395ab229c6b77dd6147048a2d53a6d044a453ccc7ad"
     },
     "https://dieghernan.github.io/celestial_data/datasets/asterisms/": {
-      "https://github.com/ofrohn/d3-celestial/": "7ae26a6d67991c26dfbb31058c65c96cd632c245c5e97853e0bf7223eea90858",
+      "https://github.com/ofrohn/d3-celestial/": "7a8f8a36ac448a54229f0d447e41436c4f19e0bd7d284efd77efa702f32e13d8",
       "https://opensource.org/licenses/BSD-3-Clause": "7ae26a6d67991c26dfbb31058c65c96cd632c245c5e97853e0bf7223eea90858"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.borders.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "e91010a9475d1d376886ee614ad82cd1adff43e9d7c917757eaec658ce5c726f",
+      "https://github.com/ofrohn/d3-celestial/": "7e6d2ac255a9c317300023ba88135a807194a1336ddf6ee832cc633e829913d4",
       "https://opensource.org/licenses/BSD-3-Clause": "e91010a9475d1d376886ee614ad82cd1adff43e9d7c917757eaec658ce5c726f"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.borders/": {
-      "https://github.com/ofrohn/d3-celestial/": "f387b97de7199cf600c596f87cb7b24d0806a7cf9b1093353ea412cd30b465c3",
+      "https://github.com/ofrohn/d3-celestial/": "eeedf5170bd51197a3527821311a3be7ea1aa139144f94d8a52e230d3e38c70c",
       "https://opensource.org/licenses/BSD-3-Clause": "f387b97de7199cf600c596f87cb7b24d0806a7cf9b1093353ea412cd30b465c3"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.bounds.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "7170c2bf512395be9710567ecce48eec53fc15357de3bffc424dedae7da29174",
+      "https://github.com/ofrohn/d3-celestial/": "5f8c357ba212b0be9ce9bf82818dc7ef0a0aed04e62204c13ea40c76c18b6ead",
       "https://opensource.org/licenses/BSD-3-Clause": "7170c2bf512395be9710567ecce48eec53fc15357de3bffc424dedae7da29174"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.bounds/": {
-      "https://github.com/ofrohn/d3-celestial/": "f105196893a1282f3d325d543f3f2877b826e4578b6dca2050da17b6a2bf4d04",
+      "https://github.com/ofrohn/d3-celestial/": "6c0b75b4d26e872c0c66a5946a99b7a8c1708009c607045c6e0be5479f3bd100",
       "https://opensource.org/licenses/BSD-3-Clause": "f105196893a1282f3d325d543f3f2877b826e4578b6dca2050da17b6a2bf4d04"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "731128723de9bcfb57a9ce0a19195b3ef41389b348352d29d37587a1dd5d1655",
+      "https://github.com/ofrohn/d3-celestial/": "38e300e4798524daf78a26550c8fb87c1d1da86eb1da1ab2fe043dc6c89ccc45",
       "https://opensource.org/licenses/BSD-3-Clause": "731128723de9bcfb57a9ce0a19195b3ef41389b348352d29d37587a1dd5d1655"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.lines.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "858e19c20e440e9189f3c47677398517ce67802d9af00d8710862b52c1ed4f81",
+      "https://github.com/ofrohn/d3-celestial/": "a152e8698b7c1f328dc0161ee9939119a8b3ac3ebb1dba46c96152d8acfd8c0c",
       "https://opensource.org/licenses/BSD-3-Clause": "858e19c20e440e9189f3c47677398517ce67802d9af00d8710862b52c1ed4f81"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations.lines/": {
-      "https://github.com/ofrohn/d3-celestial/": "a476947250061ac387392fb6bbc08fbb2a0cfe643b5bfa1894db08c38b3b95ca",
+      "https://github.com/ofrohn/d3-celestial/": "42d82e858d8e89d26b16195ff4586e73b77462babb90c860dd08ecf4fc47b8e6",
       "https://opensource.org/licenses/BSD-3-Clause": "a476947250061ac387392fb6bbc08fbb2a0cfe643b5bfa1894db08c38b3b95ca"
     },
     "https://dieghernan.github.io/celestial_data/datasets/constellations/": {
-      "https://github.com/ofrohn/d3-celestial/": "efe4e272705927b106d0a24603872afaf316055f6e2f494cf07160f8cc2713f8",
+      "https://github.com/ofrohn/d3-celestial/": "574fa5e82fc1664ba2b8e259caf4859ebf895dfc99e2993f855ef8c0391edef9",
       "https://opensource.org/licenses/BSD-3-Clause": "efe4e272705927b106d0a24603872afaf316055f6e2f494cf07160f8cc2713f8"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsonames.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "285507d9e3762291f96dbf1ad83ac742947621997cbb450e05d460371ee2d8af",
+      "https://github.com/ofrohn/d3-celestial/": "2e51515478037573e71595c18d80ae77a4afddd5754343a2d23112f40cd7738c",
       "https://opensource.org/licenses/BSD-3-Clause": "285507d9e3762291f96dbf1ad83ac742947621997cbb450e05d460371ee2d8af"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsonames/": {
-      "https://github.com/ofrohn/d3-celestial/": "6b8c26e6051ce8d68026dc18726db0241eb172f554018c85e781926d429b9f8a",
+      "https://github.com/ofrohn/d3-celestial/": "114c5e28d41c9585d12281639267188e6350141700b191edeff0f775a82cf9fd",
       "https://opensource.org/licenses/BSD-3-Clause": "6b8c26e6051ce8d68026dc18726db0241eb172f554018c85e781926d429b9f8a"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsos.14/": {
-      "https://github.com/ofrohn/d3-celestial/": "e4002550004609516300a5ecde954cef7adc5f980a058b1ba9437bbd734c66ee",
+      "https://github.com/ofrohn/d3-celestial/": "916d3e1cfc06196e0bbbe60cc632d5f59e02a76524db95b26807557fc3475a78",
       "https://opensource.org/licenses/BSD-3-Clause": "e4002550004609516300a5ecde954cef7adc5f980a058b1ba9437bbd734c66ee"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsos.20/": {
-      "https://github.com/ofrohn/d3-celestial/": "4dfd62d4e2f980acffe1a77173bb4d542e19c5a3bababc3fa14cf378c9a3443a",
+      "https://github.com/ofrohn/d3-celestial/": "e6a804920cf6c70237d07607f16103a3792d5b9abfa6d36bc2194cdc6d8085d0",
       "https://opensource.org/licenses/BSD-3-Clause": "4dfd62d4e2f980acffe1a77173bb4d542e19c5a3bababc3fa14cf378c9a3443a"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsos.6/": {
-      "https://github.com/ofrohn/d3-celestial/": "09904a2a9295533d2b2f0c484c7279666c7123fd2b9099fea21bfc8734b845e7",
+      "https://github.com/ofrohn/d3-celestial/": "bc3c3954855a34ca3f25105b8363245b4153dde2900ba0abcfa4389451d5acba",
       "https://opensource.org/licenses/BSD-3-Clause": "09904a2a9295533d2b2f0c484c7279666c7123fd2b9099fea21bfc8734b845e7"
     },
     "https://dieghernan.github.io/celestial_data/datasets/dsos.bright/": {
-      "https://github.com/ofrohn/d3-celestial/": "08166990279a9b30cf9bbcc42f57930f3e0018046c7f48e03359edd509913abc",
+      "https://github.com/ofrohn/d3-celestial/": "0edbcb264dcdb83779d26c6d6aaf84ada54a5a45184628aebd99f5f4df5fc4c4",
       "https://opensource.org/licenses/BSD-3-Clause": "08166990279a9b30cf9bbcc42f57930f3e0018046c7f48e03359edd509913abc"
     },
     "https://dieghernan.github.io/celestial_data/datasets/lg/": {
-      "https://github.com/ofrohn/d3-celestial/": "7eeccd60a342f0b1abb55eb9357c8ec4bd61084ac75b10e106b3d17429c95b89",
-      "https://opensource.org/licenses/BSD-3-Clause": "7eeccd60a342f0b1abb55eb9357c8ec4bd61084ac75b10e106b3d17429c95b89"
+      "https://github.com/ofrohn/d3-celestial/": "53e5f629353fbb5e9aeea6c1c72d6189340806e1ac8399557290c5d4b3d70700",
+      "https://opensource.org/licenses/BSD-3-Clause": "53e5f629353fbb5e9aeea6c1c72d6189340806e1ac8399557290c5d4b3d70700"
     },
     "https://dieghernan.github.io/celestial_data/datasets/messier/": {
-      "https://github.com/ofrohn/d3-celestial/": "988e6c8f880504b49fb81b4ef53d138fd200821ab3f6aaba6aa190639a1f2a01",
-      "https://opensource.org/licenses/BSD-3-Clause": "988e6c8f880504b49fb81b4ef53d138fd200821ab3f6aaba6aa190639a1f2a01"
+      "https://github.com/ofrohn/d3-celestial/": "63f2dd8469ca5ef97f48f236b407a736ee9b47adf78713467505f8a3d2eecb16",
+      "https://opensource.org/licenses/BSD-3-Clause": "63f2dd8469ca5ef97f48f236b407a736ee9b47adf78713467505f8a3d2eecb16"
     },
     "https://dieghernan.github.io/celestial_data/datasets/mw/": {
-      "https://github.com/ofrohn/d3-celestial/": "11ae0376036b2a95ecaac82fba7c570eb1e3744a17872266583be7cba13928f9",
-      "https://opensource.org/licenses/BSD-3-Clause": "11ae0376036b2a95ecaac82fba7c570eb1e3744a17872266583be7cba13928f9"
+      "https://github.com/ofrohn/d3-celestial/": "3e3a8b65d2c2f128f6dc81445c6611e4c448490a1adb15258bca25e40141681e",
+      "https://opensource.org/licenses/BSD-3-Clause": "3e3a8b65d2c2f128f6dc81445c6611e4c448490a1adb15258bca25e40141681e"
     },
     "https://dieghernan.github.io/celestial_data/datasets/starnames.cn/": {
-      "https://github.com/ofrohn/d3-celestial/": "a3eda20f7c8f437514adebd4073431d015e9f2c4b24e070bf145ad3afca23865",
-      "https://opensource.org/licenses/BSD-3-Clause": "a3eda20f7c8f437514adebd4073431d015e9f2c4b24e070bf145ad3afca23865"
+      "https://github.com/ofrohn/d3-celestial/": "834fd9730c01784f002791b1f53a25bc18aac0e1fc996fc91be6054dd3ce5031",
+      "https://opensource.org/licenses/BSD-3-Clause": "834fd9730c01784f002791b1f53a25bc18aac0e1fc996fc91be6054dd3ce5031"
     },
     "https://dieghernan.github.io/celestial_data/datasets/starnames/": {
-      "https://github.com/ofrohn/d3-celestial/": "d03b29118713c43d55c895e8f9491aa9e4fcd42d85febb571b398358c6960e2a",
-      "https://opensource.org/licenses/BSD-3-Clause": "d03b29118713c43d55c895e8f9491aa9e4fcd42d85febb571b398358c6960e2a"
+      "https://github.com/ofrohn/d3-celestial/": "3d1f1cc4abd444c155273de0f9535f8e764c2a61999d39e1cbf04f070b9e8ce3",
+      "https://opensource.org/licenses/BSD-3-Clause": "3d1f1cc4abd444c155273de0f9535f8e764c2a61999d39e1cbf04f070b9e8ce3"
     },
     "https://dieghernan.github.io/celestial_data/datasets/stars.14/": {
-      "https://github.com/ofrohn/d3-celestial/": "71952c5672cf33548be45b04e9aefeb26a5c86ea175f1126aa212d4c0b719982",
-      "https://opensource.org/licenses/BSD-3-Clause": "71952c5672cf33548be45b04e9aefeb26a5c86ea175f1126aa212d4c0b719982"
+      "https://github.com/ofrohn/d3-celestial/": "14bb6f4b7b2bcf8733292d5100c41813d60645a4264ff955e91bd6d1492ec5b5",
+      "https://opensource.org/licenses/BSD-3-Clause": "14bb6f4b7b2bcf8733292d5100c41813d60645a4264ff955e91bd6d1492ec5b5"
     },
     "https://dieghernan.github.io/celestial_data/datasets/stars.6/": {
-      "https://github.com/ofrohn/d3-celestial/": "d0181ad3aa4baf441f7bdc281fd48ea2500356b3f7dfcbfe90be1bfa9b73c4ea",
-      "https://opensource.org/licenses/BSD-3-Clause": "d0181ad3aa4baf441f7bdc281fd48ea2500356b3f7dfcbfe90be1bfa9b73c4ea"
+      "https://github.com/ofrohn/d3-celestial/": "a6ad52b562453f33dbf8b3938e8a4de9e8f2b39b6cd72715fdb8a1ce96eba297",
+      "https://opensource.org/licenses/BSD-3-Clause": "a6ad52b562453f33dbf8b3938e8a4de9e8f2b39b6cd72715fdb8a1ce96eba297"
     },
     "https://dieghernan.github.io/celestial_data/datasets/stars.8/": {
-      "https://github.com/ofrohn/d3-celestial/": "aaf62eeaf82e2b2711f1f29ba68aa5edf9f82dc2f4c42abc5c05c6556aad5fa9",
-      "https://opensource.org/licenses/BSD-3-Clause": "aaf62eeaf82e2b2711f1f29ba68aa5edf9f82dc2f4c42abc5c05c6556aad5fa9"
+      "https://github.com/ofrohn/d3-celestial/": "e809b455f14548253f462327d2fc86410a5d80e074fe46b82a1311af2434f533",
+      "https://opensource.org/licenses/BSD-3-Clause": "e809b455f14548253f462327d2fc86410a5d80e074fe46b82a1311af2434f533"
     },
     "https://dieghernan.github.io/celestial_data/downloads/": {},
     "https://dieghernan.github.io/celestial_data/preview": {
       "https://leafletjs.com/": "c175e09ac3459d6392675a39b8f1874d9be6c759387fcaa7706903f7d5ca8e08"
     },
     "https://dieghernan.github.io/celestial_data/sources": {
-      "http://messier.seds.org/data.html": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "http://saguaroastro.org/sac-downloads/": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "http://www.saguaroastro.org/sac-downloads/": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
+      "http://messier.seds.org/data.html": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "http://saguaroastro.org/sac-downloads/": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "http://www.saguaroastro.org/sac-downloads/": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
       "https://armchairastronautics.blogspot.com/p/local-group.html": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
       "https://armchairastronautics.blogspot.com/p/milky-way-halo.html": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://doi.org/10.1134/S1063772917010085": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://doi.org/10.1134/S1063773712050015": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://doi.org/10.17487/RFC7946": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://doi.org/10.32614/RJ-2018-009": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://github.com/Stellarium/stellarium/tree/master/po/stellarium-skycultures": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://github.com/Stellarium/stellarium/tree/master/skycultures/chinese": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://github.com/ofrohn/d3-celestial/": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://ui.adsabs.harvard.edu/abs/1991adc..rept.....G": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://ui.adsabs.harvard.edu/abs/1996yCat.4022....0S": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://ui.adsabs.harvard.edu/abs/2004yCat.4027....0K": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c",
-      "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx": "372c296d749695de55cb07171462709cd553fd60683a43c96fd9780d7fb2415c"
+      "https://cdsarc.cds.unistra.fr/viz-bin/cat/VI/49": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://doi.org/10.1134/S1063772917010085": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://doi.org/10.1134/S1063773712050015": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://doi.org/10.17487/RFC7946": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://doi.org/10.32614/RJ-2018-009": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://github.com/Stellarium/stellarium/tree/master/po/stellarium-skycultures": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://github.com/Stellarium/stellarium/tree/master/skycultures/chinese": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://github.com/ofrohn/d3-celestial/": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://ui.adsabs.harvard.edu/abs/1991adc..rept.....G": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://ui.adsabs.harvard.edu/abs/1996yCat.4022....0S": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://ui.adsabs.harvard.edu/abs/2004yCat.4027....0K": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201",
+      "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx": "04c11bed2666a0df085899a6a3e817f5e3832f65ceea155b323cd4909d103201"
     },
     "https://dieghernan.github.io/celestial_data/subscribe/": {}
   },
