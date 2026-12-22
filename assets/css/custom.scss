@@ -3,7 +3,7 @@
 @charset "utf-8";
 // Your custom css /scss here
 
-// chulapa2 centers content images and limits them to 95% of the column.
+// Square corners for content images.
 article img:not([class]) {
     border-radius: 0;
 }
@@ -16,14 +16,15 @@ article img:not([class]) {
     background: #24292f;
 }
 
-.dataset-download-card .btn {
-    color: #8ecfff;
-    border-color: #8ecfff;
-}
-
-.dataset-download-card .btn:hover,
-.dataset-download-card .btn:focus {
-    color: #24292f;
-    background-color: #8ecfff;
-    border-color: #8ecfff;
+// ORCID's official icon for iDs that were typed in rather than authenticated,
+// unaltered and at least 16px, as its display guidelines ask.
+// https://info.orcid.org/documentation/integration-guide/orcid-id-display-guidelines/
+.icon-orcid {
+  display: inline-block;
+  inline-size: max(1em, 16px);
+  block-size: max(1em, 16px);
+  // Centered on the 1em icons next to it.
+  vertical-align: calc((1em - max(1em, 16px)) / 2 - 0.125em);
+  background: url("../img/orcid.svg") center / contain no-repeat;
+  forced-color-adjust: none;
 }

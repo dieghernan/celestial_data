@@ -37,8 +37,8 @@ author:
       icon: bi bi-stack-overflow
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
-      icon: fa-brands fa-orcid
-      label: ORCID
+      icon: icon-orcid
+      label: ORCID (unauthenticated)
 
 # Appearance
 chulapa-skin:
@@ -110,7 +110,6 @@ social_image_width: 1200
 social_image_height: 630
 social_image_type: image/jpeg
 x_handle: dhernangomez
-fa_version: 7
 
 publisher:
   type: Person
