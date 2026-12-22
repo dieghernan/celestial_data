@@ -41,9 +41,9 @@ as seen from your location. The Mercator view does not show the poles.
       </optgroup>
     </select>
     <div class="d-flex flex-wrap mb-3">
-      <button id="preview-reset" class="btn-solid theme-secondary me-3 mb-3" type="button">Reset view</button>
+      <button id="preview-reset" class="btn-text theme-primary me-3 mb-3" type="button"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset view</button>
       <a id="preview-download" class="btn-outline theme-primary mb-3"
-       href="{{ '/data/mw.min.geojson' | relative_url }}">Download selected GeoJSON</a>
+       href="{{ '/data/mw.min.geojson' | relative_url }}"><i class="bi bi-download" aria-hidden="true"></i> Download selected GeoJSON</a>
     </div>    
   </div>
 </div>
