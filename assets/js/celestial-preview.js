@@ -50,6 +50,8 @@
       const background = L.tileLayer.provider("CartoDB.DarkMatterNoLabels", {
         apikey: "cb1_5619_1_b2e6946e6183e8692f337d2e",
         noWrap: true,
+        // Without bounds, Leaflet requests tiles beyond the world's edges.
+        bounds: [[-90, -180], [90, 180]],
       }).addTo(map);
       L.control.layers({}, { "Geographic background": background }).addTo(map);
     }
