@@ -2,7 +2,7 @@ name: Send outgoing Webmentions
 
 on:
   workflow_run:
-    workflows: [Deploy Chulapa Jekyll site to Pages]
+    workflows: [Deploy chulapa2 Jekyll site to Pages]
     types: [completed]
     branches: [main]
   workflow_dispatch:

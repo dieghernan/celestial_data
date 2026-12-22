@@ -4,13 +4,13 @@ on:
     paths:
       - 'scripts/*webmentions*'
       - '.github/workflows/*webmentions*'
-      - '.github/workflows/build-chulapa-gh-pages.yml'
+      - '.github/workflows/build-chulapa2-gh-pages.yml'
   push:
     branches: [main, master]
     paths:
       - 'scripts/*webmentions*'
       - '.github/workflows/*webmentions*'
-      - '.github/workflows/build-chulapa-gh-pages.yml'
+      - '.github/workflows/build-chulapa2-gh-pages.yml'
   workflow_dispatch:
 
 permissions:

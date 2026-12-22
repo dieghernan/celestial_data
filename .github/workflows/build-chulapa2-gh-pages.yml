@@ -4,7 +4,7 @@
 # documentation.
 
 # Based on https://github.com/actions/starter-workflows/blob/main/pages/jekyll.yml
-name: Deploy Chulapa Jekyll site to Pages
+name: Deploy chulapa2 Jekyll site to Pages
 
 on:
   # Runs on pushes targeting the default branch
