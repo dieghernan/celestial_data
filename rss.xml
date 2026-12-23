@@ -12,7 +12,7 @@
     <description>Celestial datasets for the J2000 epoch, derived from d3-celestial and processed with R and sf.</description>
     <language>en-US</language>
     <copyright>(c) 2026, dieghernan</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 11:51:08 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:31:13 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/celestial_data/rss.xml" rel="self" type="application/rss+xml" />
