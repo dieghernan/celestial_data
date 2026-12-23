@@ -1,19 +1,32 @@
 {
     "name": "Celestial Data",
     "short_name": "Celestial Data",
-    "icons": [
-        {
-            "src": "https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-192x192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "https://dieghernan.github.io/celestial_data/assets/icons/android-chrome-512x512.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        }
-    ],
+    "description": "Celestial datasets in GeoJSON and GeoPackage formats.",
+    "lang": "en-US",
+    "id": "/celestial_data/",
+    "start_url": "/celestial_data/",
+    "scope": "/celestial_data/",
+    "display": "standalone",
     "theme_color": "#24292f",
     "background_color": "#24292f",
-    "display": "standalone"
+    "icons": [
+        {
+            "src": "/celestial_data/assets/icons/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/celestial_data/assets/icons/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/celestial_data/assets/icons/maskable-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
 }
