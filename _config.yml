@@ -154,7 +154,6 @@ exclude:
   - LICENSE
   - README.md
   - README.Rmd
-  - vendor
   - data/README.md
   - "*.Rproj"
   - references.bib
@@ -162,7 +161,6 @@ exclude:
   # Images no page uses. github-preview.jpg is uploaded by hand to the
   # repository settings.
   - assets/img/github-preview.jpg
-  - assets/img/ogimage.png
 
 include:
   - _pages
