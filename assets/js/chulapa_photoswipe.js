@@ -47,6 +47,11 @@ function measure(image, view) {
   });
 }
 
+// A lightweight preview has other dimensions than the image its link opens.
+function opensAnotherImage(link, image) {
+  return link.href !== (image.currentSrc || image.src);
+}
+
 // The module's script tag carries the viewer's labels in the page's language.
 function viewerText(root) {
   const labels = root.querySelector("script[data-chulapa-photoswipe]")?.dataset ?? {};
@@ -165,10 +170,10 @@ function initializePhotoSwipe(root = document) {
             element: link,
             width: img.naturalWidth || dimensions.width,
             height: img.naturalHeight || dimensions.height,
-            pendingDimensions: !img.naturalWidth || !img.naturalHeight,
+            pendingDimensions: !img.naturalWidth || !img.naturalHeight || opensAnotherImage(link, img),
           };
         });
-        Object.assign(dataSource[index], dimensions, { pendingDimensions: false });
+        Object.assign(dataSource[index], dimensions, { pendingDimensions: opensAnotherImage(target, image) });
 
         const reduced = view.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
         const description = (item) => item?.alt?.trim() ?? "";
@@ -213,14 +218,16 @@ function initializePhotoSwipe(root = document) {
         viewer.on("loadComplete", ({ content }) => {
           const item = dataSource[content.index];
           if (!item?.pendingDimensions || !content.element?.naturalWidth) return;
-          Object.assign(item, {
-            width: content.element.naturalWidth,
-            height: content.element.naturalHeight,
-            pendingDimensions: false,
-          });
-          view.requestAnimationFrame(() => {
+          const { naturalWidth: width, naturalHeight: height } = content.element;
+          const changed = width !== item.width || height !== item.height;
+          Object.assign(item, { width, height, pendingDimensions: false });
+          if (!changed) return;
+          const refresh = () => {
             if (!viewer.isDestroying) viewer.refreshSlideContent(content.index);
-          });
+          };
+          // Refreshing the slide would cut its opening animation short.
+          if (viewer.opener.isOpen) view.requestAnimationFrame(refresh);
+          else viewer.on("openingAnimationEnd", refresh);
         });
 
         viewer.on("destroy", () => {
