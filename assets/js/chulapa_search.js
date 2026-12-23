@@ -264,7 +264,9 @@ async function searchAlgolia(box, query, limit) {
   const results = hits.flatMap((hit) => {
     const url = algoliaUrl(hit.url, root);
     if (!url) return [];
-    const item = { url, img: algoliaUrl(hit.social_image || hit.og_image || hit.header_image || hit.header_img, root) };
+    const image = hit.social_image || hit.og_image || hit.header_image || hit.header_img;
+    // image_small is an optional lighter copy of that image.
+    const item = { url, img: algoliaUrl((image && hit.image_small) || image, root) };
     const ranges = {};
     const formats = {};
     const highlights = hit._highlightResult;
