@@ -10,7 +10,6 @@ replace or modify Chulapa's WebSite, WebPage, Person or breadcrumb markup.
 - `collection.html` describes the collection and its 23 members. Its summary
   form supplies the collection identity in a child dataset's `isPartOf`.
 - `dataset.html` describes a dataset, with a summary form for `hasPart`.
-- `distribution.html` describes a downloadable file.
 - `release.html` supplies the shared publication dates and version.
 
 The publication metadata refers to the archived release, not the website build

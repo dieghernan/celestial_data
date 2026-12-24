@@ -11,6 +11,17 @@
     background: #24292f;
 }
 
+// Leaflet's blue credit links are below 4.5:1 on its translucent background.
+.celestial-preview-map.leaflet-container .leaflet-control-attribution {
+  color: var(--bs-fg-body);
+  background: var(--bs-bg-body);
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
 // ORCID's official icon for iDs that were typed in rather than authenticated,
 // unaltered and at least 16px, as its display guidelines ask.
 // https://info.orcid.org/documentation/integration-guide/orcid-id-display-guidelines/

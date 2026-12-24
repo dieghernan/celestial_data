@@ -1,7 +1,6 @@
 ---
 title: Data description
 permalink: /data
-mathjax: true
 excerpt: Formats, coordinate conventions and field definitions of the Celestial Data GeoJSON, GeoPackage and CSV files.
 show_sidetoc: true
 h_max: 3
@@ -212,7 +211,7 @@ Common attributes include:
 
 -   **bv**: Blue-minus-visual color index (B−V)
 
--   **br**: Relative brightness compared with magnitude 0, computed as $$100^{-1 * mag / 5}$$
+-   **br**: Relative brightness compared with magnitude 0, computed as 100<sup>−mag/5</sup>
 
 -   **name**: Proper name
 
@@ -268,7 +267,7 @@ subsets do not guarantee a complete survey of all objects to that magnitude:
 
 -   **bv**: Blue-minus-visual color index (B−V)
 
--   **br**: Relative brightness compared with magnitude 0, computed as $$100^{-1 * mag / 5}$$
+-   **br**: Relative brightness compared with magnitude 0, computed as 100<sup>−mag/5</sup>
 
 -   **name**: Proper name
 
