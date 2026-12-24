@@ -211,7 +211,7 @@ Common attributes include:
 
 -   **bv**: Blue-minus-visual color index (B−V)
 
--   **br**: Relative brightness compared with magnitude 0, computed as 100<sup>−mag/5</sup>
+-   **br**: Relative brightness compared with magnitude 0, computed as <math><msup><mn>100</mn><mrow><mo>−</mo><mi>mag</mi><mo>/</mo><mn>5</mn></mrow></msup></math>
 
 -   **name**: Proper name
 
@@ -267,7 +267,7 @@ subsets do not guarantee a complete survey of all objects to that magnitude:
 
 -   **bv**: Blue-minus-visual color index (B−V)
 
--   **br**: Relative brightness compared with magnitude 0, computed as 100<sup>−mag/5</sup>
+-   **br**: Relative brightness compared with magnitude 0, computed as <math><msup><mn>100</mn><mrow><mo>−</mo><mi>mag</mi><mo>/</mo><mn>5</mn></mrow></msup></math>
 
 -   **name**: Proper name
 
