@@ -134,6 +134,7 @@ defaults:
     include_on_search: true
     show_breadcrumb: true
     show_related: true
+    related_label: <h2 class="h5">Related datasets</h2>
     breadcrumb_list:
     - label: Datasets
       url: /datasets
