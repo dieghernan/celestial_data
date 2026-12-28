@@ -7,8 +7,8 @@
     "start_url": "/celestial_data/",
     "scope": "/celestial_data/",
     "display": "standalone",
-    "theme_color": "#24292f",
-    "background_color": "#24292f",
+    "theme_color": "#151d28",
+    "background_color": "#151d28",
     "icons": [
         {
             "src": "/celestial_data/assets/icons/android-chrome-192x192.png",
