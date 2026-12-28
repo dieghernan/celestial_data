@@ -2,7 +2,7 @@
 
 Run `py scripts/social_banners.py` with Pillow installed. Fonts and their
 OFL licenses are bundled in scripts/assets/fonts. Colors and typography
-follow Chulapa's gitdev-dark skin. No network access is needed.
+follow chulapa2's butterfly-dim skin. No network access is needed.
 """
 
 import json
@@ -13,8 +13,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 FONTS = ROOT / "scripts/assets/fonts"
-BACKGROUND = "#24292f"
-BLUE = "#79b8ff"
+BACKGROUND = "#151d28"
+BLUE = "#4d97ff"
 SCALE = 2
 
 
@@ -45,11 +45,11 @@ def render(width, height, filename):
             previous = current
 
     draw.ellipse((cx-radius, cy-radius, cx+radius, cy+radius),
-                 fill="#20252b", outline="#485460", width=2)
+                 fill="#111822", outline="#394960", width=2)
     for latitude in range(-60, 90, 30):
-        line([(lon, latitude) for lon in range(-180, 181)], "#373e47", 1)
+        line([(lon, latitude) for lon in range(-180, 181)], "#29374a", 1)
     for longitude in range(-180, 180, 30):
-        line([(longitude, lat) for lat in range(-90, 91)], "#373e47", 1)
+        line([(longitude, lat) for lat in range(-90, 91)], "#29374a", 1)
 
     stars = json.loads((ROOT / "data/stars.6.geojson").read_text())
     for feature in stars["features"]:
@@ -59,7 +59,7 @@ def render(width, height, filename):
         magnitude = feature["properties"]["mag"]
         r = max(.55, (6.7 - magnitude) * .36) * SCALE
         x, y = point
-        color = "#ffffff" if magnitude < 3 else "#a8b3c1"
+        color = "#ffffff" if magnitude < 3 else "#abb8c9"
         draw.ellipse((x-r, y-r, x+r, y+r), fill=color)
 
     constellations = json.loads(
@@ -94,7 +94,7 @@ def render(width, height, filename):
     text(64, 565, "Explore the sky. Download the data.", 20)
     draw.rectangle((960*sx, 596*sy, width*SCALE, height*SCALE),
                    fill=BACKGROUND)
-    text(974, 606, "Source: d3-celestial", 13, "#a8b3c1")
+    text(974, 606, "Source: d3-celestial", 13, "#abb8c9")
     canvas = canvas.resize((width, height), Image.Resampling.LANCZOS)
     destination = ROOT / "assets/img" / filename
     canvas.save(destination, quality=95, subsampling=0, optimize=True)

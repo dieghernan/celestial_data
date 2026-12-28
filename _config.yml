@@ -42,9 +42,7 @@ author:
 
 # Appearance
 chulapa-skin:
-  skin: gitdev-dark
-  vars:
-    radius-4: 0
+  skin: butterfly-dim
 
 # =============================================================================
 # 2. Navigation and search

@@ -8,7 +8,7 @@
     height: 65vh;
     min-height: 20rem;
     max-height: 38rem;
-    background: #24292f;
+    background: var(--bs-bg-body);
 }
 
 // Leaflet's blue credit links are below 4.5:1 on its translucent background.

@@ -132,10 +132,10 @@
         ],
         "@id": "records-json",
         "name": "Asterisms (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/0bf213d927e51c968a6c168c6fe60993b7e4e00c06c28226dd693bc0841653c9/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/0defb2a69698d3ac1cbc4d1dfdb14cb99b6a400b0bfd8005b3d215f25138506f/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "4847 bytes",
-        "sha256": "0bf213d927e51c968a6c168c6fe60993b7e4e00c06c28226dd693bc0841653c9"
+        "contentSize": "4804 bytes",
+        "sha256": "0defb2a69698d3ac1cbc4d1dfdb14cb99b6a400b0bfd8005b3d215f25138506f"
       }
     ],
     "recordSet": [
@@ -405,10 +405,10 @@
         ],
         "@id": "records-json",
         "name": "Milky Way (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/d44ccb12e9cf6bc9d8bf8c1541a42d600a3fb4d4586bfe442667714ee9599d84/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/7ebcbd948d953bfe254130b27540f0a7991008f0d0840327e2c882ca4f4d89db/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "175805 bytes",
-        "sha256": "d44ccb12e9cf6bc9d8bf8c1541a42d600a3fb4d4586bfe442667714ee9599d84"
+        "contentSize": "181144 bytes",
+        "sha256": "7ebcbd948d953bfe254130b27540f0a7991008f0d0840327e2c882ca4f4d89db"
       }
     ],
     "recordSet": [
@@ -616,10 +616,10 @@
         ],
         "@id": "records-json",
         "name": "Constellation labels (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/a0745181074725756eff4244359a29467f50296562f39437b9e176fe99b9bcaa/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/96c7a575298ec59b9ad161661d1fa67464886540b723380da8dd52087b544a08/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "17537 bytes",
-        "sha256": "a0745181074725756eff4244359a29467f50296562f39437b9e176fe99b9bcaa"
+        "contentSize": "17474 bytes",
+        "sha256": "96c7a575298ec59b9ad161661d1fa67464886540b723380da8dd52087b544a08"
       }
     ],
     "recordSet": [
@@ -1232,10 +1232,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese constellation labels (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/5b19b111de31ea2d5a8bfffaa775fa41acb0c208d5269de0a0696eff84911113/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/0e5435bbe0cc79e4154e0701b61d39b351f0eac339cb65d4ce7a037c44dab9a3/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "15779 bytes",
-        "sha256": "5b19b111de31ea2d5a8bfffaa775fa41acb0c208d5269de0a0696eff84911113"
+        "contentSize": "16082 bytes",
+        "sha256": "0e5435bbe0cc79e4154e0701b61d39b351f0eac339cb65d4ce7a037c44dab9a3"
       }
     ],
     "recordSet": [
@@ -1550,10 +1550,10 @@
         ],
         "@id": "records-json",
         "name": "Constellation borders (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/7d4131da63cad2edcb074b3e7f3e3ba491336dfa3b48456ba123e48cba20e545/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/f92e84bade0407f77668acd5400f91786f777350d0602d9b2975bdd6ee1f6234/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "9402 bytes",
-        "sha256": "7d4131da63cad2edcb074b3e7f3e3ba491336dfa3b48456ba123e48cba20e545"
+        "contentSize": "9506 bytes",
+        "sha256": "f92e84bade0407f77668acd5400f91786f777350d0602d9b2975bdd6ee1f6234"
       }
     ],
     "recordSet": [
@@ -1748,10 +1748,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese constellation borders (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/5b7a41f3c5510d9fddf8775194ebbab8c6d826ec8cafa0150cddf70ba1fe8744/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/6fdb5b405660ad56ae8d8fd86e0eeb70de0c0a93a1a904b4bde0ca116c4d8c8f/records.json.gz",
         "encodingFormat": "application/json",
         "contentSize": "1185 bytes",
-        "sha256": "5b7a41f3c5510d9fddf8775194ebbab8c6d826ec8cafa0150cddf70ba1fe8744"
+        "sha256": "6fdb5b405660ad56ae8d8fd86e0eeb70de0c0a93a1a904b4bde0ca116c4d8c8f"
       }
     ],
     "recordSet": [
@@ -1946,10 +1946,10 @@
         ],
         "@id": "records-json",
         "name": "Constellation regions (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/ecbaa88cee0f3fc7d312fcb8cb6ae36db8576989f68365773c667042d7daa099/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/c5aa535878322459a6e7eb64c37d1827969e3b516c95e79ba10b46afea81ec74/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "10504 bytes",
-        "sha256": "ecbaa88cee0f3fc7d312fcb8cb6ae36db8576989f68365773c667042d7daa099"
+        "contentSize": "10578 bytes",
+        "sha256": "c5aa535878322459a6e7eb64c37d1827969e3b516c95e79ba10b46afea81ec74"
       }
     ],
     "recordSet": [
@@ -2174,10 +2174,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese constellation regions (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/2d2182174459247ae86cd457c1365c5725100c207beb731faf06827a2d6690f3/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/325782557be7ed361d843aadc97945129e454c0dcba97d25000966422f8a7f40/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "1233 bytes",
-        "sha256": "2d2182174459247ae86cd457c1365c5725100c207beb731faf06827a2d6690f3"
+        "contentSize": "1236 bytes",
+        "sha256": "325782557be7ed361d843aadc97945129e454c0dcba97d25000966422f8a7f40"
       }
     ],
     "recordSet": [
@@ -2417,10 +2417,10 @@
         ],
         "@id": "records-json",
         "name": "Constellation lines (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/30d778c3a1161f0933d0277566e5d4cc6be751a94d4a86436985973f29360b37/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/ad0ea5ddab1cf0e450179d78ca688daadfcd3fbb5a4c6b71e351bf169f0f8d43/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "8929 bytes",
-        "sha256": "30d778c3a1161f0933d0277566e5d4cc6be751a94d4a86436985973f29360b37"
+        "contentSize": "8944 bytes",
+        "sha256": "ad0ea5ddab1cf0e450179d78ca688daadfcd3fbb5a4c6b71e351bf169f0f8d43"
       }
     ],
     "recordSet": [
@@ -2645,10 +2645,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese constellation lines (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/2275b8988e879eed72faaca5a8f83e4653602e0f4be4b7d9c5aa3bc73dd851cf/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/711d14fb63878b6eabfa8acace7e63c8e2684f7bb374477d569733d33c4c0b1d/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "19393 bytes",
-        "sha256": "2275b8988e879eed72faaca5a8f83e4653602e0f4be4b7d9c5aa3bc73dd851cf"
+        "contentSize": "19433 bytes",
+        "sha256": "711d14fb63878b6eabfa8acace7e63c8e2684f7bb374477d569733d33c4c0b1d"
       }
     ],
     "recordSet": [
@@ -2888,10 +2888,10 @@
         ],
         "@id": "records-json",
         "name": "Deep-sky objects: magnitude 6 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/80404d13421ae370c37e470afbda69889bc19d66f8ebf0025907323e625c5398/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/fd67c634a3e37e8f56f9773ed42c4a08c62ed986133e0a19f52aa3f31f416fac/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "77921 bytes",
-        "sha256": "80404d13421ae370c37e470afbda69889bc19d66f8ebf0025907323e625c5398"
+        "contentSize": "78123 bytes",
+        "sha256": "fd67c634a3e37e8f56f9773ed42c4a08c62ed986133e0a19f52aa3f31f416fac"
       }
     ],
     "recordSet": [
@@ -3206,10 +3206,10 @@
         ],
         "@id": "records-json",
         "name": "Deep-sky objects: magnitude 14 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/ad3c0dea3f4b69ce9c81ca46314bb44c81c1eea446fce490f1a5748b69fe3a13/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/b9e27850b159f3ee61bb440256cbfbe8c418c03306b0e4f3efe244f250f23417/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "519727 bytes",
-        "sha256": "ad3c0dea3f4b69ce9c81ca46314bb44c81c1eea446fce490f1a5748b69fe3a13"
+        "contentSize": "516699 bytes",
+        "sha256": "b9e27850b159f3ee61bb440256cbfbe8c418c03306b0e4f3efe244f250f23417"
       }
     ],
     "recordSet": [
@@ -3524,10 +3524,10 @@
         ],
         "@id": "records-json",
         "name": "Deep-sky objects: magnitude 20 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/391cc5b73975dc9a0632dc7b6ba54621a564ff49ac223d8d6d46f5fab378b0af/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/6eae499c36593c6d8fa3d592f9a277245334a3f47ec0cfe50b164f6be36d08f7/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "2319332 bytes",
-        "sha256": "391cc5b73975dc9a0632dc7b6ba54621a564ff49ac223d8d6d46f5fab378b0af"
+        "contentSize": "2326078 bytes",
+        "sha256": "6eae499c36593c6d8fa3d592f9a277245334a3f47ec0cfe50b164f6be36d08f7"
       }
     ],
     "recordSet": [
@@ -3842,10 +3842,10 @@
         ],
         "@id": "records-json",
         "name": "Bright deep-sky objects (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/8ec5734fcaf09c367bcfa66fe3fa8e7b7d40f410ca2317c06f95b0107249f4ad/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/a9073fb77884296d3ce5d82eeac40a74d40670b9e573a66d7eb04bb8610b799b/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "1747 bytes",
-        "sha256": "8ec5734fcaf09c367bcfa66fe3fa8e7b7d40f410ca2317c06f95b0107249f4ad"
+        "contentSize": "1751 bytes",
+        "sha256": "a9073fb77884296d3ce5d82eeac40a74d40670b9e573a66d7eb04bb8610b799b"
       }
     ],
     "recordSet": [
@@ -4160,10 +4160,10 @@
         ],
         "@id": "records-json",
         "name": "Local Group and Milky Way halo (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/1537aa1cb96c3173f6bf02b9c1da9f1f76a1cfe49a90a800736664a0d71ae404/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/99036f780711705ad273fc8684ef185422b6aee1c2c31ce28d3cd8edc5cbb481/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "12014 bytes",
-        "sha256": "1537aa1cb96c3173f6bf02b9c1da9f1f76a1cfe49a90a800736664a0d71ae404"
+        "contentSize": "11927 bytes",
+        "sha256": "99036f780711705ad273fc8684ef185422b6aee1c2c31ce28d3cd8edc5cbb481"
       }
     ],
     "recordSet": [
@@ -4493,10 +4493,10 @@
         ],
         "@id": "records-json",
         "name": "Messier catalog (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/d0046a92651542571af0b6a364b8ac2b621487a299267bba59c18029c59bc611/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/91593bec5fac7302cd725b8abf5be9351b76b4d7145a7ba3e472ba4ca464253f/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "4303 bytes",
-        "sha256": "d0046a92651542571af0b6a364b8ac2b621487a299267bba59c18029c59bc611"
+        "contentSize": "4326 bytes",
+        "sha256": "91593bec5fac7302cd725b8abf5be9351b76b4d7145a7ba3e472ba4ca464253f"
       }
     ],
     "recordSet": [
@@ -4811,10 +4811,10 @@
         ],
         "@id": "records-json",
         "name": "Stars: magnitude 6 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/57ff4d145344fc50ec269fd3679a5b15d073f8d26a138c64dbfcab418636c368/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/4adce624d5cc906baf86f2826bfe94b24cead84db76b07e4038298f71effa197/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "140722 bytes",
-        "sha256": "57ff4d145344fc50ec269fd3679a5b15d073f8d26a138c64dbfcab418636c368"
+        "contentSize": "140213 bytes",
+        "sha256": "4adce624d5cc906baf86f2826bfe94b24cead84db76b07e4038298f71effa197"
       }
     ],
     "recordSet": [
@@ -5069,10 +5069,10 @@
         ],
         "@id": "records-json",
         "name": "Stars: magnitude 8 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/e7ba5846fea46e97c41405239a8f8effd43273a5bf24ed5511509e82674b3f98/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/dbfaf9d46071beea210cb6c5658d06082aefe5129550fdbb11876a9862592661/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "1070533 bytes",
-        "sha256": "e7ba5846fea46e97c41405239a8f8effd43273a5bf24ed5511509e82674b3f98"
+        "contentSize": "1067224 bytes",
+        "sha256": "dbfaf9d46071beea210cb6c5658d06082aefe5129550fdbb11876a9862592661"
       }
     ],
     "recordSet": [
@@ -5327,10 +5327,10 @@
         ],
         "@id": "records-json",
         "name": "Stars: magnitude 14 (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/423acefd0731da731b7767a947709f33c46c65671e170d40e5f54074f3b35f2f/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/7beab695578acbc0561ee93e86731e74c655d030fec17dd6549c18d9f39d829f/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "3136858 bytes",
-        "sha256": "423acefd0731da731b7767a947709f33c46c65671e170d40e5f54074f3b35f2f"
+        "contentSize": "3128111 bytes",
+        "sha256": "7beab695578acbc0561ee93e86731e74c655d030fec17dd6549c18d9f39d829f"
       }
     ],
     "recordSet": [
@@ -5559,10 +5559,10 @@
         ],
         "@id": "records-json",
         "name": "Deep-sky object names (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/4e15c4abba6f17e6a27ad8d64d92219f998f8005b4f4fe680f06187af6a86bd4/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/99ed18e3b8b73a64ed2d09ac8ae001d6b5a3a69c7fef6241d8a2c212aedc36df/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "78848 bytes",
-        "sha256": "4e15c4abba6f17e6a27ad8d64d92219f998f8005b4f4fe680f06187af6a86bd4"
+        "contentSize": "78071 bytes",
+        "sha256": "99ed18e3b8b73a64ed2d09ac8ae001d6b5a3a69c7fef6241d8a2c212aedc36df"
       }
     ],
     "recordSet": [
@@ -5986,10 +5986,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese deep-sky object names (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/fb7c6bf181cbb535d498b3bddb9548f76a7e58631d278b7af74ba8e8e53ec136/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/40ec2259a5d12cc24a29a72e1e2bdd9250efb6f639b01aa6a2d0a68ca02c92c4/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "362 bytes",
-        "sha256": "fb7c6bf181cbb535d498b3bddb9548f76a7e58631d278b7af74ba8e8e53ec136"
+        "contentSize": "365 bytes",
+        "sha256": "40ec2259a5d12cc24a29a72e1e2bdd9250efb6f639b01aa6a2d0a68ca02c92c4"
       }
     ],
     "recordSet": [
@@ -6203,10 +6203,10 @@
         ],
         "@id": "records-json",
         "name": "Star names (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/816c867e921f0dfca0376c1dd5dceab1041fc4c40cbdbf21cdea8e6ee7b0ee90/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/2996097b4c65758c6497b96dd4e2a9b2618b4f4dd13f3aa4ec02c3a4092ab82f/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "161228 bytes",
-        "sha256": "816c867e921f0dfca0376c1dd5dceab1041fc4c40cbdbf21cdea8e6ee7b0ee90"
+        "contentSize": "163088 bytes",
+        "sha256": "2996097b4c65758c6497b96dd4e2a9b2618b4f4dd13f3aa4ec02c3a4092ab82f"
       }
     ],
     "recordSet": [
@@ -6765,10 +6765,10 @@
         ],
         "@id": "records-json",
         "name": "Chinese star names (JSON/WKT, gzip)",
-        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/01eaefeb8875ad46a0087f277e784adf5418fb8c975967815f57f4a95aa96cc2/records.json.gz",
+        "contentUrl": "https://dieghernan.github.io/celestial_data/assets/croissant/029f205618fae0f8b5551c21d3a9e7b6ebc354a332a6b8a523fbb29560f41ab4/records.json.gz",
         "encodingFormat": "application/json",
-        "contentSize": "66057 bytes",
-        "sha256": "01eaefeb8875ad46a0087f277e784adf5418fb8c975967815f57f4a95aa96cc2"
+        "contentSize": "67263 bytes",
+        "sha256": "029f205618fae0f8b5551c21d3a9e7b6ebc354a332a6b8a523fbb29560f41ab4"
       }
     ],
     "recordSet": [
