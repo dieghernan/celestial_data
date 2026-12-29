@@ -91,10 +91,8 @@ def render(width, height, filename):
     text(60, 252, "Data", 100, heading=True)
     text(64, 402, "The sky in GeoJSON", 29)
     text(64, 445, "and GeoPackage", 29)
-    text(64, 565, "Explore the sky. Download the data.", 20)
-    draw.rectangle((960*sx, 596*sy, width*SCALE, height*SCALE),
-                   fill=BACKGROUND)
-    text(974, 606, "Source: d3-celestial", 13, "#abb8c9")
+    text(64, 540, "Explore the sky. Download the data.", 20)
+    text(64, 574, "Source: d3-celestial", 15, "#abb8c9")
     canvas = canvas.resize((width, height), Image.Resampling.LANCZOS)
     destination = ROOT / "assets/img" / filename
     canvas.save(destination, quality=95, subsampling=0, optimize=True)
