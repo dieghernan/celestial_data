@@ -17,7 +17,10 @@
   const selectedLabel = () => (select ? select.selectedOptions[0].textContent : container.dataset.label);
   const selectedUrl = () => `${container.dataset.url}${selectedId()}.min.geojson`;
 
+  if (select) select.disabled = false;
+
   if (!window.L) {
+    container.hidden = true;
     reset.disabled = true;
     status.textContent = select
       ? "The interactive map could not be initialized. Download the selected GeoJSON instead."
@@ -45,6 +48,7 @@
     });
     resetView();
     reset.addEventListener("click", resetView);
+    reset.disabled = false;
 
     if (L.tileLayer.provider) {
       const background = L.tileLayer.provider("CartoDB.DarkMatterNoLabels", {
