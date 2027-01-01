@@ -32,7 +32,7 @@ citation: # Matches CITATION.cff.
       family: Hernangómez
 ---
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281/zenodo.7561601-blue){: .d-block .mx-auto .rounded-0}](https://doi.org/10.5281/zenodo.7561601)
+[![DOI 10.5281/zenodo.7561601](https://img.shields.io/badge/DOI-10.5281/zenodo.7561601-blue){: .d-block .mx-auto .rounded-0 width="184" height="20"}](https://doi.org/10.5281/zenodo.7561601)
 
 This project provides datasets of celestial objects for the J2000 epoch
 in GeoJSON and GeoPackage formats.

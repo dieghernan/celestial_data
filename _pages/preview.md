@@ -18,7 +18,7 @@ as seen from your location. The Mercator view does not show the poles.
 <div class="celestial-preview-controls">
   <div class="form-field mb-5">
     <label class="form-label" for="geojson_file">Select a file</label>
-    <select id="geojson_file" class="form-control" aria-describedby="preview-help">
+    <select id="geojson_file" class="form-control" aria-describedby="preview-help" disabled>
       <optgroup label="Polygons">
         <option value="mw" selected>Milky Way</option>
         <option value="constellations.bounds">Constellations (Bounds)</option>
@@ -41,16 +41,17 @@ as seen from your location. The Mercator view does not show the poles.
       </optgroup>
     </select>
     <div class="d-flex flex-wrap mb-3">
-      <button id="preview-reset" class="btn-text theme-primary me-3 mb-3" type="button"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset view</button>
-      <a id="preview-download" class="btn-outline theme-primary mb-3"
+      <button id="preview-reset" class="btn-text theme-primary me-3 mb-3" type="button" disabled><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset view</button>
+      <a id="preview-download" class="btn-outline theme-primary mb-3" download
        href="{{ '/data/mw.min.geojson' | relative_url }}"><i class="bi bi-download" aria-hidden="true"></i> Download selected GeoJSON</a>
-    </div>    
+    </div>
   </div>
 </div>
 <p id="preview-help" class="small">Choose a dataset to load it. Use the map's zoom
 buttons or focus the map to pan with the arrow keys and zoom with + and −.
 The previous dataset remains visible until its replacement has loaded.</p>
 <p id="preview-status" role="status" aria-live="polite" aria-atomic="true">The interactive preview requires JavaScript.</p>
+<noscript><p><a href="{{ '/downloads/' | relative_url }}">Browse all dataset downloads</a></p></noscript>
 <div id="preview-error" role="alert" hidden>
   <p id="preview-error-text"></p>
   <button id="preview-retry" class="btn-solid theme-secondary mb-5" type="button">Retry loading</button>

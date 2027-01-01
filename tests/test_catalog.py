@@ -85,6 +85,10 @@ class CatalogTests(unittest.TestCase):
                     self.assertEqual(urlparse(distribution["contentUrl"]).path, href)
                     self.assertTrue((ROOT / "_site/data" / unquote(href.split("/")[-1])).is_file())
 
+    def test_preview_offers_a_direct_download_before_scripts_load(self):
+        source = (ROOT / "_site/preview.html").read_text(encoding="utf-8")
+        self.assertEqual(Page(source).downloads, ["/celestial_data/data/mw.min.geojson"])
+
     def test_catalog_and_collection_link_all_datasets(self):
         source = (ROOT / "_site/downloads/index.html").read_text(encoding="utf-8")
         page = Page(source)

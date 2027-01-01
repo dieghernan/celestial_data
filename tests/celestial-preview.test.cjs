@@ -14,6 +14,7 @@ function setup({ leaflet = true, single = false } = {}) {
   if (!single) ids.push("geojson_file", "preview-download");
   for (const id of ids) {
     nodes[id] = {
+      disabled: id === "geojson_file" || id === "preview-reset",
       handlers: {},
       dataset: { url: "/celestial_data/data/" },
       setAttribute(name, value) { this[name] = value; },
@@ -68,6 +69,8 @@ function setup({ leaflet = true, single = false } = {}) {
 
 test("loads the initial dataset under the project baseurl", async () => {
   const ui = setup();
+  assert.equal(ui.nodes.geojson_file.disabled, false);
+  assert.equal(ui.nodes["preview-reset"].disabled, false);
   assert.equal(ui.pending[0].url, "/celestial_data/data/mw.min.geojson");
   await ui.respond(0);
   assert.equal(ui.layers.length, 1);
@@ -113,6 +116,8 @@ test("malformed GeoJSON is reported rather than clearing the current map", async
 
 test("downloads remain available if Leaflet fails to load", () => {
   const ui = setup({ leaflet: false });
+  assert.equal(ui.nodes.mapid.hidden, true);
+  assert.equal(ui.nodes.geojson_file.disabled, false);
   ui.select("messier");
   assert.equal(ui.pending.length, 0);
   assert.equal(ui.nodes["preview-download"].href, "/celestial_data/data/messier.min.geojson");
@@ -133,12 +138,14 @@ test("a stale failure cannot overwrite a successful newer selection", async () =
 
 test("a dataset page waits until the map is visible, then loads its dataset", async () => {
   const ui = setup({ single: true });
+  assert.equal(ui.nodes["preview-reset"].disabled, true);
   assert.equal(ui.maps, 0);
   assert.equal(ui.pending.length, 0);
   ui.observers[0].callback([{ isIntersecting: false }]);
   assert.equal(ui.pending.length, 0);
   ui.observers[0].callback([{ isIntersecting: true }]);
   assert.equal(ui.observers[0].disconnected, true);
+  assert.equal(ui.nodes["preview-reset"].disabled, false);
   assert.equal(ui.maps, 1);
   assert.equal(ui.pending[0].url, "/celestial_data/data/lg.min.geojson");
   await ui.respond(0);
